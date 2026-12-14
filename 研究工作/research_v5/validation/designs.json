@@ -1,0 +1,64 @@
+{
+  "linear_gap2p522_f0p1": {
+    "kn": 500.0,
+    "preload": 5.500000000000002,
+    "cn": 2.0,
+    "kt": 420.63435465642215,
+    "kq": 350.0,
+    "gap": 0.00252199860185707,
+    "probe_dry_friction": 0.1
+  },
+  "linear_gap1p2_f0p1": {
+    "kn": 500.0,
+    "preload": 5.500000000000002,
+    "cn": 2.0,
+    "kt": 420.63435465642215,
+    "kq": 350.0,
+    "gap": 0.0012,
+    "probe_dry_friction": 0.1
+  },
+  "plateau_gap1p2_f0p1": {
+    "kn": 500.0,
+    "preload": 5.500000000000002,
+    "cn": 2.0,
+    "kt": 420.63435465642215,
+    "kq": 350.0,
+    "gap": 0.0012,
+    "probe_law": "plateau",
+    "plateau_force": 0.98,
+    "probe_dry_friction": 0.1
+  },
+  "preloaded_gap1p2_f0p1": {
+    "kn": 500.0,
+    "preload": 5.500000000000002,
+    "cn": 2.0,
+    "kt": 420.63435465642215,
+    "kq": 20.0,
+    "gap": 0.0012,
+    "probe_law": "preloaded",
+    "probe_preload": 0.956,
+    "probe_dry_friction": 0.1
+  },
+  "plateau_gap1p2_f0p2": {
+    "kn": 500.0,
+    "preload": 5.500000000000002,
+    "cn": 2.0,
+    "kt": 420.63435465642215,
+    "kq": 350.0,
+    "gap": 0.0012,
+    "probe_law": "plateau",
+    "plateau_force": 0.98,
+    "probe_dry_friction": 0.2
+  },
+  "preloaded_gap1p2_f0p2": {
+    "kn": 500.0,
+    "preload": 5.500000000000002,
+    "cn": 2.0,
+    "kt": 420.63435465642215,
+    "kq": 20.0,
+    "gap": 0.0012,
+    "probe_law": "preloaded",
+    "probe_preload": 0.956,
+    "probe_dry_friction": 0.2
+  }
+}

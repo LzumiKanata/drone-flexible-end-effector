@@ -1,0 +1,63 @@
+{
+  "owner": "项目团队",
+  "scope": "只读分件STEP连通性核查；不修改组会交付快照",
+  "assemblies": {
+    "V4": {
+      "named_components": 84,
+      "solid_count": 85,
+      "invalid_shapes": 0
+    },
+    "C": {
+      "named_components": 33,
+      "solid_count": 35,
+      "invalid_shapes": 0
+    }
+  },
+  "multi_solid_components": [
+    {
+      "assembly": "V4",
+      "name": "41_outer_gimbal",
+      "module": "tilt_x",
+      "solid_count": 2,
+      "volumes_mm3": [
+        721.0868465508146,
+        721.065425982203
+      ],
+      "pair_distances": [
+        {
+          "a": 0,
+          "b": 1,
+          "minimum_distance_mm": 1.280624847486
+        }
+      ]
+    },
+    {
+      "assembly": "C",
+      "name": "20_torsion_spring",
+      "module": "spring",
+      "solid_count": 3,
+      "volumes_mm3": [
+        7.440609153745186,
+        0.5693317017742526,
+        0.636694192219359
+      ],
+      "pair_distances": [
+        {
+          "a": 0,
+          "b": 1,
+          "minimum_distance_mm": 8.857662332687376e-11
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "minimum_distance_mm": 0.0
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "minimum_distance_mm": 1.8192387528199994
+        }
+      ]
+    }
+  ]
+}

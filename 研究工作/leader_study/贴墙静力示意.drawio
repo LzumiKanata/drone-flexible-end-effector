@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="Desktop">
+  <!-- 项目团队 -->
+  <diagram id="wall-forces" name="贴墙静力">
+    <mxGraphModel page="1" pageWidth="920" pageHeight="510" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="普通共面四旋翼推垂直墙的静力关系" vertex="1" parent="1" style="text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=PingFang SC;fontSize=26;fontStyle=1;fontColor=#202020;">
+          <mxGeometry as="geometry" x="22" y="12" width="550" height="35" />
+        </mxCell>
+        <mxCell id="wall" value="" vertex="1" parent="1" style="fillColor=#D9D9D9;strokeColor=#5A5A5A;strokeWidth=1;">
+          <mxGeometry as="geometry" x="838" y="68" width="28" height="378" />
+        </mxCell>
+        <mxCell id="wall_label" value="垂直墙" vertex="1" parent="1" style="text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=PingFang SC;fontSize=21;fontStyle=0;fontColor=#202020;">
+          <mxGeometry as="geometry" x="795" y="453" width="120" height="35" />
+        </mxCell>
+        <mxCell id="body" edge="1" parent="1" style="edgeStyle=none;endArrow=none;endFill=1;strokeWidth=5;strokeColor=#202020;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="210" y="266" />
+            <mxPoint as="targetPoint" x="470" y="310" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mount_a" edge="1" parent="1" style="edgeStyle=none;endArrow=none;endFill=1;strokeWidth=3;strokeColor=#777777;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="340" y="288" />
+            <mxPoint as="targetPoint" x="520" y="378" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mount_b" edge="1" parent="1" style="edgeStyle=none;endArrow=none;endFill=1;strokeWidth=3;strokeColor=#777777;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="520" y="378" />
+            <mxPoint as="targetPoint" x="838" y="378" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="center" value="" vertex="1" parent="1" style="ellipse;fillColor=#222222;strokeColor=none;">
+          <mxGeometry as="geometry" x="333" y="281" width="14" height="14" />
+        </mxCell>
+        <mxCell id="contact" value="" vertex="1" parent="1" style="ellipse;fillColor=#222222;strokeColor=none;">
+          <mxGeometry as="geometry" x="831" y="371" width="14" height="14" />
+        </mxCell>
+        <mxCell id="reference" edge="1" parent="1" style="edgeStyle=none;endArrow=none;endFill=1;strokeWidth=2;strokeColor=#808080;dashed=1;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="340" y="288" />
+            <mxPoint as="targetPoint" x="340" y="67" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="thrust" edge="1" parent="1" style="edgeStyle=none;endArrow=block;endFill=1;strokeWidth=4;strokeColor=#202020;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="340" y="288" />
+            <mxPoint as="targetPoint" x="375" y="81" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gravity" edge="1" parent="1" style="edgeStyle=none;endArrow=block;endFill=1;strokeWidth=4;strokeColor=#202020;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="340" y="288" />
+            <mxPoint as="targetPoint" x="340" y="455" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="reaction" edge="1" parent="1" style="edgeStyle=none;endArrow=block;endFill=1;strokeWidth=4;strokeColor=#202020;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="838" y="378" />
+            <mxPoint as="targetPoint" x="656" y="378" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arm_ref" edge="1" parent="1" style="edgeStyle=none;endArrow=none;endFill=1;strokeWidth=2;strokeColor=#8A8A8A;dashed=1;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="350" y="288" />
+            <mxPoint as="targetPoint" x="592" y="288" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arm" edge="1" parent="1" style="edgeStyle=none;endArrow=none;endFill=1;strokeWidth=1;strokeColor=#777777;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="592" y="288" />
+            <mxPoint as="targetPoint" x="592" y="378" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tick_one" edge="1" parent="1" style="edgeStyle=none;endArrow=none;endFill=1;strokeWidth=1;strokeColor=#777777;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="585" y="297" />
+            <mxPoint as="targetPoint" x="599" y="282" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tick_two" edge="1" parent="1" style="edgeStyle=none;endArrow=none;endFill=1;strokeWidth=1;strokeColor=#777777;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="585" y="385" />
+            <mxPoint as="targetPoint" x="599" y="370" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arm_label" value="力臂 ℓ" vertex="1" parent="1" style="text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=PingFang SC;fontSize=21;fontStyle=0;fontColor=#202020;">
+          <mxGeometry as="geometry" x="607" y="312" width="208" height="35" />
+        </mxCell>
+        <mxCell id="thrust_label" value="旋翼合推力 T" vertex="1" parent="1" style="text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=PingFang SC;fontSize=24;fontStyle=0;fontColor=#202020;">
+          <mxGeometry as="geometry" x="388" y="80" width="230" height="35" />
+        </mxCell>
+        <mxCell id="angle_mark" edge="1" parent="1" style="edgeStyle=none;endArrow=none;endFill=1;strokeWidth=1;strokeColor=#555555;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="340" y="174" />
+            <mxPoint as="targetPoint" x="359" y="176" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tilt" value="θ" vertex="1" parent="1" style="text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=PingFang SC;fontSize=24;fontStyle=0;fontColor=#202020;">
+          <mxGeometry as="geometry" x="367" y="154" width="35" height="35" />
+        </mxCell>
+        <mxCell id="gravity_label" value="重力 mg" vertex="1" parent="1" style="text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=PingFang SC;fontSize=24;fontStyle=0;fontColor=#202020;">
+          <mxGeometry as="geometry" x="353" y="424" width="175" height="35" />
+        </mxCell>
+        <mxCell id="reaction_label" value="墙面反力 N" vertex="1" parent="1" style="text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=PingFang SC;fontSize=24;fontStyle=0;fontColor=#202020;">
+          <mxGeometry as="geometry" x="647" y="387" width="177" height="35" />
+        </mxCell>
+        <mxCell id="center_label" value="整机质心" vertex="1" parent="1" style="text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=PingFang SC;fontSize=21;fontStyle=0;fontColor=#202020;">
+          <mxGeometry as="geometry" x="225" y="295" width="105" height="35" />
+        </mxCell>
+        <mxCell id="moment" value="偏心接触力矩大小 Nℓ" vertex="1" parent="1" style="text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=PingFang SC;fontSize=22;fontStyle=0;fontColor=#202020;">
+          <mxGeometry as="geometry" x="504" y="164" width="285" height="35" />
+        </mxCell>
+        <mxCell id="balance" value="T cos θ = mg，T sin θ = N" vertex="1" parent="1" style="text;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=PingFang SC;fontSize=22;fontStyle=0;fontColor=#202020;">
+          <mxGeometry as="geometry" x="504" y="104" width="320" height="35" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

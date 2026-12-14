@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1120 792"><metadata>项目团队</metadata><rect width="1120" height="792" fill="white"/><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#426779"/></marker><marker id="arrowW" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#A35B27"/></marker></defs><g font-family="PingFang SC,Noto Sans CJK SC,sans-serif"><rect x="32" y="32" width="1056" height="728" rx="0" fill="white" stroke="#C6D5DD" stroke-width="1.2"/>
+<rect x="57" y="64" width="25" height="25" rx="3" fill="#183345" stroke="none" stroke-width="1.6"/>
+<text x="69.5" y="82" font-size="15" fill="white" text-anchor="middle" font-weight="650">a</text>
+<text x="93" y="83" font-size="20" fill="#183345" text-anchor="start" font-weight="650">准静态曲面接触剖投影</text>
+<rect x="783" y="64" width="25" height="25" rx="3" fill="#183345" stroke="none" stroke-width="1.6"/>
+<text x="795.5" y="82" font-size="15" fill="white" text-anchor="middle" font-weight="650">b</text>
+<text x="819" y="83" font-size="20" fill="#183345" text-anchor="start" font-weight="650">逐足判定</text>
+<polyline points="756,112 756,603" fill="none" stroke="#C6D5DD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 70.00 489.92 L 78.00 483.25 L 86.00 476.86 L 94.00 470.75 L 102.00 464.90 L 110.00 459.29 L 118.00 453.92 L 126.00 448.78 L 134.00 443.86 L 142.00 439.15 L 150.00 434.65 L 158.00 430.34 L 166.00 426.23 L 174.00 422.30 L 182.00 418.55 L 190.00 414.98 L 198.00 411.58 L 206.00 408.36 L 214.00 405.29 L 222.00 402.39 L 230.00 399.65 L 238.00 397.06 L 246.00 394.63 L 254.00 392.34 L 262.00 390.21 L 270.00 388.22 L 278.00 386.38 L 286.00 384.68 L 294.00 383.12 L 302.00 381.70 L 310.00 380.42 L 318.00 379.28 L 326.00 378.27 L 334.00 377.40 L 342.00 376.67 L 350.00 376.07 L 358.00 375.60 L 366.00 375.27 L 374.00 375.07 L 382.00 375.00 L 390.00 375.07 L 398.00 375.27 L 406.00 375.60 L 414.00 376.07 L 422.00 376.67 L 430.00 377.40 L 438.00 378.27 L 446.00 379.28 L 454.00 380.42 L 462.00 381.70 L 470.00 383.12 L 478.00 384.68 L 486.00 386.38 L 494.00 388.22 L 502.00 390.21 L 510.00 392.34 L 518.00 394.63 L 526.00 397.06 L 534.00 399.65 L 542.00 402.39 L 550.00 405.29 L 558.00 408.36 L 566.00 411.58 L 574.00 414.98 L 582.00 418.55 L 590.00 422.30 L 598.00 426.23 L 606.00 430.34 L 614.00 434.65 L 622.00 439.15 L 630.00 443.86 L 638.00 448.78 L 646.00 453.92 L 654.00 459.29 L 662.00 464.90 L 670.00 470.75 L 678.00 476.86 L 686.00 483.25 L 694.00 489.92 L 702.00 496.89 L 710.00 504.18 L 718.00 511.81 L 718 564 L 70 564 Z" fill="#E9EDF0" stroke="none"/>
+<polyline points="70,489.9166761514532 78,483.24673039663355 86,476.86282165949484 94,470.75073004611676 102,464.8977115894104 110,459.29229904122104 118,453.92413651152845 126,448.7838411850532 134,443.8628868932088 142,439.15350547233817 150,434.64860270790604 158,430.3416863257573 166,426.2268040000633 174,422.2984897420808 182,418.55171734249546 190,414.9818597835232 198,411.58465373031953 206,408.3561683659653 214,405.292777958906 222,402.391137652713 230,399.64816205037584 238,397.06100623285454 246,394.6270489072858 254,392.34387742638404 262,390.209274459012 270,388.22120612409117 278,386.3778114271005 286,384.67739286132263 294,383.11840805546257 302,381.6994623658961 310,380.41930232609315 318,379.2768098781013 326,378.2709973217033 334,377.4010029262493 342,376.66608715844023 350,376.06562948669745 358,375.5991257293551 366,375.2661859199002 374,375.0665326679791 382,375.0 390,375.0665326679791 398,375.2661859199002 406,375.5991257293551 414,376.06562948669745 422,376.66608715844023 430,377.4010029262493 438,378.2709973217033 446,379.2768098781013 454,380.41930232609315 462,381.6994623658961 470,383.11840805546257 478,384.67739286132263 486,386.3778114271005 494,388.22120612409117 502,390.209274459012 510,392.34387742638404 518,394.6270489072858 526,397.06100623285454 534,399.64816205037584 542,402.391137652713 550,405.292777958906 558,408.3561683659653 566,411.58465373031953 574,414.9818597835232 582,418.55171734249546 590,422.2984897420808 598,426.2268040000633 606,430.3416863257573 614,434.64860270790604 622,439.15350547233817 630,443.8628868932088 638,448.7838411850532 646,453.92413651152845 654,459.29229904122104 662,464.8977115894104 670,470.75073004611676 678,476.86282165949484 686,483.24673039663355 694,489.9166761514532 702,496.8885966722861 710,504.18044397731387 718,511.8125510713675" fill="none" stroke="#183345" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="121,201 679,222" fill="none" stroke="#183345" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="121,193 679,214" fill="none" stroke="#183345" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="132,423 693,423" fill="none" stroke="#53656E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<text x="592" y="445" font-size="14" fill="#53656E" text-anchor="start" font-weight="400">名义壁面参考</text>
+<polyline points="102,272 102,323" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="74" y="257" font-size="16" fill="#183345" text-anchor="start" font-weight="400">接近 z</text>
+<text x="171" y="181.88172043010752" font-size="17" fill="#183345" text-anchor="middle" font-weight="650">P1</text>
+<rect x="156" y="225.88172043010752" width="30" height="75" rx="0" fill="#F1F6F9" stroke="#426779" stroke-width="1.6"/>
+<polyline points="171,229.88172043010752 178,236.48172043010752 164,243.0817204301075 178,249.68172043010753 164,256.2817204301075 178,262.8817204301075 164,269.48172043010754 178,276.0817204301075 164,282.68172043010753 178,289.2817204301075 171,295.8817204301075" fill="none" stroke="#183345" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="171,204.88172043010752 171,225.88172043010752" fill="none" stroke="#183345" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="171,300.8817204301075 171,415.75007229613095" fill="none" stroke="#183345" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="152" y="415.75007229613095" width="38" height="8" rx="0" fill="#426779" stroke="#183345" stroke-width="1.4"/>
+<polyline points="128,419.75007229613095 128,363.75007229613095" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="120" y="356.75007229613095" font-size="16" fill="#183345" text-anchor="start" font-weight="400">fᵢ</text>
+<text x="286" y="186.20967741935485" font-size="17" fill="#183345" text-anchor="middle" font-weight="650">P2</text>
+<rect x="271" y="230.20967741935485" width="30" height="75" rx="0" fill="#F1F6F9" stroke="#426779" stroke-width="1.6"/>
+<polyline points="286,234.20967741935485 293,240.80967741935484 279,247.40967741935484 293,254.00967741935486 279,260.60967741935485 293,267.2096774193549 279,273.80967741935484 293,280.40967741935486 279,287.00967741935483 293,293.60967741935485 286,300.2096774193549" fill="none" stroke="#183345" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="286,209.20967741935485 286,230.20967741935485" fill="none" stroke="#183345" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="286,305.2096774193549 286,376.67739286132263" fill="none" stroke="#183345" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="267" y="376.67739286132263" width="38" height="8" rx="0" fill="#426779" stroke="#183345" stroke-width="1.4"/>
+<polyline points="243,380.67739286132263 243,324.67739286132263" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="235" y="317.67739286132263" font-size="16" fill="#183345" text-anchor="start" font-weight="400">fᵢ</text>
+<text x="606" y="198.252688172043" font-size="17" fill="#183345" text-anchor="middle" font-weight="650">P3</text>
+<rect x="591" y="242.252688172043" width="30" height="75" rx="0" fill="#F1F6F9" stroke="#426779" stroke-width="1.6"/>
+<polyline points="606,246.252688172043 613,252.852688172043 599,259.452688172043 613,266.052688172043 599,272.652688172043 613,279.252688172043 599,285.85268817204303 613,292.452688172043 599,299.052688172043 613,305.652688172043 606,312.252688172043" fill="none" stroke="#183345" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="606,221.252688172043 606,242.252688172043" fill="none" stroke="#183345" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="606,317.252688172043 606,390.3416863257573" fill="none" stroke="#183345" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="587" y="390.3416863257573" width="38" height="8" rx="0" fill="white" stroke="#183345" stroke-width="1.4"/>
+<polyline points="630,398.3416863257573 652,398.3416863257573" fill="none" stroke="#A35B27" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="630,430.3416863257573 652,430.3416863257573" fill="none" stroke="#A35B27" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="648,398.3416863257573 648,430.3416863257573" fill="none" stroke="#A35B27" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<text x="654" y="420.3416863257573" font-size="15" fill="#A35B27" text-anchor="start" font-weight="400">间隙</text>
+<rect x="402" y="249" width="38" height="75" rx="0" fill="#F0ECE6" stroke="#183345" stroke-width="1.7"/>
+<polyline points="421,214 421,247" fill="none" stroke="#183345" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="421,324 421,369.5836882207699" fill="none" stroke="#183345" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="405" y="369.5836882207699" width="32" height="7" rx="0" fill="#183345" stroke="#183345" stroke-width="1.6"/>
+<text x="421" y="184" font-size="17" fill="#183345" text-anchor="middle" font-weight="650">中心探头</text>
+<polyline points="466,372.5836882207699 466,317.5836882207699" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="471" y="306.5836882207699" font-size="16" fill="#183345" text-anchor="start" font-weight="400">Q</text>
+<text x="100" y="539" font-size="17" fill="#183345" text-anchor="start" font-weight="650">曲面壁板</text>
+<text x="73" y="592" font-size="15" fill="#53656E" text-anchor="start" font-weight="400">各支足绘于同一展开投影，载荷与间隙用于解释状态。</text>
+<rect x="782" y="125" width="268" height="94" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="797" y="151" font-size="19" fill="#183345" text-anchor="start" font-weight="650">几何压缩量</text>
+<text x="797" y="175" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">δᵢ = z + rᵢᵀψ − gᵢ</text>
+<text x="797" y="195" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">随位姿与局部壁面高度变化</text>
+<polyline points="916,219 916,251" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polygon points="917.5,251 1055,306.5 917.5,362 780,306.5" fill="#EAF3F8" stroke="#426779" stroke-width="1.6"/>
+<text x="917.5" y="311.5" font-size="16" fill="#183345" text-anchor="middle" font-weight="650">δᵢ &gt; 0？</text>
+<polyline points="916,362 916,387" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="936" y="382" font-size="15" fill="#183345" text-anchor="middle" font-weight="650">是</text>
+<rect x="783" y="387" width="267" height="77" rx="4" fill="#EAF3F8" stroke="#426779" stroke-width="1.5"/>
+<text x="798" y="413" font-size="19" fill="#183345" text-anchor="start" font-weight="650">压缩支足</text>
+<text x="798" y="437" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">fᵢ = kᵢ δᵢ</text>
+<polyline points="1055,306 1074,306 1074,517 1050,517" fill="none" stroke="#A35B27" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowW)"/>
+<text x="1070" y="486" font-size="13" fill="#A35B27" text-anchor="end" font-weight="400">否</text>
+<rect x="783" y="485" width="267" height="74" rx="4" fill="#FCF0E4" stroke="#A35B27" stroke-width="1.5"/>
+<text x="798" y="511" font-size="19" fill="#183345" text-anchor="start" font-weight="650">离壁支足</text>
+<text x="798" y="535" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">fᵢ = 0，保留间隙与足号</text>
+<rect x="57" y="625" width="1006" height="53" rx="0" fill="#EAF3F8" stroke="none" stroke-width="1.6"/>
+<text x="73" y="647" font-size="17" fill="#183345" text-anchor="start" font-weight="650">汇总到末端</text>
+<text x="73" y="668" font-size="15.2" fill="#183345" text-anchor="start" font-weight="400">N = Σ fᵢ + Q。由受力足的位置和载荷确定偏载，再用 ΔX = CF 分析平移–倾转耦合。</text>
+<polyline points="53,694 1067,694" fill="none" stroke="#C6D5DD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="560" y="735" font-size="23" fill="#183345" text-anchor="middle" font-weight="650">图 2-3  曲面接触中的局部压缩、间隙与载荷分配</text></g></svg>

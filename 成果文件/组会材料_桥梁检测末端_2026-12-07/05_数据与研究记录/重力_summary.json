@@ -1,0 +1,82 @@
+{
+  "source_rigid_bodies_sha256": "b23f20723f6d8b70a579d6d8b0867e9e505541376a33b71aef0c067d82fa4a09",
+  "seed": 20261210,
+  "gravity_m_s2": 9.80665,
+  "rigid_body_count": 57,
+  "nominal_generalized_gravity_positive_axis": {
+    "x": [
+      0.0,
+      0.0,
+      0.8278740274570092,
+      0.0,
+      0.0007199234119992642,
+      0.0,
+      0.0
+    ],
+    "y": [
+      0.0,
+      0.0,
+      0.0,
+      0.4453102127945423,
+      0.0,
+      0.0007199229116386085,
+      0.0
+    ],
+    "z": [
+      0.0,
+      1.6997041626829967,
+      0.0,
+      0.0,
+      -1.9142083966052273e-09,
+      5.946262419680231e-09,
+      0.027900494874666608
+    ]
+  },
+  "nominal_axis_loads_N": {
+    "x": 0.8278740274570092,
+    "y": 0.4453102127945423
+  },
+  "normal_force_lower_N": 5.408152592568725,
+  "probe_force_upper_N": 1.2,
+  "conservative_friction_capacity_N": 1.5928534073990535,
+  "existing_kt_N_m": 420.63435465642215,
+  "maximum_residual_gravity_for_reoptimized_band_N": 0.07394826143495997,
+  "kt_at_band_closure_N_m": 429.9712563527555,
+  "maximum_residual_gravity_for_existing_kt_N": 0.05714183838155992,
+  "minimum_compensation_fraction_reoptimized": {
+    "x": 0.910676915832101,
+    "y": 0.8339398933366069
+  },
+  "minimum_compensation_fraction_existing_kt": {
+    "x": 0.9309776167793509,
+    "y": 0.8716808266691963
+  },
+  "nominal_feedforward_target_offset_m": {
+    "x": -0.001968155996514417,
+    "y": -0.0010586634397903034
+  },
+  "virtual_work_max_force_error_N": 1.2518364123081938e-10,
+  "virtual_work_max_torque_error_Nm": 7.150227535979246e-11,
+  "lp_checks": 181,
+  "assumptions": {
+    "friction_coefficients": [
+      0.35,
+      0.1
+    ],
+    "free_disturbance_N": 0.6,
+    "guide_friction_bound_N": 0.1,
+    "free_deflection_allow_m": 0.002,
+    "wall_target_error_m": 0.003,
+    "stiffness_tolerance": 0.1
+  },
+  "meaning": "Extension of the previous two-load-case sufficient stiffness certificate: free drift under gravity+disturbance; wall hold under target error+gravity. Triangle-inequality worst directions; does not prove physical impossibility when certificate is empty.",
+  "limitations": [
+    "Nominal V4 linear cartridge rigid-body geometry; excludes coils/cables/couplant and enlarged candidate C",
+    "Wall roll is varied at zero relative tilt; potential check at finite tilt validates gravity mapping only, not full finite-pose dynamics",
+    "The free-load disturbance is not also added in the wall-hold load case; simultaneous disturbance needs a stricter budget",
+    "Gravity norm is generalized joint loading, not all moving mass times g at the wall",
+    "Translation band omits pad moment distribution; gravity torques are reported separately, not certified",
+    "Compensation is a hypothetical upstream spring target bias or mechanical counterbalance; joint position, attitude and real stiffness must be measured",
+    "No flight model or real sensor safety conclusion"
+  ]
+}

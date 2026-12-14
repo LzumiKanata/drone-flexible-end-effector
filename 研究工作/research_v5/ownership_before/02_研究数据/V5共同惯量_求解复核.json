@@ -1,0 +1,38 @@
+[
+  {
+    "configuration": "linear_gap2p522_f0p1",
+    "id": "42",
+    "probe_peak_relative_difference": 3.6374755856613114e-07,
+    "steady_absolute_difference": 1.2050831676990725e-07
+  },
+  {
+    "configuration": "linear_gap1p2_f0p1",
+    "id": "42",
+    "probe_peak_relative_difference": 3.637475717783212e-07,
+    "steady_absolute_difference": 2.744563065704142e-08
+  },
+  {
+    "configuration": "plateau_gap1p2_f0p1",
+    "id": "42",
+    "probe_peak_relative_difference": 3.5174947301832715e-07,
+    "steady_absolute_difference": 6.394206431004079e-08
+  },
+  {
+    "configuration": "preloaded_gap1p2_f0p1",
+    "id": "42",
+    "probe_peak_relative_difference": 5.173898497514602e-08,
+    "steady_absolute_difference": 4.197750835821523e-08
+  },
+  {
+    "configuration": "plateau_gap1p2_f0p2",
+    "id": "42",
+    "probe_peak_relative_difference": 1.3303406727978242e-07,
+    "steady_absolute_difference": 5.262541402650811e-09
+  },
+  {
+    "configuration": "preloaded_gap1p2_f0p2",
+    "id": "42",
+    "probe_peak_relative_difference": 2.639561845678828e-07,
+    "steady_absolute_difference": 2.834562196074586e-08
+  }
+]

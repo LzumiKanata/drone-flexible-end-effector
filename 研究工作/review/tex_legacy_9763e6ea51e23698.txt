@@ -1,0 +1,8 @@
+      xmin=0,xmax=0.65,ymin=0,ymax=2.2,
+      xmin=0,xmax=0.65,ymin=0,ymax=2.2,
+      title={三种末端的参数化冲击响应}]
+    \node[annotation,anchor=west] at (axis cs:.33,1.55) {刚性};
+    \node[annotation,anchor=west] at (axis cs:.40,1.15) {单轴弹性};
+    \node[annotation,anchor=west] at (axis cs:.46,0.72) {拟设计柔顺};
+  \filldraw[draw=none,fill=red] (71,41.5) rectangle (105.5,46.5);
+  \filldraw[draw=none,fill=magenta] (82.5,34.5) rectangle (128.5,39.5);

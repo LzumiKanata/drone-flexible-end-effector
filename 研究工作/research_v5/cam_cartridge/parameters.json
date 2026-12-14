@@ -1,0 +1,23 @@
+{
+  "preload_N": 0.98,
+  "slope_N_m": 20.0,
+  "spring_k_Nm_rad": 0.003,
+  "initial_spring_angle_rad": 0.6,
+  "pitch_radius_initial_mm": 15.0,
+  "roller_radius_mm": 1.5,
+  "stroke_mm": 4.0,
+  "cam_thickness_mm": 3.0,
+  "shaft_z_mm": 36.0,
+  "max_working_pressure_deg": 24.301170476253443,
+  "min_curvature_radius_mm": 8.954069425399755,
+  "min_offset_regular_factor": 0.8324784040935631,
+  "working_angle_deg": 66.17621724718433,
+  "solid_count": 23,
+  "package_envelope_mm": [
+    34,
+    20,
+    49
+  ],
+  "status": "Candidate: spring anchoring, keyed connection, fasteners and full assembly checks remain open",
+  "note": "Standalone enlarged cartridge; not a drop-in replacement for V4 diameter18 mm cartridge"
+}

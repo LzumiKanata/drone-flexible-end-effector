@@ -1,0 +1,1230 @@
+{
+  "method": "Four nominal clocking angles with the free probe tip aligned to V4; excludes deformable coils",
+  "checks": [
+    {
+      "mount_rotation_deg": 0,
+      "probe_tip_aligned": true,
+      "z_translation_mm": 6.478001398142929,
+      "overlaps": [
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 257.5845081335548
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 213.21660932050327
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 187.4166093205033
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "Y_fixed_frame",
+          "overlap_mm3": 178.681603864191
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "Y_fixed_frame",
+          "overlap_mm3": 167.97077367236534
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "X_moving_bridge",
+          "overlap_mm3": 166.12551200009221
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "X_moving_bridge",
+          "overlap_mm3": 148.27412834704867
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "40_gimbal_yoke",
+          "overlap_mm3": 144.67530720005533
+        },
+        {
+          "candidate_part": "01_working_cam",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 104.96956524278218
+        },
+        {
+          "candidate_part": "02_cam_shaft",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 88.54719849353951
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "42_inner_gimbal",
+          "overlap_mm3": 84.49747238735763
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 81.8815985612228
+        },
+        {
+          "candidate_part": "01_working_cam",
+          "original_part": "40_gimbal_yoke",
+          "overlap_mm3": 75.3919409536803
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 72.78361418583168
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "42_inner_gimbal",
+          "overlap_mm3": 57.84799835506142
+        },
+        {
+          "candidate_part": "06_tie_spacer_13_49",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 47.435764603053386
+        },
+        {
+          "candidate_part": "06_tie_spacer_-13_49",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 47.43576460305337
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 27.145899613346547
+        },
+        {
+          "candidate_part": "04_shaft_bearing_-8.5",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 23.78475838181472
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "X_fastener_-6_9",
+          "overlap_mm3": 23.617821275516718
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "X_fastener_6_9",
+          "overlap_mm3": 23.617821275516718
+        },
+        {
+          "candidate_part": "30_tie_stud_13_49",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 18.50160597510982
+        },
+        {
+          "candidate_part": "30_tie_stud_-13_49",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 18.501605975109804
+        },
+        {
+          "candidate_part": "21_spring_anchor",
+          "original_part": "X_moving_bridge",
+          "overlap_mm3": 14.65014036726196
+        },
+        {
+          "candidate_part": "04_shaft_bearing_-8.5",
+          "original_part": "Y_fixed_frame",
+          "overlap_mm3": 14.545554788182889
+        },
+        {
+          "candidate_part": "04_shaft_bearing_8.8",
+          "original_part": "Y_fixed_frame",
+          "overlap_mm3": 14.545554788182889
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "Y_rail_-14",
+          "overlap_mm3": 14.13716694115407
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "Y_rail_14",
+          "overlap_mm3": 14.13716694115407
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "Y_rail_-14",
+          "overlap_mm3": 14.137166941154067
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "Y_rail_14",
+          "overlap_mm3": 14.137166941154067
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "X_fastener_-6_-9",
+          "overlap_mm3": 9.908417814136767
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "X_fastener_6_-9",
+          "overlap_mm3": 9.908417814136767
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "Y_fastener_-6_9",
+          "overlap_mm3": 9.908417814136767
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "Y_fastener_-6_-9",
+          "overlap_mm3": 9.908417814136763
+        },
+        {
+          "candidate_part": "22_spring_drive_arm",
+          "original_part": "Y_fixed_frame",
+          "overlap_mm3": 7.832714271613837
+        },
+        {
+          "candidate_part": "02_cam_shaft",
+          "original_part": "Y_fixed_frame",
+          "overlap_mm3": 7.473873526111754
+        },
+        {
+          "candidate_part": "05_guide_bridge",
+          "original_part": "52_joint_standoff_150",
+          "overlap_mm3": 6.157521601035995
+        },
+        {
+          "candidate_part": "05_guide_bridge",
+          "original_part": "52_joint_standoff_30",
+          "overlap_mm3": 6.157521601035993
+        },
+        {
+          "candidate_part": "06_tie_spacer_13_15",
+          "original_part": "42_inner_gimbal",
+          "overlap_mm3": 5.387675699398715
+        },
+        {
+          "candidate_part": "06_tie_spacer_-13_15",
+          "original_part": "42_inner_gimbal",
+          "overlap_mm3": 5.38765397575263
+        },
+        {
+          "candidate_part": "22_spring_drive_arm",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 5.284983395810383
+        },
+        {
+          "candidate_part": "06_tie_spacer_-13_15",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 4.825687889349604
+        },
+        {
+          "candidate_part": "06_tie_spacer_13_15",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 4.825678597465909
+        },
+        {
+          "candidate_part": "23_shaft_retaining_collar_-9.1",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 3.5827697604598754
+        },
+        {
+          "candidate_part": "32_tie_nut_-13_49",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 3.26395007361495
+        },
+        {
+          "candidate_part": "32_tie_nut_13_49",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 3.2639500736149487
+        },
+        {
+          "candidate_part": "23_shaft_retaining_collar_-9.1",
+          "original_part": "Y_fixed_frame",
+          "overlap_mm3": 2.431506858243949
+        },
+        {
+          "candidate_part": "23_shaft_retaining_collar_10.8",
+          "original_part": "Y_fixed_frame",
+          "overlap_mm3": 2.431506858243949
+        },
+        {
+          "candidate_part": "04_shaft_bearing_8.8",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 2.3784758381815037
+        },
+        {
+          "candidate_part": "22_spring_drive_arm",
+          "original_part": "X_moving_bridge",
+          "overlap_mm3": 1.8617180116422336
+        },
+        {
+          "candidate_part": "30_tie_stud_13_15",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 0.6683673286212829
+        },
+        {
+          "candidate_part": "30_tie_stud_-13_15",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 0.6683673286212825
+        },
+        {
+          "candidate_part": "32_tie_nut_-13_15",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 0.48395864828293744
+        },
+        {
+          "candidate_part": "32_tie_nut_13_15",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 0.48395864828280705
+        },
+        {
+          "candidate_part": "01_working_cam",
+          "original_part": "X_moving_bridge",
+          "overlap_mm3": 0.24881540030186028
+        }
+      ]
+    },
+    {
+      "mount_rotation_deg": 30,
+      "probe_tip_aligned": true,
+      "z_translation_mm": 6.478001398142929,
+      "overlaps": [
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "Y_fixed_frame",
+          "overlap_mm3": 193.4020248635432
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "X_moving_bridge",
+          "overlap_mm3": 193.04144672862884
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "Y_fixed_frame",
+          "overlap_mm3": 186.31260560170122
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 185.6400578676506
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "X_moving_bridge",
+          "overlap_mm3": 161.57631939875097
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 159.67886801686385
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 153.77043839298284
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "40_gimbal_yoke",
+          "overlap_mm3": 119.84447412253303
+        },
+        {
+          "candidate_part": "01_working_cam",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 104.96956524278218
+        },
+        {
+          "candidate_part": "02_cam_shaft",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 102.43107761551116
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 94.87112766182206
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "40_gimbal_yoke",
+          "overlap_mm3": 82.35087412395183
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 76.48784538646835
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "42_inner_gimbal",
+          "overlap_mm3": 76.34523164648067
+        },
+        {
+          "candidate_part": "01_working_cam",
+          "original_part": "40_gimbal_yoke",
+          "overlap_mm3": 75.3919409536803
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "42_inner_gimbal",
+          "overlap_mm3": 57.8479983551261
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 53.98655185832149
+        },
+        {
+          "candidate_part": "06_tie_spacer_13_49",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 47.43576460305338
+        },
+        {
+          "candidate_part": "06_tie_spacer_-13_49",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 47.43576460305337
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "Y_fastener_6_9",
+          "overlap_mm3": 34.94908808401822
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "X_rail_14",
+          "overlap_mm3": 28.274333882324242
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "X_rail_-14",
+          "overlap_mm3": 24.074681577371102
+        },
+        {
+          "candidate_part": "04_shaft_bearing_-8.5",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 23.784758381814722
+        },
+        {
+          "candidate_part": "30_tie_stud_13_49",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 18.501605975109804
+        },
+        {
+          "candidate_part": "30_tie_stud_-13_49",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 18.5016059751098
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "Y_rail_-14",
+          "overlap_mm3": 16.324194278126967
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "Y_rail_14",
+          "overlap_mm3": 16.324194278070415
+        },
+        {
+          "candidate_part": "04_shaft_bearing_8.8",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 15.69476492417323
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "X_fastener_-6_9",
+          "overlap_mm3": 15.119353733123894
+        },
+        {
+          "candidate_part": "21_spring_anchor",
+          "original_part": "X_moving_bridge",
+          "overlap_mm3": 14.650140367261965
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "43_X_trunnion_-1",
+          "overlap_mm3": 12.196534408677048
+        },
+        {
+          "candidate_part": "04_shaft_bearing_8.8",
+          "original_part": "Y_fixed_frame",
+          "overlap_mm3": 10.46306058586016
+        },
+        {
+          "candidate_part": "04_shaft_bearing_-8.5",
+          "original_part": "Y_fixed_frame",
+          "overlap_mm3": 10.222995982185807
+        },
+        {
+          "candidate_part": "22_spring_drive_arm",
+          "original_part": "Y_fixed_frame",
+          "overlap_mm3": 7.319739293131533
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "52_joint_standoff_150",
+          "overlap_mm3": 6.961076017697368
+        },
+        {
+          "candidate_part": "06_tie_spacer_13_15",
+          "original_part": "42_inner_gimbal",
+          "overlap_mm3": 5.387675738416853
+        },
+        {
+          "candidate_part": "06_tie_spacer_-13_15",
+          "original_part": "42_inner_gimbal",
+          "overlap_mm3": 5.3876539757526025
+        },
+        {
+          "candidate_part": "22_spring_drive_arm",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 5.2849833958103805
+        },
+        {
+          "candidate_part": "06_tie_spacer_-13_15",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 4.825687889349634
+        },
+        {
+          "candidate_part": "06_tie_spacer_13_15",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 4.825667502435237
+        },
+        {
+          "candidate_part": "02_cam_shaft",
+          "original_part": "Y_fixed_frame",
+          "overlap_mm3": 4.379473848095831
+        },
+        {
+          "candidate_part": "23_shaft_retaining_collar_-9.1",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 4.27843665082278
+        },
+        {
+          "candidate_part": "04_shaft_bearing_8.8",
+          "original_part": "X_fastener_-6_9",
+          "overlap_mm3": 3.785181299936034
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "43_X_trunnion_1",
+          "overlap_mm3": 3.734213442675901
+        },
+        {
+          "candidate_part": "32_tie_nut_-13_49",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 3.2639500736149514
+        },
+        {
+          "candidate_part": "32_tie_nut_13_49",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 3.2639500736149465
+        },
+        {
+          "candidate_part": "06_tie_spacer_13_15",
+          "original_part": "52_joint_standoff_30",
+          "overlap_mm3": 3.031192391123909
+        },
+        {
+          "candidate_part": "23_shaft_retaining_collar_-9.1",
+          "original_part": "Y_fixed_frame",
+          "overlap_mm3": 2.43150685824395
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "44_Y_trunnion_1",
+          "overlap_mm3": 2.3691757413990455
+        },
+        {
+          "candidate_part": "22_spring_drive_arm",
+          "original_part": "X_moving_bridge",
+          "overlap_mm3": 1.8617180116422334
+        },
+        {
+          "candidate_part": "23_shaft_retaining_collar_10.8",
+          "original_part": "X_fastener_-6_9",
+          "overlap_mm3": 1.4327336457261297
+        },
+        {
+          "candidate_part": "23_shaft_retaining_collar_10.8",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 1.3409356658207638
+        },
+        {
+          "candidate_part": "02_cam_shaft",
+          "original_part": "X_fastener_-6_9",
+          "overlap_mm3": 1.0239330257657735
+        },
+        {
+          "candidate_part": "23_shaft_retaining_collar_10.8",
+          "original_part": "Y_fixed_frame",
+          "overlap_mm3": 0.9491658954907688
+        },
+        {
+          "candidate_part": "30_tie_stud_13_15",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 0.6683673286212829
+        },
+        {
+          "candidate_part": "30_tie_stud_-13_15",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 0.6683673286212826
+        },
+        {
+          "candidate_part": "02_cam_shaft",
+          "original_part": "X_fastener_6_-9",
+          "overlap_mm3": 0.6176634052092286
+        },
+        {
+          "candidate_part": "05_guide_bridge",
+          "original_part": "52_joint_standoff_30",
+          "overlap_mm3": 0.5395831145752006
+        },
+        {
+          "candidate_part": "32_tie_nut_-13_15",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 0.4839586482829385
+        },
+        {
+          "candidate_part": "32_tie_nut_13_15",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 0.48395864828280405
+        },
+        {
+          "candidate_part": "01_working_cam",
+          "original_part": "X_moving_bridge",
+          "overlap_mm3": 0.2488154003018575
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "Y_fastener_-6_-9",
+          "overlap_mm3": 0.20937346179358043
+        },
+        {
+          "candidate_part": "30_tie_stud_13_15",
+          "original_part": "52_joint_standoff_30",
+          "overlap_mm3": 0.09869604439550009
+        }
+      ]
+    },
+    {
+      "mount_rotation_deg": 60,
+      "probe_tip_aligned": true,
+      "z_translation_mm": 6.478001398142929,
+      "overlaps": [
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 201.74023072544674
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 200.85580887682
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "X_moving_bridge",
+          "overlap_mm3": 195.24068884311194
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "Y_fixed_frame",
+          "overlap_mm3": 167.9522828038222
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "Y_fixed_frame",
+          "overlap_mm3": 157.79718121850559
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 157.47962590390833
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 135.12805173469434
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "X_moving_bridge",
+          "overlap_mm3": 119.47668719495235
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "40_gimbal_yoke",
+          "overlap_mm3": 110.8512516844082
+        },
+        {
+          "candidate_part": "01_working_cam",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 104.96956524278218
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "40_gimbal_yoke",
+          "overlap_mm3": 102.84229780109902
+        },
+        {
+          "candidate_part": "02_cam_shaft",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 99.66728086334093
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "42_inner_gimbal",
+          "overlap_mm3": 85.07859606357188
+        },
+        {
+          "candidate_part": "01_working_cam",
+          "original_part": "40_gimbal_yoke",
+          "overlap_mm3": 75.3852632747132
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 68.5151673277323
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "42_inner_gimbal",
+          "overlap_mm3": 54.22211822883336
+        },
+        {
+          "candidate_part": "06_tie_spacer_13_49",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 47.4357646030534
+        },
+        {
+          "candidate_part": "06_tie_spacer_-13_49",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 47.43576460305337
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 41.51506674914993
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "X_fastener_-6_9",
+          "overlap_mm3": 34.94908808401693
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "Y_rail_14",
+          "overlap_mm3": 28.274333882299455
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "Y_rail_-14",
+          "overlap_mm3": 24.074681689427813
+        },
+        {
+          "candidate_part": "04_shaft_bearing_-8.5",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 23.784758381814722
+        },
+        {
+          "candidate_part": "04_shaft_bearing_8.8",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 19.082063237175095
+        },
+        {
+          "candidate_part": "30_tie_stud_13_49",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 18.501605975109825
+        },
+        {
+          "candidate_part": "30_tie_stud_-13_49",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 18.501605975109797
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "44_Y_trunnion_-1",
+          "overlap_mm3": 16.87020733549964
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "X_rail_14",
+          "overlap_mm3": 16.32419427811412
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "X_rail_-14",
+          "overlap_mm3": 16.324194278094325
+        },
+        {
+          "candidate_part": "21_spring_anchor",
+          "original_part": "X_moving_bridge",
+          "overlap_mm3": 14.650140367261963
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "Y_fastener_6_9",
+          "overlap_mm3": 11.307535888683867
+        },
+        {
+          "candidate_part": "04_shaft_bearing_8.8",
+          "original_part": "Y_fixed_frame",
+          "overlap_mm3": 7.585519098219068
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "46_Y_torsion_cartridge_-1",
+          "overlap_mm3": 7.248145889602674
+        },
+        {
+          "candidate_part": "02_cam_shaft",
+          "original_part": "Y_fastener_6_9",
+          "overlap_mm3": 6.265495582431239
+        },
+        {
+          "candidate_part": "05_guide_bridge",
+          "original_part": "52_joint_standoff_30",
+          "overlap_mm3": 6.157521601035995
+        },
+        {
+          "candidate_part": "05_guide_bridge",
+          "original_part": "52_joint_standoff_270",
+          "overlap_mm3": 6.157521601035994
+        },
+        {
+          "candidate_part": "06_tie_spacer_13_15",
+          "original_part": "42_inner_gimbal",
+          "overlap_mm3": 5.387675737901956
+        },
+        {
+          "candidate_part": "06_tie_spacer_-13_15",
+          "original_part": "42_inner_gimbal",
+          "overlap_mm3": 5.387653975752782
+        },
+        {
+          "candidate_part": "22_spring_drive_arm",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 5.284983395810379
+        },
+        {
+          "candidate_part": "06_tie_spacer_-13_15",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 4.6964157918364915
+        },
+        {
+          "candidate_part": "04_shaft_bearing_8.8",
+          "original_part": "Y_fastener_6_9",
+          "overlap_mm3": 4.313869043548886
+        },
+        {
+          "candidate_part": "23_shaft_retaining_collar_-9.1",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 4.299323712551807
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "46_Y_torsion_cartridge_1",
+          "overlap_mm3": 3.9296290841141914
+        },
+        {
+          "candidate_part": "02_cam_shaft",
+          "original_part": "Y_fastener_-6_-9",
+          "overlap_mm3": 3.8170623719740253
+        },
+        {
+          "candidate_part": "32_tie_nut_13_49",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 3.263950073614952
+        },
+        {
+          "candidate_part": "32_tie_nut_-13_49",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 3.2639500736149483
+        },
+        {
+          "candidate_part": "06_tie_spacer_13_15",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 3.0859772444839058
+        },
+        {
+          "candidate_part": "23_shaft_retaining_collar_10.8",
+          "original_part": "Y_fixed_frame",
+          "overlap_mm3": 2.4315068582439476
+        },
+        {
+          "candidate_part": "23_shaft_retaining_collar_10.8",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 2.3458326295002387
+        },
+        {
+          "candidate_part": "22_spring_drive_arm",
+          "original_part": "X_moving_bridge",
+          "overlap_mm3": 1.8617180116422345
+        },
+        {
+          "candidate_part": "23_shaft_retaining_collar_10.8",
+          "original_part": "Y_fastener_6_9",
+          "overlap_mm3": 1.855596667054956
+        },
+        {
+          "candidate_part": "02_cam_shaft",
+          "original_part": "Y_fixed_frame",
+          "overlap_mm3": 1.144600017644827
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "44_Y_trunnion_1",
+          "overlap_mm3": 1.0407847441664007
+        },
+        {
+          "candidate_part": "22_spring_drive_arm",
+          "original_part": "Y_fixed_frame",
+          "overlap_mm3": 0.8806141424644274
+        },
+        {
+          "candidate_part": "30_tie_stud_13_15",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 0.6683673286212832
+        },
+        {
+          "candidate_part": "06_tie_spacer_13_15",
+          "original_part": "46_Y_torsion_cartridge_1",
+          "overlap_mm3": 0.6091060760767092
+        },
+        {
+          "candidate_part": "30_tie_stud_-13_15",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 0.5884928778962283
+        },
+        {
+          "candidate_part": "32_tie_nut_-13_15",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 0.4839586482829389
+        },
+        {
+          "candidate_part": "32_tie_nut_13_15",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 0.48395864828280255
+        },
+        {
+          "candidate_part": "04_shaft_bearing_-8.5",
+          "original_part": "Y_fixed_frame",
+          "overlap_mm3": 0.2832545743046591
+        },
+        {
+          "candidate_part": "01_working_cam",
+          "original_part": "X_moving_bridge",
+          "overlap_mm3": 0.24881540030185945
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "X_fastener_6_-9",
+          "overlap_mm3": 0.20937346179358635
+        },
+        {
+          "candidate_part": "23_shaft_retaining_collar_-9.1",
+          "original_part": "Y_fixed_frame",
+          "overlap_mm3": 0.09955544710928192
+        },
+        {
+          "candidate_part": "30_tie_stud_-13_15",
+          "original_part": "46_Y_torsion_cartridge_-1",
+          "overlap_mm3": 0.010876620185117203
+        }
+      ]
+    },
+    {
+      "mount_rotation_deg": 90,
+      "probe_tip_aligned": true,
+      "z_translation_mm": 6.478001398142929,
+      "overlaps": [
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "X_moving_bridge",
+          "overlap_mm3": 293.1463289597666
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "Y_fixed_frame",
+          "overlap_mm3": 202.50566699772102
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 199.41660932050328
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 199.41660932050328
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "Y_fixed_frame",
+          "overlap_mm3": 183.67530720005533
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 130.56369117388002
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 112.71230752083628
+        },
+        {
+          "candidate_part": "02_cam_shaft",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 110.33993850358098
+        },
+        {
+          "candidate_part": "01_working_cam",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 104.96956524278222
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "40_gimbal_yoke",
+          "overlap_mm3": 87.67530720005533
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "42_inner_gimbal",
+          "overlap_mm3": 85.0785960635719
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 81.88159856122279
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "40_gimbal_yoke",
+          "overlap_mm3": 76.9644770082303
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 72.78361418583151
+        },
+        {
+          "candidate_part": "01_working_cam",
+          "original_part": "40_gimbal_yoke",
+          "overlap_mm3": 72.71952292616116
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "42_inner_gimbal",
+          "overlap_mm3": 57.84799835506147
+        },
+        {
+          "candidate_part": "06_tie_spacer_-13_49",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 47.43576460305337
+        },
+        {
+          "candidate_part": "06_tie_spacer_13_49",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 47.43576460305337
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "X_moving_bridge",
+          "overlap_mm3": 30.702081695967404
+        },
+        {
+          "candidate_part": "04_shaft_bearing_8.8",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 23.78475838181472
+        },
+        {
+          "candidate_part": "04_shaft_bearing_-8.5",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 23.784758381814715
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "Y_fastener_6_9",
+          "overlap_mm3": 23.61782127551673
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "Y_fastener_-6_9",
+          "overlap_mm3": 23.61782127551672
+        },
+        {
+          "candidate_part": "30_tie_stud_-13_49",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 18.501605975109804
+        },
+        {
+          "candidate_part": "30_tie_stud_13_49",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 18.501605975109797
+        },
+        {
+          "candidate_part": "21_spring_anchor",
+          "original_part": "X_moving_bridge",
+          "overlap_mm3": 14.650140367261963
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "X_rail_-14",
+          "overlap_mm3": 14.137166941154069
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "X_rail_14",
+          "overlap_mm3": 14.137166941154069
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "X_rail_14",
+          "overlap_mm3": 14.137166941154069
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "X_rail_-14",
+          "overlap_mm3": 14.137166941154067
+        },
+        {
+          "candidate_part": "04_shaft_bearing_8.8",
+          "original_part": "Y_fixed_frame",
+          "overlap_mm3": 13.090999309364612
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "X_fastener_6_-9",
+          "overlap_mm3": 9.908417814137476
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "X_fastener_6_9",
+          "overlap_mm3": 9.908417814137438
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "Y_fastener_6_-9",
+          "overlap_mm3": 9.908417814136781
+        },
+        {
+          "candidate_part": "03_side_plate_-8.5",
+          "original_part": "Y_fastener_-6_-9",
+          "overlap_mm3": 9.90841781413677
+        },
+        {
+          "candidate_part": "03_side_plate_8.8",
+          "original_part": "52_joint_standoff_150",
+          "overlap_mm3": 6.961076017697369
+        },
+        {
+          "candidate_part": "06_tie_spacer_13_15",
+          "original_part": "42_inner_gimbal",
+          "overlap_mm3": 5.3876757385336
+        },
+        {
+          "candidate_part": "06_tie_spacer_-13_15",
+          "original_part": "42_inner_gimbal",
+          "overlap_mm3": 5.38765397575281
+        },
+        {
+          "candidate_part": "22_spring_drive_arm",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 5.284983395810376
+        },
+        {
+          "candidate_part": "06_tie_spacer_-13_15",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 4.766839116486986
+        },
+        {
+          "candidate_part": "06_tie_spacer_13_15",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 4.76683855643666
+        },
+        {
+          "candidate_part": "23_shaft_retaining_collar_-9.1",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 4.299323712551813
+        },
+        {
+          "candidate_part": "23_shaft_retaining_collar_10.8",
+          "original_part": "Y_moving_bridge",
+          "overlap_mm3": 4.2993237125518124
+        },
+        {
+          "candidate_part": "32_tie_nut_13_49",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 3.263950073614951
+        },
+        {
+          "candidate_part": "32_tie_nut_-13_49",
+          "original_part": "X_fixed_frame",
+          "overlap_mm3": 3.26395007361495
+        },
+        {
+          "candidate_part": "02_cam_shaft",
+          "original_part": "Y_fixed_frame",
+          "overlap_mm3": 3.1201607924544454
+        },
+        {
+          "candidate_part": "06_tie_spacer_-13_15",
+          "original_part": "52_joint_standoff_270",
+          "overlap_mm3": 3.031146785509541
+        },
+        {
+          "candidate_part": "23_shaft_retaining_collar_10.8",
+          "original_part": "Y_fixed_frame",
+          "overlap_mm3": 2.431506858243949
+        },
+        {
+          "candidate_part": "22_spring_drive_arm",
+          "original_part": "X_moving_bridge",
+          "overlap_mm3": 1.8617180116422338
+        },
+        {
+          "candidate_part": "30_tie_stud_13_15",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 0.6683673286212833
+        },
+        {
+          "candidate_part": "30_tie_stud_-13_15",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 0.6683673286212829
+        },
+        {
+          "candidate_part": "05_guide_bridge",
+          "original_part": "52_joint_standoff_270",
+          "overlap_mm3": 0.5395831145750354
+        },
+        {
+          "candidate_part": "32_tie_nut_-13_15",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 0.48395864828293966
+        },
+        {
+          "candidate_part": "32_tie_nut_13_15",
+          "original_part": "41_outer_gimbal",
+          "overlap_mm3": 0.48395864828280155
+        },
+        {
+          "candidate_part": "23_shaft_retaining_collar_-9.1",
+          "original_part": "Y_fixed_frame",
+          "overlap_mm3": 0.40525114304065435
+        },
+        {
+          "candidate_part": "01_working_cam",
+          "original_part": "X_moving_bridge",
+          "overlap_mm3": 0.24881540030185767
+        },
+        {
+          "candidate_part": "30_tie_stud_-13_15",
+          "original_part": "52_joint_standoff_270",
+          "overlap_mm3": 0.09869644496270569
+        }
+      ]
+    }
+  ],
+  "conclusion": "Not a drop-in replacement at tested placements",
+  "limits": "Does not exhaust all translations/orientations or redesign options"
+}

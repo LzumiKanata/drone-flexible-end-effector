@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1120 792"><metadata>项目团队</metadata><rect width="1120" height="792" fill="white"/><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#426779"/></marker><marker id="arrowW" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#A35B27"/></marker></defs><g font-family="PingFang SC,Noto Sans CJK SC,sans-serif"><rect x="32" y="32" width="1056" height="728" rx="0" fill="white" stroke="#C6D5DD" stroke-width="1.2"/>
+<rect x="221" y="62" width="674" height="80" rx="4" fill="#EAF3F8" stroke="#426779" stroke-width="1.5"/>
+<text x="236" y="88" font-size="19" fill="#183345" text-anchor="start" font-weight="650">输入：桥侧面、曲面与箱梁内壁</text>
+<text x="236" y="112" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">壁面倾角、曲率、高差、探头包络及力与行程需求</text>
+<rect x="57" y="171" width="310" height="374" rx="0" fill="white" stroke="#C6D5DD" stroke-width="1.1"/>
+<rect x="57" y="171" width="310" height="49" rx="0" fill="#EAF3F8" stroke="none" stroke-width="1.6"/>
+<text x="75" y="203" font-size="20" fill="#183345" text-anchor="start" font-weight="650">接触与柔度模型</text>
+<rect x="75" y="242" width="274" height="79" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="90" y="268" font-size="19" fill="#183345" text-anchor="start" font-weight="650">接触载荷求解</text>
+<text x="90" y="292" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">式 (4.1)–(4.3)，三足及中心头</text>
+<rect x="75" y="336" width="274" height="79" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="90" y="362" font-size="19" fill="#183345" text-anchor="start" font-weight="650">形态参数扫查</text>
+<text x="90" y="386" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">跨距、预紧、倾角与局部高差</text>
+<polyline points="212.0,321 212.0,336" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="75" y="430" width="274" height="79" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="90" y="456" font-size="19" fill="#183345" text-anchor="start" font-weight="650">刚度矩阵</text>
+<text x="90" y="480" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">式 (4.4)，随 qₘ 变化</text>
+<polyline points="212.0,415 212.0,430" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="558,142 558,154 212,154 212,171" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="212,524 212,561 527,561 527,574" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="405" y="171" width="310" height="374" rx="0" fill="white" stroke="#C6D5DD" stroke-width="1.1"/>
+<rect x="405" y="171" width="310" height="49" rx="0" fill="#EAF3F8" stroke="none" stroke-width="1.6"/>
+<text x="423" y="203" font-size="20" fill="#183345" text-anchor="start" font-weight="650">结构与材料</text>
+<rect x="423" y="242" width="274" height="79" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="438" y="268" font-size="19" fill="#183345" text-anchor="start" font-weight="650">参数化 CAD</text>
+<text x="438" y="292" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">独立伸缩支足、双轴倾转</text>
+<rect x="423" y="336" width="274" height="79" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="438" y="362" font-size="19" fill="#183345" text-anchor="start" font-weight="650">有限元与材料对照</text>
+<text x="438" y="386" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">检查应力、变形、比刚度与耗能</text>
+<polyline points="560.0,321 560.0,336" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="423" y="430" width="274" height="79" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="438" y="456" font-size="19" fill="#183345" text-anchor="start" font-weight="650">轻量化与加工</text>
+<text x="438" y="480" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">冻结结构尺寸与记录版本</text>
+<polyline points="560.0,415 560.0,430" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="558,142 558,154 560,154 560,171" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="560,524 560,561 527,561 527,574" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="753" y="171" width="310" height="374" rx="0" fill="white" stroke="#C6D5DD" stroke-width="1.1"/>
+<rect x="753" y="171" width="310" height="49" rx="0" fill="#EAF3F8" stroke="none" stroke-width="1.6"/>
+<text x="771" y="203" font-size="20" fill="#183345" text-anchor="start" font-weight="650">单元标定与回填</text>
+<rect x="771" y="242" width="274" height="79" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="786" y="268" font-size="19" fill="#183345" text-anchor="start" font-weight="650">单模块与整机样机</text>
+<text x="786" y="292" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">核查装配、行程和传感器就位</text>
+<rect x="771" y="336" width="274" height="79" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="786" y="362" font-size="19" fill="#183345" text-anchor="start" font-weight="650">刚度与回差标定</text>
+<text x="786" y="386" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">同时记录预紧保持与三足分流</text>
+<polyline points="908.0,321 908.0,336" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="771" y="430" width="274" height="79" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="786" y="456" font-size="19" fill="#183345" text-anchor="start" font-weight="650">实测参数回填</text>
+<text x="786" y="480" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">代回式 (4.1)–(4.4)</text>
+<polyline points="908.0,415 908.0,430" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="558,142 558,154 908,154 908,171" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="908,524 908,561 527,561 527,574" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polygon points="527.0,574 684,628.5 527.0,683 370,628.5" fill="#EAF3F8" stroke="#426779" stroke-width="1.6"/>
+<text x="527.0" y="623.5" font-size="16" fill="#183345" text-anchor="middle" font-weight="650">模型与标定</text>
+<text x="527.0" y="643.5" font-size="16" fill="#183345" text-anchor="middle" font-weight="400">达到预定误差要求？</text>
+<rect x="751" y="580" width="286" height="89" rx="4" fill="#FCF0E4" stroke="#A35B27" stroke-width="1.5"/>
+<text x="766" y="606" font-size="19" fill="#183345" text-anchor="start" font-weight="650">修正并复核</text>
+<text x="766" y="630" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">更新参数、尺寸或传感器位置</text>
+<polyline points="684,629 751,629" fill="none" stroke="#A35B27" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowW)"/>
+<text x="717" y="618" font-size="15" fill="#A35B27" text-anchor="middle" font-weight="650">否</text>
+<polyline points="1037,624 1051,624 1051,556 907,556 907,527" fill="none" stroke="#A35B27" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" marker-end="url(#arrowW)"/>
+<rect x="68" y="581" width="233" height="90" rx="4" fill="#EAF3F8" stroke="#426779" stroke-width="1.5"/>
+<text x="83" y="607" font-size="19" fill="#183345" text-anchor="start" font-weight="650">输出配置规则</text>
+<text x="83" y="631" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">模块数量、跨距和接触垫</text>
+<polyline points="370,628 301,628" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="337" y="616" font-size="15" fill="#183345" text-anchor="middle" font-weight="650">是</text>
+<polyline points="53,694 1067,694" fill="none" stroke="#C6D5DD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="560" y="735" font-size="23" fill="#183345" text-anchor="middle" font-weight="650">图 4-2  柔顺末端参数化设计、校核与标定回填路线</text></g></svg>

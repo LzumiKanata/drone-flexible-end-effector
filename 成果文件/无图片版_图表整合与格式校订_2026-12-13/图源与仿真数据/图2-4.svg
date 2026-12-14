@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1120 792"><metadata>项目团队</metadata><rect width="1120" height="792" fill="white"/><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#426779"/></marker><marker id="arrowW" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#A35B27"/></marker></defs><g font-family="PingFang SC,Noto Sans CJK SC,sans-serif"><rect x="32" y="32" width="1056" height="728" rx="0" fill="white" stroke="#C6D5DD" stroke-width="1.2"/>
+<rect x="57" y="65" width="310" height="524" rx="0" fill="white" stroke="#C6D5DD" stroke-width="1.1"/>
+<rect x="57" y="65" width="310" height="49" rx="0" fill="#EAF3F8" stroke="none" stroke-width="1.6"/>
+<text x="75" y="97" font-size="20" fill="#183345" text-anchor="start" font-weight="650">输入与同步</text>
+<rect x="405" y="65" width="310" height="524" rx="0" fill="white" stroke="#C6D5DD" stroke-width="1.1"/>
+<rect x="405" y="65" width="310" height="49" rx="0" fill="#EAF3F8" stroke="none" stroke-width="1.6"/>
+<text x="423" y="97" font-size="20" fill="#183345" text-anchor="start" font-weight="650">状态解算</text>
+<rect x="753" y="65" width="310" height="524" rx="0" fill="white" stroke="#C6D5DD" stroke-width="1.1"/>
+<rect x="753" y="65" width="310" height="49" rx="0" fill="#EAF3F8" stroke="none" stroke-width="1.6"/>
+<text x="771" y="97" font-size="20" fill="#183345" text-anchor="start" font-weight="650">动力分配</text>
+<rect x="77" y="139" width="270" height="91" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="92" y="165" font-size="19" fill="#183345" text-anchor="start" font-weight="650">中心与三足测力</text>
+<text x="92" y="189" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">中心六维力、三足局部载荷</text>
+<polyline points="347,184 365,184" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="77" y="245" width="270" height="91" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="92" y="271" font-size="19" fill="#183345" text-anchor="start" font-weight="650">位姿与形态</text>
+<text x="92" y="295" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">IMU、倾角、滑轨位移和速度</text>
+<polyline points="347,290 365,290" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="77" y="351" width="270" height="91" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="92" y="377" font-size="19" fill="#183345" text-anchor="start" font-weight="650">多向测距</text>
+<text x="92" y="401" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">壁距、局部法向与近壁几何</text>
+<polyline points="347,396 365,396" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="365,184 365,499" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="77" y="457" width="270" height="91" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="92" y="483" font-size="19" fill="#183345" text-anchor="start" font-weight="650">统一时基</text>
+<text x="92" y="507" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">校验时标、零点、坐标及符号</text>
+<polyline points="365,499 347,499" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="425" y="139" width="270" height="91" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="440" y="165" font-size="19" fill="#183345" text-anchor="start" font-weight="650">剥离测量偏置</text>
+<text x="440" y="189" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">w_c = w_m − w_inertial − w_0</text>
+<rect x="425" y="245" width="270" height="91" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="440" y="271" font-size="19" fill="#183345" text-anchor="start" font-weight="650">坐标转换及汇聚</text>
+<text x="440" y="295" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">转换至基座并保留各足量</text>
+<polyline points="560.0,230 560.0,245" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="425" y="351" width="270" height="91" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="440" y="377" font-size="19" fill="#183345" text-anchor="start" font-weight="650">联合状态特征</text>
+<text x="440" y="401" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">力、矩、倾角、行程、壁距</text>
+<polyline points="560.0,336 560.0,351" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="425" y="457" width="270" height="91" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="440" y="483" font-size="19" fill="#183345" text-anchor="start" font-weight="650">判定稳定裕度</text>
+<text x="440" y="507" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">识别偏载、离壁、滑移与触限</text>
+<polyline points="560.0,442 560.0,457" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="773" y="139" width="270" height="91" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="788" y="165" font-size="19" fill="#183345" text-anchor="start" font-weight="650">构造目标总力矩</text>
+<text x="788" y="189" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">姿态、期望接触与近壁修正</text>
+<rect x="773" y="245" width="270" height="91" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="788" y="271" font-size="19" fill="#183345" text-anchor="start" font-weight="650">更新 A(qₘ) 与权重</text>
+<text x="788" y="295" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">形态、重心与接触状态</text>
+<polyline points="908.0,230 908.0,245" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="773" y="351" width="270" height="91" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="788" y="377" font-size="19" fill="#183345" text-anchor="start" font-weight="650">带约束优化</text>
+<text x="788" y="401" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">推力上下限、变化率、平滑项</text>
+<polyline points="908.0,336 908.0,351" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="773" y="457" width="270" height="91" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="788" y="483" font-size="19" fill="#183345" text-anchor="start" font-weight="650">执行与反馈</text>
+<text x="788" y="507" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">重新采集位姿和各足载荷</text>
+<polyline points="908.0,442 908.0,457" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="347,519 385,519 385,183 425,183" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="695,499 735,499 735,183 773,183" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="911,559 911,607 216,607 216,559" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" marker-end="url(#arrow)"/>
+<text x="563" y="602" font-size="15" fill="#183345" text-anchor="middle" font-weight="650">测量反馈</text>
+<rect x="57" y="625" width="1006" height="53" rx="0" fill="#FCF0E4" stroke="none" stroke-width="1.6"/>
+<text x="73" y="647" font-size="17" fill="#183345" text-anchor="start" font-weight="650">异常处理</text>
+<text x="73" y="668" font-size="15.2" fill="#183345" text-anchor="start" font-weight="400">预警时降低接触载荷并恢复姿态。接近饱和时优先保证姿态，视条件卸载重对准或回撤。</text>
+<polyline points="53,694 1067,694" fill="none" stroke="#C6D5DD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="560" y="735" font-size="23" fill="#183345" text-anchor="middle" font-weight="650">图 2-4  多源感知、接触状态估计与旋翼动力分配</text></g></svg>

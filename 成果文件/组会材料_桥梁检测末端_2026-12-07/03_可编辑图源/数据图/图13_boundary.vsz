@@ -1,0 +1,396 @@
+# Veusz 4.2.1 native plot document
+Set('width', '17cm')
+Set('height', '10cm')
+Set('StyleSheet/Font/font', 'Heiti SC')
+Set('StyleSheet/Font/size', '10pt')
+Set('width', '20cm')
+Set('height', '12cm')
+ImportString('P0case(numeric)', '''
+0.8200000000000001
+1.82
+2.82
+3.82
+4.82
+5.82
+6.82
+7.82
+''')
+ImportString('P0static_friction_margin(numeric)', '''
+-0.02016562571210745
+0.7200695038976686
+0.0693637635539377
+0.8095988931637133
+-0.21762235003886832
+0.6391498682091548
+-0.13292879944097047
+0.7238434188070533
+''')
+ImportString('P0probe_steady(numeric)', '''
+1.105753868856308
+1.161165214541228
+1.1124557176866865
+1.167867063371606
+1.1088346730446372
+1.1729695670256952
+1.1151745283443137
+1.179309422325371
+''')
+ImportString('Qcase(numeric)', '''
+1
+2
+3
+4
+5
+6
+7
+8
+''')
+ImportString('Qstatic_friction_margin(numeric)', '''
+0.3745741867246961
+0.8854821880374901
+0.5302180333636888
+1.0411260346764823
+0.13373933574973407
+0.7349543803605441
+0.28349399647976004
+0.8847090410905696
+''')
+ImportString('Qprobe_steady(numeric)', '''
+1.139940379414646
+1.1781851191487067
+1.1515913192915337
+1.189836059025595
+1.1408046537158125
+1.1858094546707005
+1.1520147502671794
+1.197019551222068
+''')
+ImportString('QFcase(numeric)', '''
+1.18
+2.18
+3.18
+4.18
+5.18
+6.18
+7.18
+8.18
+''')
+ImportString('QFstatic_friction_margin(numeric)', '''
+0.3815883769834163
+0.9012152852789885
+0.5398883134359338
+1.0595153493613725
+0.14090287217535113
+0.7523101699388457
+0.2931962275705591
+0.9046036583487287
+''')
+ImportString('QFprobe_steady(numeric)', '''
+1.1108322408249265
+1.112894450082274
+1.1114606923536086
+1.113522371960676
+1.1108786788577683
+1.1133049133795616
+1.1114832716176297
+1.1139089504650157
+''')
+Add('page', name='p')
+To('p')
+Add('grid', name='panels')
+To('panels')
+Set('columns', 2)
+Set('leftMargin', '0cm')
+Set('rightMargin', '0cm')
+Set('topMargin', '0cm')
+Set('bottomMargin', '0cm')
+Add('graph', name='cases0')
+To('cases0')
+Set('leftMargin', '1.65cm')
+Set('rightMargin', '.35cm')
+Set('topMargin', '.45cm')
+Set('bottomMargin', '1.55cm')
+To('x')
+Set('label', '末段保守摩擦余量 / N')
+Set('min', -0.4)
+Set('max', 1.3)
+Set('Label/size', '10pt')
+Set('TickLabels/size', '9pt')
+To('..')
+To('y')
+Set('label', '离散规定工况编号')
+Set('min', 0.4)
+Set('max', 8.6)
+Set('Label/size', '10pt')
+Set('TickLabels/size', '9pt')
+Set('GridLines/hide', False)
+Set('GridLines/color', '#E5E9ED')
+To('..')
+To('x')
+Set('TickLabels/size', '10pt')
+Set('Label/size', '11pt')
+Set('MinorTicks/hide', True)
+To('..')
+To('y')
+Set('TickLabels/size', '10pt')
+Set('Label/size', '11pt')
+Set('MinorTicks/hide', True)
+To('..')
+Set('topMargin', '.9cm')
+To('y')
+Set('MajorTicks/manualTicks', [1, 2, 3, 4, 5, 6, 7, 8])
+To('..')
+Add('xy', name='observationsP0')
+To('observationsP0')
+Set('xData', 'P0static_friction_margin')
+Set('yData', 'P0case')
+Set('key', 'P0')
+Set('PlotLine/color', '#0072B2')
+Set('PlotLine/style', 'solid')
+Set('PlotLine/width', '1.3pt')
+Set('PlotLine/hide', True)
+Set('marker', 'circle')
+Set('markerSize', '2pt')
+Set('MarkerLine/hide', True)
+Set('MarkerFill/color', '#0072B2')
+To('..')
+To('observationsP0')
+Set('marker', 'circle')
+Set('markerSize', '4.7pt')
+Set('MarkerLine/hide', False)
+Set('MarkerLine/color', '#0072B2')
+Set('MarkerFill/color', '#FFFFFF')
+To('..')
+Add('xy', name='observationsQ')
+To('observationsQ')
+Set('xData', 'Qstatic_friction_margin')
+Set('yData', 'Qcase')
+Set('key', 'Q')
+Set('PlotLine/color', '#D55E00')
+Set('PlotLine/style', 'solid')
+Set('PlotLine/width', '1.3pt')
+Set('PlotLine/hide', True)
+Set('marker', 'circle')
+Set('markerSize', '2pt')
+Set('MarkerLine/hide', True)
+Set('MarkerFill/color', '#D55E00')
+To('..')
+To('observationsQ')
+Set('marker', 'square')
+Set('markerSize', '4.7pt')
+Set('MarkerLine/hide', False)
+Set('MarkerLine/color', '#D55E00')
+Set('MarkerFill/color', '#FFFFFF')
+To('..')
+Add('xy', name='observationsQF')
+To('observationsQF')
+Set('xData', 'QFstatic_friction_margin')
+Set('yData', 'QFcase')
+Set('key', 'QF')
+Set('PlotLine/color', '#009E73')
+Set('PlotLine/style', 'solid')
+Set('PlotLine/width', '1.3pt')
+Set('PlotLine/hide', True)
+Set('marker', 'circle')
+Set('markerSize', '2pt')
+Set('MarkerLine/hide', True)
+Set('MarkerFill/color', '#009E73')
+To('..')
+To('observationsQF')
+Set('marker', 'diamond')
+Set('markerSize', '4.7pt')
+Set('MarkerLine/hide', False)
+Set('MarkerLine/color', '#009E73')
+Set('MarkerFill/color', '#FFFFFF')
+To('..')
+ImportString('limitx00(numeric)', '''
+0.0
+0.0
+''')
+ImportString('limity00(numeric)', '''
+0.4
+8.6
+''')
+Add('xy', name='limit0')
+To('limit0')
+Set('xData', 'limitx00')
+Set('yData', 'limity00')
+Set('key', '')
+Set('PlotLine/color', '#66717C')
+Set('PlotLine/style', 'dashed')
+Set('PlotLine/width', '1.3pt')
+Set('PlotLine/hide', False)
+Set('marker', 'none')
+Set('markerSize', '2pt')
+Set('MarkerLine/hide', True)
+Set('MarkerFill/color', '#66717C')
+To('..')
+Add('label', name='panel')
+To('panel')
+Set('label', '(a)')
+Set('xPos', [0.03])
+Set('yPos', [1.045])
+Set('Text/size', '11pt')
+Set('Text/color', '#202831')
+To('..')
+Add('key', name='legend')
+To('legend')
+Set('Border/hide', True)
+Set('Background/hide', True)
+Set('Text/size', '9pt')
+Set('horzPosn', 'left')
+Set('vertPosn', 'top')
+To('..')
+To('..')
+Add('graph', name='cases1')
+To('cases1')
+Set('leftMargin', '1.65cm')
+Set('rightMargin', '.35cm')
+Set('topMargin', '.45cm')
+Set('bottomMargin', '1.55cm')
+To('x')
+Set('label', '稳定段探头力 / N')
+Set('min', 0.75)
+Set('max', 1.3)
+Set('Label/size', '10pt')
+Set('TickLabels/size', '9pt')
+To('..')
+To('y')
+Set('label', '离散规定工况编号')
+Set('min', 0.4)
+Set('max', 8.6)
+Set('Label/size', '10pt')
+Set('TickLabels/size', '9pt')
+Set('GridLines/hide', False)
+Set('GridLines/color', '#E5E9ED')
+To('..')
+To('x')
+Set('TickLabels/size', '10pt')
+Set('Label/size', '11pt')
+Set('MinorTicks/hide', True)
+To('..')
+To('y')
+Set('TickLabels/size', '10pt')
+Set('Label/size', '11pt')
+Set('MinorTicks/hide', True)
+To('..')
+Set('topMargin', '.9cm')
+To('y')
+Set('MajorTicks/manualTicks', [1, 2, 3, 4, 5, 6, 7, 8])
+To('..')
+Add('xy', name='observationsP0')
+To('observationsP0')
+Set('xData', 'P0probe_steady')
+Set('yData', 'P0case')
+Set('key', 'P0')
+Set('PlotLine/color', '#0072B2')
+Set('PlotLine/style', 'solid')
+Set('PlotLine/width', '1.3pt')
+Set('PlotLine/hide', True)
+Set('marker', 'circle')
+Set('markerSize', '2pt')
+Set('MarkerLine/hide', True)
+Set('MarkerFill/color', '#0072B2')
+To('..')
+To('observationsP0')
+Set('marker', 'circle')
+Set('markerSize', '4.7pt')
+Set('MarkerLine/hide', False)
+Set('MarkerLine/color', '#0072B2')
+Set('MarkerFill/color', '#FFFFFF')
+To('..')
+Add('xy', name='observationsQ')
+To('observationsQ')
+Set('xData', 'Qprobe_steady')
+Set('yData', 'Qcase')
+Set('key', 'Q')
+Set('PlotLine/color', '#D55E00')
+Set('PlotLine/style', 'solid')
+Set('PlotLine/width', '1.3pt')
+Set('PlotLine/hide', True)
+Set('marker', 'circle')
+Set('markerSize', '2pt')
+Set('MarkerLine/hide', True)
+Set('MarkerFill/color', '#D55E00')
+To('..')
+To('observationsQ')
+Set('marker', 'square')
+Set('markerSize', '4.7pt')
+Set('MarkerLine/hide', False)
+Set('MarkerLine/color', '#D55E00')
+Set('MarkerFill/color', '#FFFFFF')
+To('..')
+Add('xy', name='observationsQF')
+To('observationsQF')
+Set('xData', 'QFprobe_steady')
+Set('yData', 'QFcase')
+Set('key', 'QF')
+Set('PlotLine/color', '#009E73')
+Set('PlotLine/style', 'solid')
+Set('PlotLine/width', '1.3pt')
+Set('PlotLine/hide', True)
+Set('marker', 'circle')
+Set('markerSize', '2pt')
+Set('MarkerLine/hide', True)
+Set('MarkerFill/color', '#009E73')
+To('..')
+To('observationsQF')
+Set('marker', 'diamond')
+Set('markerSize', '4.7pt')
+Set('MarkerLine/hide', False)
+Set('MarkerLine/color', '#009E73')
+Set('MarkerFill/color', '#FFFFFF')
+To('..')
+ImportString('limitx10(numeric)', '''
+0.8
+0.8
+''')
+ImportString('limity10(numeric)', '''
+0.4
+8.6
+''')
+Add('xy', name='limit0')
+To('limit0')
+Set('xData', 'limitx10')
+Set('yData', 'limity10')
+Set('key', '')
+Set('PlotLine/color', '#66717C')
+Set('PlotLine/style', 'dashed')
+Set('PlotLine/width', '1.3pt')
+Set('PlotLine/hide', False)
+Set('marker', 'none')
+Set('markerSize', '2pt')
+Set('MarkerLine/hide', True)
+Set('MarkerFill/color', '#66717C')
+To('..')
+ImportString('limitx11(numeric)', '''
+1.2
+1.2
+''')
+ImportString('limity11(numeric)', '''
+0.4
+8.6
+''')
+Add('xy', name='limit1')
+To('limit1')
+Set('xData', 'limitx11')
+Set('yData', 'limity11')
+Set('key', '')
+Set('PlotLine/color', '#66717C')
+Set('PlotLine/style', 'dashed')
+Set('PlotLine/width', '1.3pt')
+Set('PlotLine/hide', False)
+Set('marker', 'none')
+Set('markerSize', '2pt')
+Set('MarkerLine/hide', True)
+Set('MarkerFill/color', '#66717C')
+To('..')
+Add('label', name='panel')
+To('panel')
+Set('label', '(b)')
+Set('xPos', [0.03])
+Set('yPos', [1.045])
+Set('Text/size', '11pt')
+Set('Text/color', '#202831')
+To('..')
+

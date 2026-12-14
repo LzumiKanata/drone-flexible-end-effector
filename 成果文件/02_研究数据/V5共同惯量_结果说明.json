@@ -1,0 +1,67 @@
+{
+  "seed": 20261209,
+  "summary": {
+    "linear_gap2p522_f0p1": {
+      "n": 96,
+      "success": 86,
+      "probe_min": 0.7506383728505459,
+      "probe_max": 1.2389924127179335,
+      "probe_peak_max": 1.5125425063467404,
+      "total_peak_max": 14.281737655354574,
+      "stroke_max_mm": 3.5967545848758657
+    },
+    "linear_gap1p2_f0p1": {
+      "n": 96,
+      "success": 0,
+      "probe_min": 0.32715553912431156,
+      "probe_max": 0.7526746185385237,
+      "probe_peak_max": 1.5125425063467428,
+      "total_peak_max": 14.388021715856754,
+      "stroke_max_mm": 2.319405479300255
+    },
+    "plateau_gap1p2_f0p1": {
+      "n": 96,
+      "success": 96,
+      "probe_min": 0.8939128538251783,
+      "probe_max": 1.1015925054067406,
+      "probe_peak_max": 1.5354504801926832,
+      "total_peak_max": 14.192247633191315,
+      "stroke_max_mm": 2.300177722296766
+    },
+    "preloaded_gap1p2_f0p1": {
+      "n": 96,
+      "success": 96,
+      "probe_min": 0.8698804514414462,
+      "probe_max": 1.0784312265355063,
+      "probe_peak_max": 1.9985257098483626,
+      "total_peak_max": 14.098251861541723,
+      "stroke_max_mm": 2.302683913959341
+    },
+    "plateau_gap1p2_f0p2": {
+      "n": 96,
+      "success": 96,
+      "probe_min": 0.8374816079359632,
+      "probe_max": 1.0926028617249972,
+      "probe_peak_max": 1.620246260015696,
+      "total_peak_max": 14.177960700872717,
+      "stroke_max_mm": 2.2920348757301205
+    },
+    "preloaded_gap1p2_f0p2": {
+      "n": 96,
+      "success": 96,
+      "probe_min": 0.8126839026596925,
+      "probe_max": 1.0686170848522123,
+      "probe_peak_max": 2.065438420628561,
+      "total_peak_max": 14.101807847832971,
+      "stroke_max_mm": 2.2945238332144346
+    }
+  },
+  "elapsed_s": 410.3445372581482,
+  "limitations": [
+    "Common local V4 CAD inertia, not the enlarged B cartridge inertia or an integrated B assembly",
+    "Small-angle contact model and a constant nominal inertia matrix; not a finite-angle multibody proof",
+    "No experiment or flight data; no unconditional reliability interpretation",
+    "Scenarios sampled from specified uniform ranges, not field probabilities",
+    "4mm common mechanical stop; mass is a correlated 0.9-1.1 geometric-density scale"
+  ]
+}

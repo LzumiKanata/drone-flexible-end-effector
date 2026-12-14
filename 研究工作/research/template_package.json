@@ -1,0 +1,137 @@
+[
+  {
+    "name": "[Content_Types].xml",
+    "size": 2216,
+    "sha256": "e83cb595ab5ac513712c0584aae4417559b51b13ac5f3c6b490526735add3732"
+  },
+  {
+    "name": "_rels/",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "_rels/.rels",
+    "size": 737,
+    "sha256": "514e1846381cb6bcfff105a4b0a17d666cf0ed1f0c120bff73b82226ab7ed977"
+  },
+  {
+    "name": "docProps/",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "docProps/app.xml",
+    "size": 634,
+    "sha256": "e4274295cc203258a34f9e18d28d27b521e52da7094b141f413a8bcdfdba064a"
+  },
+  {
+    "name": "docProps/core.xml",
+    "size": 633,
+    "sha256": "a0fded8b9cc8f836597edb6453381a03a4e862ff656e3bb13d0787331d0fdc0c"
+  },
+  {
+    "name": "docProps/custom.xml",
+    "size": 747,
+    "sha256": "eeb2b9b5ece5810f8f61db3d737c4ba741396a56defd022f93611c6a7ed00f76"
+  },
+  {
+    "name": "word/",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "word/_rels/",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "word/_rels/document.xml.rels",
+    "size": 1073,
+    "sha256": "42ae7f7c9ca9ebcc1b57fc114f4e3984446525d1917f50f41ae0404c9419d04c"
+  },
+  {
+    "name": "word/_rels/fontTable.xml.rels",
+    "size": 817,
+    "sha256": "7ef4cc2d22c5d89562930bc30f7690b70caea625b49f51c774b8d2b1fad821fd"
+  },
+  {
+    "name": "word/document.xml",
+    "size": 149775,
+    "sha256": "2db29772692ad8cf3519304c665497d6893e858206cfe67a0abb61a4ee096e59"
+  },
+  {
+    "name": "word/fonts/",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "word/fonts/font1.odttf",
+    "size": 178992,
+    "sha256": "4dd1c86c6dd36c8d8c6486bc55ecae4db400e878ade463209cf095be33e87ba7"
+  },
+  {
+    "name": "word/fonts/font2.odttf",
+    "size": 71384,
+    "sha256": "4f4916878d3eb8a9f1a95f4f84bcbc793ed98416860b2b581041f063b6ab7b08"
+  },
+  {
+    "name": "word/fonts/font3.odttf",
+    "size": 165348,
+    "sha256": "c68a0bec22c69a8ce0ec26a3f98ff8639666c5a546eea7553dbcebc6513540d9"
+  },
+  {
+    "name": "word/fonts/font4.odttf",
+    "size": 21544,
+    "sha256": "b8fd075c36adf9ec654fd55ba6afff93fe2637db29199a198ce958fff0f8773f"
+  },
+  {
+    "name": "word/fonts/font5.odttf",
+    "size": 39416,
+    "sha256": "90e45fd4e6871671d1a64279ddcacad4c9228e37cc5bb9be95548ade113fb795"
+  },
+  {
+    "name": "word/fontTable.xml",
+    "size": 3996,
+    "sha256": "06da4c3d8b94129babf2bcece9dae329282c34c839a4d82c523c33ac010e35be"
+  },
+  {
+    "name": "word/footer1.xml",
+    "size": 1833,
+    "sha256": "303f198c9d3522e6e5b90c6ffa72000eb85ee872e6b1db8753c60e5f538462a9"
+  },
+  {
+    "name": "word/media/",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "word/media/image1.png",
+    "size": 91556,
+    "sha256": "de6d197584ff8d2abf97434b699abf25c2b7a1193b9868b59d5a499cdfdc3438"
+  },
+  {
+    "name": "word/numbering.xml",
+    "size": 1627,
+    "sha256": "8a8e74d3d23c28e9e81928d84eeb1c107c2b941a5eddb2507789baee27d62039"
+  },
+  {
+    "name": "word/settings.xml",
+    "size": 3916,
+    "sha256": "ef9133799e3c7edffd02278a55af93c1eef59dd8e085234470c3412ecddd4a44"
+  },
+  {
+    "name": "word/styles.xml",
+    "size": 27938,
+    "sha256": "763d3fb8ff40f6c97652353838a05a495acd7b9ae959f1370d41bb6678482708"
+  },
+  {
+    "name": "word/theme/",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "word/theme/theme1.xml",
+    "size": 6436,
+    "sha256": "2157ebaa401af49c0c9b80ad88ccbad4dbe486136a0b3f4bddc77de976340c33"
+  }
+]

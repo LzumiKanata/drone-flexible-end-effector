@@ -1,0 +1,9 @@
+{
+  "pages": 40,
+  "figure_book_pages": 18,
+  "ownership_files": 154,
+  "zip_integrity": "passed",
+  "source_hashes": "passed",
+  "pdf_content_unchanged_by_metadata": true,
+  "visual_review": "19 modified pages checked; 21 unchanged pages matched reviewed baseline"
+}

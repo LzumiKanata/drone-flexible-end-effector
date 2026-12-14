@@ -1,0 +1,130 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="Desktop">
+  <!-- 项目团队 -->
+  <diagram name="图02_总体技术路线" id="figure">
+    <mxGraphModel background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" value="明确检测头、平台接口与载荷窗口" vertex="1" style="rounded=0;fillColor=#F2F2F2;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=24;fontStyle=1;spacing=5;">
+          <mxGeometry as="geometry" x="230" y="10" width="490" height="68" />
+        </mxCell>
+        <mxCell id="3" parent="1" edge="1" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#202020;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="475" y="78" />
+            <mxPoint as="targetPoint" x="153" y="143" />
+            <Array as="points">
+              <mxPoint x="475" y="109" />
+              <mxPoint x="153" y="109" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4" parent="1" value="载荷分流&lt;br&gt;四接触、抗滑与姿态判据" vertex="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=22;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="10" y="143" width="286" height="81" />
+        </mxCell>
+        <mxCell id="5" parent="1" edge="1" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#202020;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="153" y="224" />
+            <mxPoint as="targetPoint" x="475" y="286" />
+            <Array as="points">
+              <mxPoint x="153" y="253" />
+              <mxPoint x="475" y="253" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6" parent="1" edge="1" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#202020;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="475" y="78" />
+            <mxPoint as="targetPoint" x="476" y="143" />
+            <Array as="points">
+              <mxPoint x="475" y="109" />
+              <mxPoint x="476" y="109" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7" parent="1" value="探头力律&lt;br&gt;两档突出量、回差与损失" vertex="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=22;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="333" y="143" width="286" height="81" />
+        </mxCell>
+        <mxCell id="8" parent="1" edge="1" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#202020;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="476" y="224" />
+            <mxPoint as="targetPoint" x="475" y="286" />
+            <Array as="points">
+              <mxPoint x="476" y="253" />
+              <mxPoint x="475" y="253" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9" parent="1" edge="1" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#202020;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="475" y="78" />
+            <mxPoint as="targetPoint" x="799" y="143" />
+            <Array as="points">
+              <mxPoint x="475" y="109" />
+              <mxPoint x="799" y="109" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="10" parent="1" value="结构与标定&lt;br&gt;关键尺寸、惯量与双路测力" vertex="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=22;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="656" y="143" width="286" height="81" />
+        </mxCell>
+        <mxCell id="11" parent="1" edge="1" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#202020;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="799" y="224" />
+            <mxPoint as="targetPoint" x="475" y="286" />
+            <Array as="points">
+              <mxPoint x="799" y="253" />
+              <mxPoint x="475" y="253" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="12" parent="1" value="同工况台架对照｜刚性、单轴、复合柔顺" vertex="1" style="rounded=0;fillColor=#F2F2F2;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=1;spacing=5;">
+          <mxGeometry as="geometry" x="230" y="286" width="490" height="67" />
+        </mxCell>
+        <mxCell id="13" parent="1" edge="1" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#202020;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="475" y="353" />
+            <mxPoint as="targetPoint" x="475" y="385" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="14" parent="1" value="测量和模型是否满足&lt;br&gt;预先确认的接触判据？" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=20;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="323" y="385" width="304" height="102" />
+        </mxCell>
+        <mxCell id="15" parent="1" edge="1" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#202020;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="475" y="487" />
+            <mxPoint as="targetPoint" x="475" y="537" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="16" parent="1" value="是" vertex="1" style="text;fillColor=none;strokeColor=none;strokeWidth=1.6;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=20;fontStyle=0;spacing=0;">
+          <mxGeometry as="geometry" x="487" y="492" width="39" height="31" />
+        </mxCell>
+        <mxCell id="17" parent="1" value="记录适用范围、失效工况与接口条件" vertex="1" style="rounded=0;fillColor=#F2F2F2;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=1;spacing=5;">
+          <mxGeometry as="geometry" x="230" y="537" width="490" height="67" />
+        </mxCell>
+        <mxCell id="18" parent="1" edge="1" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#202020;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="627" y="436" />
+            <mxPoint as="targetPoint" x="683" y="436" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="19" parent="1" value="否" vertex="1" style="text;fillColor=none;strokeColor=none;strokeWidth=1.6;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=20;fontStyle=0;spacing=0;">
+          <mxGeometry as="geometry" x="636" y="396" width="39" height="31" />
+        </mxCell>
+        <mxCell id="20" parent="1" value="核查测量与参数&lt;br&gt;保留原工况后复测" vertex="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=20;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="683" y="396" width="218" height="80" />
+        </mxCell>
+        <mxCell id="21" parent="1" edge="1" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#202020;dashed=1;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="901" y="436" />
+            <mxPoint as="targetPoint" x="720" y="320" />
+            <Array as="points">
+              <mxPoint x="939" y="436" />
+              <mxPoint x="939" y="320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

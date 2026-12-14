@@ -1,0 +1,69 @@
+{
+  "rotating_parts": [
+    {
+      "name": "01_working_cam",
+      "mass_kg": 0.002679001799984106,
+      "axis_y_inertia_kg_m2": 1.4258127677825474e-07
+    },
+    {
+      "name": "02_cam_shaft",
+      "mass_kg": 0.001214200834355885,
+      "axis_y_inertia_kg_m2": 1.3463984596018837e-09
+    },
+    {
+      "name": "22_spring_drive_arm",
+      "mass_kg": 0.00012503993344289535,
+      "axis_y_inertia_kg_m2": 1.1081797029467845e-09
+    },
+    {
+      "name": "23_shaft_retaining_collar_-9.1",
+      "mass_kg": 5.784256725651764e-05,
+      "axis_y_inertia_kg_m2": 2.484598555220405e-10
+    },
+    {
+      "name": "23_shaft_retaining_collar_10.8",
+      "mass_kg": 5.784256725651764e-05,
+      "axis_y_inertia_kg_m2": 2.484598555219977e-10
+    }
+  ],
+  "plunger_parts": [
+    {
+      "name": "10_follower_fork",
+      "mass_kg": 0.0003932588499176532
+    },
+    {
+      "name": "11_probe_guide_rod",
+      "mass_kg": 0.0008878140839044756
+    },
+    {
+      "name": "12_probe_envelope",
+      "mass_kg": 0.0005428672105403163
+    },
+    {
+      "name": "13_roller",
+      "mass_kg": 0.00013983071821495796
+    },
+    {
+      "name": "14_roller_pin",
+      "mass_kg": 6.341088786776071e-05
+    }
+  ],
+  "cam_axis_inertia_kg_m2": 1.4553277465184745e-07,
+  "physical_plunger_mass_kg": 0.0020271817504451638,
+  "reflected_mass_min_kg": 0.005754485149673199,
+  "reflected_mass_max_kg": 0.04105174133771939,
+  "reflected_to_physical_mass_range": [
+    2.8386626647608333,
+    20.250646656968243
+  ],
+  "coordinate_relation": "r=z_carrier-z_probe; cam absolute rotation about Y is phi(r)-psi_x",
+  "kinetic_term": "T_cam = 0.5*Jcam*(phi_prime(r)*r_dot-psi_x_dot)^2",
+  "mass_matrix_update": "M += Jcam*b*b^T, b=phi_prime*e_r-e_psi_x",
+  "convective_term": "c_cam=Jcam*b*phi_second*r_dot^2",
+  "limitations": [
+    "Only cam-axis rotation and plunger physical mass are extracted here; complete assembly kinematics and inertia remain required",
+    "Earlier common-inertia force-law comparisons intentionally omitted this rotational inertia and cannot represent actual B dynamics",
+    "Bearing inertia, rotor compliance and support deformation not included",
+    "Not a measured effective mass or proof of performance"
+  ]
+}

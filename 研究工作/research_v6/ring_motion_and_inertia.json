@@ -1,0 +1,229 @@
+{
+  "owner": "项目团队",
+  "candidate_height_mm": 6,
+  "nominal_y_bore_ligament_mm": 0.9,
+  "old_component_solids": 2,
+  "new_component_solids": 1,
+  "added_mass_g": 2.1680361767844407,
+  "new_ring_mass_properties": {
+    "mass_kg": 0.006061978610456738,
+    "center_m": [
+      -3.7938986028822713e-07,
+      2.072726198995059e-07,
+      0.024999930988104102
+    ],
+    "centroid_inertia_kg_m2": [
+      [
+        7.891173006979622e-07,
+        5.903467574427178e-13,
+        -4.053548954759283e-12
+      ],
+      [
+        5.903467574427178e-13,
+        8.264601975718712e-07,
+        1.0117713021017217e-12
+      ],
+      [
+        -4.053548954759283e-12,
+        1.0117713021017217e-12,
+        1.5773231126661909e-06
+      ]
+    ]
+  },
+  "delta_nominal_mass_matrix": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0021680361767844407,
+      0.0,
+      0.0,
+      0.0,
+      6.501321696442264e-10,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0021680361767844407,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0021680361767844407,
+      0.0,
+      4.693712240581929e-10,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      6.501321696442264e-10,
+      0.0,
+      4.693712240581929e-10,
+      0.0,
+      2.95110238206639e-07,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "revised_nominal_mass_matrix": [
+    [
+      0.8,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.17548962538070134,
+      0.0,
+      0.0,
+      -1.9520217380054735e-10,
+      1.2564542404070552e-09,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.08658769298678992,
+      0.0,
+      7.341175753703265e-05,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.04757704055590447,
+      0.0,
+      7.341217588369022e-05,
+      0.0
+    ],
+    [
+      0.0,
+      -1.952021738003356e-10,
+      7.341175753703265e-05,
+      0.0,
+      2.194267780697584e-06,
+      -2.4849036016859747e-21,
+      0.0
+    ],
+    [
+      0.0,
+      1.2564542404070552e-09,
+      0.0,
+      7.341217588369022e-05,
+      -2.4782861567855504e-21,
+      3.1133128624148257e-06,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0028450586973467213
+    ]
+  ],
+  "positive_definite": true,
+  "motion_checks": [
+    {
+      "pose": "home",
+      "bounding_box_filtered_intersections": 14,
+      "overlaps_over_1e_6_mm3": []
+    },
+    {
+      "pose": "normal_limit",
+      "bounding_box_filtered_intersections": 14,
+      "overlaps_over_1e_6_mm3": []
+    },
+    {
+      "pose": "x_limit",
+      "bounding_box_filtered_intersections": 14,
+      "overlaps_over_1e_6_mm3": []
+    },
+    {
+      "pose": "y_limit",
+      "bounding_box_filtered_intersections": 14,
+      "overlaps_over_1e_6_mm3": []
+    },
+    {
+      "pose": "tilt_x+",
+      "bounding_box_filtered_intersections": 19,
+      "overlaps_over_1e_6_mm3": []
+    },
+    {
+      "pose": "tilt_x-",
+      "bounding_box_filtered_intersections": 19,
+      "overlaps_over_1e_6_mm3": []
+    },
+    {
+      "pose": "tilt_y+",
+      "bounding_box_filtered_intersections": 15,
+      "overlaps_over_1e_6_mm3": []
+    },
+    {
+      "pose": "tilt_y-",
+      "bounding_box_filtered_intersections": 15,
+      "overlaps_over_1e_6_mm3": []
+    },
+    {
+      "pose": "combined",
+      "bounding_box_filtered_intersections": 18,
+      "overlaps_over_1e_6_mm3": []
+    },
+    {
+      "pose": "probe_half",
+      "bounding_box_filtered_intersections": 14,
+      "overlaps_over_1e_6_mm3": []
+    },
+    {
+      "pose": "probe_limit",
+      "bounding_box_filtered_intersections": 14,
+      "overlaps_over_1e_6_mm3": []
+    }
+  ],
+  "limitations": [
+    "Ring-only change to the V4 reference; frozen meeting files are unchanged",
+    "Eleven discrete configurations, not continuous collision or tolerance proof",
+    "Coils are excluded from these collision checks, as in the source motion audit",
+    "0.9 mm nominal ligament is geometric remaining material, not verified allowable strength",
+    "Actual material, machining, bore fit, stiffness, fatigue and complete dynamics require further validation",
+    "Earlier scenario data retain the earlier mass/inertia; they are not results for this revision"
+  ]
+}

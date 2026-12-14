@@ -1,0 +1,21 @@
+{
+  "source_sha256": "d27353fac29cd704fcf4aeede03924584edb866e3753ffc82373b94acb9813b3",
+  "changed_parts": [
+    "word/document.xml",
+    "word/styles.xml",
+    "word/settings.xml",
+    "word/media/image1.png",
+    "word/media/image2.png",
+    "word/media/image3.png",
+    "word/media/image4.png",
+    "word/media/image5.png",
+    "word/media/image6.png",
+    "word/media/image9.png",
+    "word/media/image10.png",
+    "word/media/image11.png",
+    "word/media/image12.png",
+    "word/footer1.xml"
+  ],
+  "paragraph_edits": 74,
+  "table_cell_edits": 76
+}

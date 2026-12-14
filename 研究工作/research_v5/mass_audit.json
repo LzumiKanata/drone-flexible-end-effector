@@ -1,0 +1,23 @@
+{
+  "module_geometric_mass_g": {
+    "fixed": 100.4045216836297,
+    "normal": 92.34238956585787,
+    "x_carriage": 39.08947568530769,
+    "y_carriage": 20.54075991561849,
+    "tilt_x": 6.395358615073157,
+    "tilt_xy": 15.706650405360117,
+    "probe_carriage": 3.0660638701478966
+  },
+  "total_geometric_mass_g": 277.5452197409949,
+  "moving_geometric_mass_g": 177.14069805736523,
+  "old_tip_mass_range_g": [
+    50,
+    150
+  ],
+  "old_nominal_tip_mass_g": 80,
+  "notes": [
+    "Density estimates exclude cables, couplant and purchased component details",
+    "Translation/rotation equivalent mass must be mapped by actual joints; a lumped sum is not the full mass matrix",
+    "Do not equate rendering material with measured material density"
+  ]
+}

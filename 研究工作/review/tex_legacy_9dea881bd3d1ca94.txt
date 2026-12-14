@@ -1,0 +1,2 @@
+  \filldraw[draw=none,fill=red] (71,41.5) rectangle (105.5,46.5);
+  \filldraw[draw=none,fill=magenta] (82.5,34.5) rectangle (128.5,39.5);

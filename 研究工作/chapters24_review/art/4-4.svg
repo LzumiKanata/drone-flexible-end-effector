@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1120 792"><metadata>项目团队</metadata><rect width="1120" height="792" fill="white"/><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#426779"/></marker><marker id="arrowW" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#A35B27"/></marker></defs><g font-family="PingFang SC,Noto Sans CJK SC,sans-serif"><rect x="32" y="32" width="1056" height="728" rx="0" fill="white" stroke="#C6D5DD" stroke-width="1.2"/>
+<rect x="57" y="64" width="25" height="25" rx="3" fill="#183345" stroke="none" stroke-width="1.6"/>
+<text x="69.5" y="82" font-size="15" fill="white" text-anchor="middle" font-weight="650">a</text>
+<text x="93" y="83" font-size="20" fill="#183345" text-anchor="start" font-weight="650">四个测量点到基座坐标系</text>
+<rect x="608" y="64" width="25" height="25" rx="3" fill="#183345" stroke="none" stroke-width="1.6"/>
+<text x="620.5" y="82" font-size="15" fill="white" text-anchor="middle" font-weight="650">b</text>
+<text x="644" y="83" font-size="20" fill="#183345" text-anchor="start" font-weight="650">状态驱动的动力分配</text>
+<polyline points="579,115 579,578" fill="none" stroke="#C6D5DD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="298" cy="314" r="140" fill="#F6F9FB" stroke="#183345" stroke-width="2.6"/>
+<circle cx="298" cy="314" r="101" fill="none" stroke="#53656E" stroke-width="1.2" stroke-dasharray="10 6"/>
+<circle cx="298" cy="314" r="31" fill="#EAF3F8" stroke="#183345" stroke-width="2"/>
+<circle cx="298.0" cy="213.0" r="20" fill="#EAF4FA" stroke="#426779" stroke-width="1.75"/>
+<polyline points="298,314 298.0,213.0" fill="none" stroke="#426779" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<polyline points="298.0,213.0 298.0,179.33333333333334" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="320.0" y="204.0" font-size="15" fill="#183345" text-anchor="start" font-weight="650">P1</text>
+<circle cx="385.4685657822283" cy="364.5" r="20" fill="#EAF4FA" stroke="#426779" stroke-width="1.75"/>
+<polyline points="298,314 385.4685657822283,364.5" fill="none" stroke="#426779" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<polyline points="385.4685657822283,364.5 414.62475437630445,381.3333333333333" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="407.4685657822283" y="355.5" font-size="15" fill="#183345" text-anchor="start" font-weight="650">P2</text>
+<circle cx="210.53143421777168" cy="364.5" r="20" fill="#EAF4FA" stroke="#426779" stroke-width="1.75"/>
+<polyline points="298,314 210.53143421777168,364.5" fill="none" stroke="#426779" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<polyline points="210.53143421777168,364.5 181.37524562369558,381.3333333333333" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="232.53143421777168" y="355.5" font-size="15" fill="#183345" text-anchor="start" font-weight="650">P3</text>
+<text x="298" y="319" font-size="16" fill="#183345" text-anchor="middle" font-weight="650">Q</text>
+<polyline points="298,314 364,314" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="298,314 298,244" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="369" y="320" font-size="16" fill="#183345" text-anchor="start" font-weight="400">x_E</text>
+<text x="272" y="239" font-size="16" fill="#183345" text-anchor="start" font-weight="400">y_E</text>
+<text x="66" y="145" font-size="16" fill="#53656E" text-anchor="start" font-weight="400">局部坐标已校正零点、重力与时标。</text>
+<text x="66" y="495" font-size="16" fill="#183345" text-anchor="start" font-weight="400">旋转到 E 后，由 Jᵢᵀ 汇聚力及力矩（式 4.5–4.6）。</text>
+<text x="66" y="525" font-size="16" fill="#183345" text-anchor="start" font-weight="400">rᵢ 用于偏载判定，Sμ = Fₜ/(μFₙ) 用于滑移判定。</text>
+<text x="66" y="552" font-size="16" fill="#53656E" text-anchor="start" font-weight="400">保留各足读数及接触状态，便于复核离壁。</text>
+<rect x="610" y="122" width="418" height="88" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="625" y="148" font-size="19" fill="#183345" text-anchor="start" font-weight="650">特征与状态</text>
+<text x="625" y="172" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">力、力矩、倾角、行程、壁距与持续时间</text>
+<text x="625" y="192" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">判定软接触、对准、稳持或异常</text>
+<polyline points="438,313 564,313 564,165 610,165" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="610" y="248" width="418" height="87" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="625" y="274" font-size="19" fill="#183345" text-anchor="start" font-weight="650">构造期望合力与力矩</text>
+<text x="625" y="298" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">w_d = w_att + w_contact + w_aero</text>
+<text x="625" y="318" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">随末端形态更新 A(qₘ)，按稳定裕度调权</text>
+<polyline points="817,210 817,248" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="610" y="373" width="418" height="86" rx="4" fill="#EAF3F8" stroke="#426779" stroke-width="1.5"/>
+<text x="625" y="399" font-size="19" fill="#183345" text-anchor="start" font-weight="650">约束求解</text>
+<text x="625" y="423" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">0 ≤ uᵢ ≤ uᵢ,max，且限制推力变化率</text>
+<text x="625" y="443" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">保留推力饱和、接触丢失与控制残差</text>
+<polyline points="817,335 817,373" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="610" y="495" width="418" height="70" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="625" y="521" font-size="19" fill="#183345" text-anchor="start" font-weight="650">仿真与半实物验证</text>
+<text x="625" y="545" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">记录旋翼指令、姿态与各足载荷</text>
+<polyline points="817,459 817,495" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="1028,530 1060,530 1060,158 1028,158" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" marker-end="url(#arrow)"/>
+<text x="1051" y="387" font-size="14" fill="#183345" text-anchor="end" font-weight="400">反馈</text>
+<rect x="57" y="611" width="1006" height="53" rx="0" fill="#EAF3F8" stroke="none" stroke-width="1.6"/>
+<text x="73" y="633" font-size="17" fill="#183345" text-anchor="start" font-weight="650">复核关注点</text>
+<text x="73" y="654" font-size="15.2" fill="#183345" text-anchor="start" font-weight="400">使用同一方向和时间基准复算合力与力矩。足端卸载或接触丢失时保留失败工况。</text>
+<polyline points="53,694 1067,694" fill="none" stroke="#C6D5DD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="560" y="735" font-size="23" fill="#183345" text-anchor="middle" font-weight="650">图 4-4  接触测量的坐标汇聚、状态判定与约束分配</text></g></svg>

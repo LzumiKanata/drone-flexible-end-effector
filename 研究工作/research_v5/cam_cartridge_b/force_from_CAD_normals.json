@@ -1,0 +1,149 @@
+[
+  {
+    "retraction_mm": 0.0,
+    "target_N": 0.956,
+    "from_CAD_normal_N": 0.9560003621985367,
+    "relative_error": 3.788687622579438e-07,
+    "contact_normal_perpendicularity": 0.0
+  },
+  {
+    "retraction_mm": 0.2,
+    "target_N": 0.96,
+    "from_CAD_normal_N": 0.9600000000573299,
+    "relative_error": 5.971866519812372e-11,
+    "contact_normal_perpendicularity": 0.0
+  },
+  {
+    "retraction_mm": 0.4,
+    "target_N": 0.964,
+    "from_CAD_normal_N": 0.9640000000267155,
+    "relative_error": 2.7713193657842393e-11,
+    "contact_normal_perpendicularity": 0.0
+  },
+  {
+    "retraction_mm": 0.6,
+    "target_N": 0.968,
+    "from_CAD_normal_N": 0.9680000000134954,
+    "relative_error": 1.394155681625367e-11,
+    "contact_normal_perpendicularity": 0.0
+  },
+  {
+    "retraction_mm": 0.8,
+    "target_N": 0.972,
+    "from_CAD_normal_N": 0.9720000000073561,
+    "relative_error": 7.568020284528151e-12,
+    "contact_normal_perpendicularity": 5.551115123125783e-17
+  },
+  {
+    "retraction_mm": 1.0,
+    "target_N": 0.976,
+    "from_CAD_normal_N": 0.9760000000045399,
+    "relative_error": 4.651561467517613e-12,
+    "contact_normal_perpendicularity": 0.0
+  },
+  {
+    "retraction_mm": 1.2,
+    "target_N": 0.98,
+    "from_CAD_normal_N": 0.9800000000025968,
+    "relative_error": 2.649807810814532e-12,
+    "contact_normal_perpendicularity": 5.551115123125783e-17
+  },
+  {
+    "retraction_mm": 1.4000000000000001,
+    "target_N": 0.984,
+    "from_CAD_normal_N": 0.984000000001553,
+    "relative_error": 1.5782316736236474e-12,
+    "contact_normal_perpendicularity": 0.0
+  },
+  {
+    "retraction_mm": 1.6,
+    "target_N": 0.988,
+    "from_CAD_normal_N": 0.9880000000009247,
+    "relative_error": 9.359359890792437e-13,
+    "contact_normal_perpendicularity": 0.0
+  },
+  {
+    "retraction_mm": 1.8,
+    "target_N": 0.992,
+    "from_CAD_normal_N": 0.9920000000000034,
+    "relative_error": 3.469446951953614e-15,
+    "contact_normal_perpendicularity": 0.0
+  },
+  {
+    "retraction_mm": 2.0,
+    "target_N": 0.996,
+    "from_CAD_normal_N": 0.9960000000001396,
+    "relative_error": 1.401154961801026e-13,
+    "contact_normal_perpendicularity": 5.551115123125783e-17
+  },
+  {
+    "retraction_mm": 2.2,
+    "target_N": 1.0,
+    "from_CAD_normal_N": 0.999999999999669,
+    "relative_error": 3.3095748364075916e-13,
+    "contact_normal_perpendicularity": 0.0
+  },
+  {
+    "retraction_mm": 2.4,
+    "target_N": 1.004,
+    "from_CAD_normal_N": 1.0040000000000284,
+    "relative_error": 2.8308475528290844e-14,
+    "contact_normal_perpendicularity": 0.0
+  },
+  {
+    "retraction_mm": 2.6,
+    "target_N": 1.008,
+    "from_CAD_normal_N": 1.0079999999998095,
+    "relative_error": 1.8900225300166354e-13,
+    "contact_normal_perpendicularity": 0.0
+  },
+  {
+    "retraction_mm": 2.8000000000000003,
+    "target_N": 1.012,
+    "from_CAD_normal_N": 1.0119999999995255,
+    "relative_error": 4.688827279889248e-13,
+    "contact_normal_perpendicularity": 0.0
+  },
+  {
+    "retraction_mm": 3.0,
+    "target_N": 1.016,
+    "from_CAD_normal_N": 1.0159999999997373,
+    "relative_error": 2.5854209412038584e-13,
+    "contact_normal_perpendicularity": 0.0
+  },
+  {
+    "retraction_mm": 3.2,
+    "target_N": 1.02,
+    "from_CAD_normal_N": 1.0199999999994824,
+    "relative_error": 5.074372294904392e-13,
+    "contact_normal_perpendicularity": 0.0
+  },
+  {
+    "retraction_mm": 3.4,
+    "target_N": 1.024,
+    "from_CAD_normal_N": 1.0239999999995566,
+    "relative_error": 4.3303034769071047e-13,
+    "contact_normal_perpendicularity": 0.0
+  },
+  {
+    "retraction_mm": 3.6,
+    "target_N": 1.028,
+    "from_CAD_normal_N": 1.027999999999735,
+    "relative_error": 2.579000566930811e-13,
+    "contact_normal_perpendicularity": 0.0
+  },
+  {
+    "retraction_mm": 3.8000000000000003,
+    "target_N": 1.032,
+    "from_CAD_normal_N": 1.03199999999916,
+    "relative_error": 8.139483918908851e-13,
+    "contact_normal_perpendicularity": 0.0
+  },
+  {
+    "retraction_mm": 4.0,
+    "target_N": 1.036,
+    "from_CAD_normal_N": 1.0359999949499294,
+    "relative_error": 4.874585505727828e-09,
+    "contact_normal_perpendicularity": 0.0
+  }
+]

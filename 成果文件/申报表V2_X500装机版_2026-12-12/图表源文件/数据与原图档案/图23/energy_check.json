@@ -1,0 +1,6 @@
+{
+  "max_step_increase_J": -3.608866737999511e-09,
+  "initial_energy_J": 0.005076344679325466,
+  "final_energy_J": 0.0007245826742370276,
+  "solver": "The solver successfully reached the end of the integration interval."
+}

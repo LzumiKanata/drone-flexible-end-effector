@@ -1,0 +1,26 @@
+{
+  "pages": 40,
+  "final_review_pages": [
+    9,
+    10,
+    12,
+    19,
+    20,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    36,
+    37
+  ],
+  "other_pages_pixel_identical_to_reviewed_baseline": true,
+  "visual_review_status": "最终release改动页已逐组查看，无越界或空白技术页"
+}

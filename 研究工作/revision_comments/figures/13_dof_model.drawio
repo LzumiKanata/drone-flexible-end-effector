@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="Electron" agent="draw.io 32.8.0" version="32.8.0">
+  <diagram name="13_dof_model" id="13_dof_model">
+    <mxGraphModel dx="1120" dy="650" grid="1" gridSize="10" page="1" pageWidth="1120" pageHeight="650" math="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c2" value="(a) 七坐标机械连接与接触支路" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=25;fontColor=#222222;strokeColor=#222222;strokeWidth=2;fillColor=#FFFFFF;spacing=8;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="10" y="5" width="1100" height="45" />
+        </mxCell>
+        <mxCell id="c3" value="平台&lt;br&gt;z&lt;sub&gt;b&lt;/sub&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=22;fontColor=#222222;strokeColor=#222222;strokeWidth=2;fillColor=#F2F2F2;spacing=8;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="15" y="95" width="190" height="95" />
+        </mxCell>
+        <mxCell id="c4" value="法向载体&lt;br&gt;z" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=22;fontColor=#222222;strokeColor=#222222;strokeWidth=2;fillColor=#F2F2F2;spacing=8;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="240" y="95" width="190" height="95" />
+        </mxCell>
+        <mxCell id="c5" value="双切向滑台&lt;br&gt;u&lt;sub&gt;x&lt;/sub&gt;，u&lt;sub&gt;y&lt;/sub&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=22;fontColor=#222222;strokeColor=#222222;strokeWidth=2;fillColor=#F2F2F2;spacing=8;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="465" y="95" width="190" height="95" />
+        </mxCell>
+        <mxCell id="c6" value="双轴倾转&lt;br&gt;ψ&lt;sub&gt;x&lt;/sub&gt;，ψ&lt;sub&gt;y&lt;/sub&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=22;fontColor=#222222;strokeColor=#222222;strokeWidth=2;fillColor=#F2F2F2;spacing=8;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="690" y="95" width="190" height="95" />
+        </mxCell>
+        <mxCell id="c7" value="独立探头&lt;br&gt;z&lt;sub&gt;p&lt;/sub&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=22;fontColor=#222222;strokeColor=#222222;strokeWidth=2;fillColor=#F2F2F2;spacing=8;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="915" y="95" width="190" height="95" />
+        </mxCell>
+        <mxCell id="c8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;endFill=1;strokeWidth=2;strokeColor=#222222;fontFamily=Arial;fontSize=19;fontColor=#222222;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;dashed=0;" edge="1" parent="1" source="c3" target="c4">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;endFill=1;strokeWidth=2;strokeColor=#222222;fontFamily=Arial;fontSize=19;fontColor=#222222;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;dashed=0;" edge="1" parent="1" source="c4" target="c5">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;endFill=1;strokeWidth=2;strokeColor=#222222;fontFamily=Arial;fontSize=19;fontColor=#222222;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;dashed=0;" edge="1" parent="1" source="c5" target="c6">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;endFill=1;strokeWidth=2;strokeColor=#222222;fontFamily=Arial;fontSize=19;fontColor=#222222;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;dashed=0;" edge="1" parent="1" source="c6" target="c7">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c12" value="三足接触&lt;br&gt;f₁，f₂，f₃；t&lt;sub&gt;f&lt;/sub&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=22;fontColor=#222222;strokeColor=#222222;strokeWidth=2;fillColor=#F2F2F2;spacing=8;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="670" y="260" width="215" height="95" />
+        </mxCell>
+        <mxCell id="c13" value="探头接触&lt;br&gt;Q；t&lt;sub&gt;q&lt;/sub&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=22;fontColor=#222222;strokeColor=#222222;strokeWidth=2;fillColor=#F2F2F2;spacing=8;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="920" y="260" width="190" height="95" />
+        </mxCell>
+        <mxCell id="c14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;endFill=1;strokeWidth=2;strokeColor=#222222;fontFamily=Arial;fontSize=19;fontColor=#222222;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=0;" edge="1" parent="1" source="c6" target="c12">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;endFill=1;strokeWidth=2;strokeColor=#222222;fontFamily=Arial;fontSize=19;fontColor=#222222;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;dashed=0;" edge="1" parent="1" source="c7" target="c13">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c16" value="线段表示机械连接；接触力由同一几何雅可比映射。&lt;br&gt;转角按局部平面位移梯度定义，非完整飞行模型。" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=21;fontColor=#222222;strokeColor=#222222;strokeWidth=2;fillColor=#FFFFFF;spacing=8;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="15" y="255" width="615" height="100" />
+        </mxCell>
+        <mxCell id="c17" value="(b) 速度—广义力共用映射，保持功率一致" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=25;fontColor=#222222;strokeColor=#222222;strokeWidth=2;fillColor=#FFFFFF;spacing=8;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="10" y="395" width="1100" height="42" />
+        </mxCell>
+        <mxCell id="c18" value="广义速度 q̇" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=22;fontColor=#222222;strokeColor=#222222;strokeWidth=2;fillColor=#F2F2F2;spacing=8;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="20" y="475" width="200" height="75" />
+        </mxCell>
+        <mxCell id="c19" value="接触雅可比 J(q)&lt;br&gt;v&lt;sub&gt;c&lt;/sub&gt; = J(q) q̇" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=22;fontColor=#222222;strokeColor=#222222;strokeWidth=2;fillColor=#FFFFFF;spacing=8;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="300" y="455" width="300" height="115" />
+        </mxCell>
+        <mxCell id="c20" value="接触速度 v&lt;sub&gt;c&lt;/sub&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=22;fontColor=#222222;strokeColor=#222222;strokeWidth=2;fillColor=#F2F2F2;spacing=8;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="685" y="475" width="200" height="75" />
+        </mxCell>
+        <mxCell id="c21" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#222222;fontFamily=Arial;fontSize=19;fontColor=#222222;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;dashed=0;" edge="1" parent="1" source="c18" target="c19">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c22" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#222222;fontFamily=Arial;fontSize=19;fontColor=#222222;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;dashed=0;" edge="1" parent="1" source="c19" target="c20">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c23" value="接触力 f&lt;sub&gt;c&lt;/sub&gt; → Q&lt;sub&gt;c&lt;/sub&gt; = J(q)ᵀ f&lt;sub&gt;c&lt;/sub&gt;&lt;br&gt;f&lt;sub&gt;c&lt;/sub&gt;ᵀv&lt;sub&gt;c&lt;/sub&gt; = Q&lt;sub&gt;c&lt;/sub&gt;ᵀq̇" style="text;strokeColor=none;fillColor=none;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=23;fontColor=#222222;strokeColor=#222222;strokeWidth=2;fillColor=#FFFFFF;spacing=8;fontStyle=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="305" y="585" width="575" height="60" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

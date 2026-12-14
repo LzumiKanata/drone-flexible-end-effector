@@ -1,0 +1,70 @@
+{
+  "nominal": {
+    "total_peak": 8.018342509062235,
+    "total_steady": 6.523792574878833,
+    "probe_peak": 1.8275465819319072,
+    "probe_steady": 1.0094391186139637,
+    "min_pad_steady": 1.7198435809496588,
+    "residual_deg": 0.05647389829333865,
+    "settle": 0.0252,
+    "max_normal_stroke_mm": 3.1872159965174327,
+    "max_probe_retraction_mm": 1.5457777730708617,
+    "contact_shift_mm": 0.2571494614562358,
+    "late_creep_mm": 0.0315723150959386,
+    "static_friction_margin": 0.6690645575848286,
+    "full_contact_tail": true,
+    "success": true
+  },
+  "cam_max_working_pressure_angle_deg": 25.031012111754883,
+  "cam_working_angle_span_deg": 48.23536027326122,
+  "cam_energy_identity_rel_error": 3.327322423584e-16,
+  "solver_max_peak_relative_error": 6.434247521539199e-07,
+  "holdout": {
+    "Q": {
+      "n": 96,
+      "success": 90,
+      "probe_min": 0.7302814911185234,
+      "probe_max": 1.208572675373728,
+      "probe_peak_max": 5.184539968330857,
+      "total_peak_max": 15.13896472935555
+    },
+    "QF": {
+      "n": 96,
+      "success": 96,
+      "probe_min": 0.909950612402715,
+      "probe_max": 1.1073164230313972,
+      "probe_peak_max": 4.5665490436515155,
+      "total_peak_max": 14.022160633417776
+    }
+  },
+  "boundary": {
+    "P0": {
+      "n": 8,
+      "success": 5,
+      "friction_fail": 3,
+      "probe_min": 1.105753868856308,
+      "probe_max": 1.179309422325371
+    },
+    "Q": {
+      "n": 8,
+      "success": 8,
+      "friction_fail": 0,
+      "probe_min": 1.139940379414646,
+      "probe_max": 1.197019551222068
+    },
+    "Q_rigid_probe": {
+      "n": 8,
+      "success": 0,
+      "friction_fail": 1,
+      "probe_min": 2.1940628156195765,
+      "probe_max": 2.8060635298274708
+    },
+    "QF": {
+      "n": 8,
+      "success": 8,
+      "friction_fail": 0,
+      "probe_min": 1.1108322408249265,
+      "probe_max": 1.1139089504650157
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "source_document_sha256": "30159455a7e9b6f41bf3d84fad0eba67844a2d9d5b2241d03059dce5d49987b8",
+  "original_paragraph_count": 488,
+  "original_equations_checked": 25,
+  "original_paragraph_text_changes": {
+    "only_figure_captions": [
+      174,
+      180,
+      189,
+      198,
+      202
+    ]
+  },
+  "figure_replacements": 11,
+  "additional_figures": 3,
+  "additional_editable_tables": 1,
+  "original_pdf_pages": 33,
+  "revised_pdf_pages": 30,
+  "figures_displayed": 20,
+  "selected_pages": {
+    "项目方案": 5,
+    "前期机械数值对照": 8,
+    "总体实现路线": 18,
+    "台架试验矩阵": 23,
+    "预期研究成果": 28,
+    "经费预算": 29
+  }
+}

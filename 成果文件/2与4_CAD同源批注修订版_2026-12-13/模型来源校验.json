@@ -1,0 +1,14 @@
+{
+  "配色与机架依据": {
+    "file": "创新项目申报表_V2_流程详图版.docx",
+    "sha256": "ba887468f2e0545ebb60a9ac00aaa3ee9d0ead27d4a850217d37aab2aedb1a20"
+  },
+  "机架装机STEP": {
+    "file": "X500V2与V4装机参考.step",
+    "sha256": "667c31d45c74b130ef05c7258e67cafd9b4be22cbd6c6d5dd0bb9ad32341e021"
+  },
+  "V4末端STEP": {
+    "file": "BridgePassiveContact_V4.step",
+    "sha256": "44112dc73bf9df2cb43b09fa81c2c8b61094138b25d055412818d731ad4076fe"
+  }
+}

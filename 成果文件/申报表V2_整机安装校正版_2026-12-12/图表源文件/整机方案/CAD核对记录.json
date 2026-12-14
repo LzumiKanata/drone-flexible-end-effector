@@ -1,0 +1,12 @@
+{
+  "V4 entities in STEP": 84,
+  "mounting datum z_mm": 101.0,
+  "V4 hole radius from axis_mm": 14,
+  "four holes diameter_mm": 3.4,
+  "central opening diameter_mm": 18,
+  "axial projection beyond the feet_mm": 2.5219986018569998,
+  "foot centers radius_mm": 20,
+  "flange-to-adapter nominal separation_mm": 1.4210854715202004e-14,
+  "platform": "schematic airframe geometry; actual selection pending",
+  "projection_scope": "springs omitted from line art to reduce hidden-line clutter, retained in STEP"
+}

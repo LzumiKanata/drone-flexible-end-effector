@@ -1,0 +1,138 @@
+{
+  "owner": "项目团队",
+  "local_scope": "Ring and footplate clearance with home checks on the named CAD contact interfaces.",
+  "assumed_deviations": {
+    "radius": 18.0,
+    "bore_diameter": 4.2,
+    "axis_to_foot": 7.0,
+    "tilt": 12.0,
+    "height_tol": 0.05,
+    "radius_tol": 0.03,
+    "shaft_to_foot_tol": 0.05,
+    "bore_diameter_tol": 0.03,
+    "midplane_eccentricity": 0.025,
+    "tilt_overrun": 0.25,
+    "ligament_target": 0.8,
+    "clearance_target": 0.3
+  },
+  "nominal_recess_mm": {
+    "inner_radius": 13.0,
+    "outer_radius": 19.0,
+    "depth": 0.25
+  },
+  "recess_tolerances_mm": {
+    "radial_size": 0.1,
+    "depth": 0.05
+  },
+  "removed_volume_mm3": 150.79644737230683,
+  "added_volume_outside_original_part_mm3": 0.0,
+  "initial_plate_thickness_mm": 2.0,
+  "remaining_plate_thickness_nominal_mm": 1.75,
+  "remaining_plate_thickness_with_cutter_tolerance_mm": 1.7,
+  "nominal_probe_protrusion_mm": {
+    "original": 2.5219986018569998,
+    "translated": 2.3219986018569996,
+    "recess": 2.5219986018569998
+  },
+  "original_mounting_interfaces": {
+    "52_joint_standoff_30": {
+      "original_distance_mm": 0.0,
+      "translated_distance_mm": 0.1999999999999993,
+      "recess_distance_mm": 0.0,
+      "recess_overlap_volume_mm3": 0.0
+    },
+    "52_joint_standoff_150": {
+      "original_distance_mm": 0.0,
+      "translated_distance_mm": 0.1999999999999993,
+      "recess_distance_mm": 0.0,
+      "recess_overlap_volume_mm3": 0.0
+    },
+    "52_joint_standoff_270": {
+      "original_distance_mm": 0.0,
+      "translated_distance_mm": 0.1999999999999993,
+      "recess_distance_mm": 0.0,
+      "recess_overlap_volume_mm3": 0.0
+    },
+    "53_probe_cartridge_body": {
+      "original_distance_mm": 0.0,
+      "translated_distance_mm": 0.1999999999999993,
+      "recess_distance_mm": 0.0,
+      "recess_overlap_volume_mm3": 0.0
+    }
+  },
+  "retained_coplanar_contact_areas": {
+    "52_joint_standoff_30": {
+      "original_mm2": 1.5393804002589957,
+      "recess_mm2": 1.5393804002589957
+    },
+    "52_joint_standoff_150": {
+      "original_mm2": 1.5393804002589957,
+      "recess_mm2": 1.5393804002589957
+    },
+    "52_joint_standoff_270": {
+      "original_mm2": 1.5393804002589981,
+      "recess_mm2": 1.5393804002589981
+    },
+    "53_probe_cartridge_body": {
+      "original_mm2": 25.635396053292652,
+      "recess_mm2": 25.635396053292652
+    },
+    "51_pad_0": {
+      "original_mm2": 38.48451000647496,
+      "recess_mm2": 38.48451000647496
+    },
+    "51_pad_1": {
+      "original_mm2": 38.48451000647496,
+      "recess_mm2": 38.48451000647496
+    },
+    "51_pad_2": {
+      "original_mm2": 38.48451000647496,
+      "recess_mm2": 38.48451000647496
+    }
+  },
+  "ring_clearance_mm": {
+    "translated_plane_bound": 0.3438816963081033,
+    "recess_floor_bound": 0.3438816963081033,
+    "inner_shoulder_bound": 0.962228684666173,
+    "outer_shoulder_bound": 0.613846768661265,
+    "combined_recess_bound": 0.3438816963081033
+  },
+  "solid_checks_at_declared_adverse_dimensions": [
+    {
+      "tilt_deg": -12.25,
+      "solid_distance_mm": 0.3438816963081024,
+      "overlap_mm3": 0.0
+    },
+    {
+      "tilt_deg": -10.0,
+      "solid_distance_mm": 1.0154597099780116,
+      "overlap_mm3": 0.0
+    },
+    {
+      "tilt_deg": -6.0,
+      "solid_distance_mm": 2.232060026410979,
+      "overlap_mm3": 0.0
+    },
+    {
+      "tilt_deg": 0.0,
+      "solid_distance_mm": 3.995860357920433,
+      "overlap_mm3": 0.0
+    },
+    {
+      "tilt_deg": 6.0,
+      "solid_distance_mm": 2.232060026410979,
+      "overlap_mm3": 0.0
+    },
+    {
+      "tilt_deg": 10.0,
+      "solid_distance_mm": 1.0154597099780123,
+      "overlap_mm3": 0.0
+    },
+    {
+      "tilt_deg": 12.25,
+      "solid_distance_mm": 0.3438816963081059,
+      "overlap_mm3": 0.0
+    }
+  ],
+  "base_foot_sha256": "1ad559de1497c81e45af9a8ef3af9a5a79c3f016c21a4b33167412b823f4ae04"
+}

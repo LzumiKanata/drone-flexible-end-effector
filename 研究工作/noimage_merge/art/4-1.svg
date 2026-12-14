@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1120 792"><metadata>项目团队</metadata><rect width="1120" height="792" fill="white"/><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#426779"/></marker><marker id="arrowW" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#A35B27"/></marker></defs><g font-family="PingFang SC,Noto Sans CJK SC,sans-serif"><rect x="32" y="32" width="1056" height="728" rx="0" fill="white" stroke="#C6D5DD" stroke-width="1.2"/>
+<rect x="215" y="58" width="690" height="86" rx="4" fill="#EAF3F8" stroke="#426779" stroke-width="1.5"/>
+<text x="230" y="84" font-size="19" fill="#183345" text-anchor="start" font-weight="650">确定检测场景及接触要求</text>
+<text x="230" y="108" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">桥侧立面、桥墩曲面和箱梁内壁</text>
+<text x="230" y="128" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">壁面几何、检测头力窗、平台接口与失效边界</text>
+<rect x="59" y="202" width="320" height="221" rx="0" fill="white" stroke="#C6D5DD" stroke-width="1.1"/>
+<rect x="59" y="202" width="320" height="49" rx="0" fill="#EAF3F8" stroke="none" stroke-width="1.6"/>
+<text x="77" y="234" font-size="20" fill="#183345" text-anchor="start" font-weight="650">4.2  柔顺末端</text>
+<rect x="73" y="261" width="292" height="82" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="88" y="287" font-size="19" fill="#183345" text-anchor="start" font-weight="650">核心任务</text>
+<text x="88" y="311" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">四接触与材料／结构筛选</text>
+<text x="88" y="331" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">标定螺旋弹簧、阻尼与行程</text>
+<rect x="73" y="351" width="292" height="59" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="88" y="377" font-size="19" fill="#183345" text-anchor="start" font-weight="650">交付</text>
+<text x="88" y="401" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">输出结构、刚度及支撑边界</text>
+<polyline points="560,144 560,172 219,172 219,202" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="219,423 219,453 560,453 560,472" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="400" y="202" width="320" height="221" rx="0" fill="white" stroke="#C6D5DD" stroke-width="1.1"/>
+<rect x="400" y="202" width="320" height="49" rx="0" fill="#EAF3F8" stroke="none" stroke-width="1.6"/>
+<text x="418" y="234" font-size="20" fill="#183345" text-anchor="start" font-weight="650">4.3  感知与动力分配</text>
+<rect x="414" y="261" width="292" height="82" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="429" y="287" font-size="19" fill="#183345" text-anchor="start" font-weight="650">核心任务</text>
+<text x="429" y="311" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">双路测力及足端观测</text>
+<text x="429" y="331" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">坐标汇聚、状态识别、推力分配</text>
+<rect x="414" y="351" width="292" height="59" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="429" y="377" font-size="19" fill="#183345" text-anchor="start" font-weight="650">交付</text>
+<text x="429" y="401" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">输出状态判据与推力约束</text>
+<polyline points="560,144 560,202" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="560,423 560,453 560,453 560,472" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="741" y="202" width="320" height="221" rx="0" fill="white" stroke="#C6D5DD" stroke-width="1.1"/>
+<rect x="741" y="202" width="320" height="49" rx="0" fill="#EAF3F8" stroke="none" stroke-width="1.6"/>
+<text x="759" y="234" font-size="20" fill="#183345" text-anchor="start" font-weight="650">4.4  近壁补偿与稳定控制</text>
+<rect x="755" y="261" width="292" height="82" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="770" y="287" font-size="19" fill="#183345" text-anchor="start" font-weight="650">核心任务</text>
+<text x="770" y="311" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">自由空间基准及壁距输入</text>
+<text x="770" y="331" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">辨识多壁修正、建立稳定裕度</text>
+<rect x="755" y="351" width="292" height="59" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="770" y="377" font-size="19" fill="#183345" text-anchor="start" font-weight="650">交付</text>
+<text x="770" y="401" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">输出前馈与异常处置策略</text>
+<polyline points="560,144 560,172 901,172 901,202" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="901,423 901,453 560,453 560,472" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="199" y="472" width="722" height="84" rx="4" fill="#EAF3F8" stroke="#426779" stroke-width="1.5"/>
+<text x="214" y="498" font-size="19" fill="#183345" text-anchor="start" font-weight="650">4.5  同工况对照与台架验证</text>
+<text x="214" y="522" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">比较刚性、单轴弹性、多模块柔顺构型</text>
+<text x="214" y="542" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">记录峰值、稳持力、姿态、漂移和失效工况</text>
+<polygon points="560.0,574 738,621.5 560.0,669 382,621.5" fill="#EAF3F8" stroke="#426779" stroke-width="1.6"/>
+<text x="560.0" y="616.5" font-size="16" fill="#183345" text-anchor="middle" font-weight="650">满足预试与</text>
+<text x="560.0" y="636.5" font-size="16" fill="#183345" text-anchor="middle" font-weight="400">测量质量要求？</text>
+<polyline points="560,556 560,574" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="54" y="585" width="246" height="77" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="69" y="611" font-size="19" fill="#183345" text-anchor="start" font-weight="650">归档边界</text>
+<text x="69" y="635" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">保留失败项与后续装机条件</text>
+<polyline points="382,623 300,623" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="349" y="613" font-size="15" fill="#183345" text-anchor="middle" font-weight="650">是</text>
+<rect x="808" y="585" width="255" height="77" rx="4" fill="#FCF0E4" stroke="#A35B27" stroke-width="1.5"/>
+<text x="823" y="611" font-size="19" fill="#183345" text-anchor="start" font-weight="650">重新核查</text>
+<text x="823" y="635" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">复核参数、限值及同步条件</text>
+<polyline points="738,622 808,622" fill="none" stroke="#A35B27" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowW)"/>
+<text x="772" y="610" font-size="15" fill="#A35B27" text-anchor="middle" font-weight="650">否</text>
+<polyline points="1063,620 1073,620 1073,516 921,516" fill="none" stroke="#A35B27" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" marker-end="url(#arrowW)"/>
+<polyline points="53,694 1067,694" fill="none" stroke="#C6D5DD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="560" y="735" font-size="23" fill="#183345" text-anchor="middle" font-weight="650">图 4-1  多模块柔顺末端与稳定接触的总体实现路线</text></g></svg>

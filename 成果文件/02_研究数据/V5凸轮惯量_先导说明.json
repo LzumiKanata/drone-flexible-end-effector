@@ -1,0 +1,47 @@
+{
+  "summary": {
+    "no_cam_inertia": {
+      "n": 12,
+      "success": 12,
+      "probe_peak_max": 1.8963936011169875,
+      "total_peak_max": 13.206341793112397,
+      "probe_min": 0.8698804514414462,
+      "probe_max": 1.0648116268121244
+    },
+    "roller_R1p5": {
+      "n": 12,
+      "success": 12,
+      "probe_peak_max": 5.696799700051604,
+      "total_peak_max": 15.418893224540327,
+      "probe_min": 0.8698840140520767,
+      "probe_max": 1.0698796563945423
+    },
+    "roller_R2p5": {
+      "n": 12,
+      "success": 12,
+      "probe_peak_max": 5.109220770774261,
+      "total_peak_max": 14.390752088033562,
+      "probe_min": 0.8698984438305084,
+      "probe_max": 1.0683331618903908
+    }
+  },
+  "solver_checks": [
+    {
+      "configuration": "roller_R1p5",
+      "id": 80,
+      "peak_relative_difference": 1.2476943744218582e-07
+    },
+    {
+      "configuration": "roller_R2p5",
+      "id": 80,
+      "peak_relative_difference": 3.8771024235103247e-10
+    }
+  ],
+  "cam_kinetic_power_max_relative_difference": 3.4535832260736504e-09,
+  "elapsed_s": 52.39383101463318,
+  "limitations": [
+    "36 exploratory comparisons on 12 previously generated cases, not an independent full-system validation",
+    "Common reference inertia plus only cam-axis rotational kinetic coupling; enlarged B/C assembly mass/support geometry not integrated",
+    "Small-angle support and friction model; bearing-loss law held fixed to isolate inertia"
+  ]
+}

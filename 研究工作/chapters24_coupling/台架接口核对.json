@@ -1,0 +1,10 @@
+{
+  "V4_parts": 84,
+  "fixture_and_representative_instrument_parts": 42,
+  "V4_flanges_nominal_separation_mm": 0.0,
+  "four_V4_mount_holes_diameter_mm": 3.4,
+  "four_V4_holes_radius_mm": 14,
+  "guide_clearance_opening_mm": 18,
+  "uncompressed_probe_protrusion_mm": 2.521998601857007,
+  "status": "proposed bench geometry; load-cell selection, fasteners and stiffness not validated"
+}

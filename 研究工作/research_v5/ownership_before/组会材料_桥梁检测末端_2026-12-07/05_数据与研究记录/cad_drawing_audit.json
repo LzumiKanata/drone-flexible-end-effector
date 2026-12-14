@@ -1,0 +1,26 @@
+{
+  "source": "work/final40/cad",
+  "contact_points_from_STEP": [
+    {
+      "pad": 1,
+      "center_x_mm": 20.0,
+      "center_y_mm": 0.0,
+      "radius_mm": 3.5
+    },
+    {
+      "pad": 2,
+      "center_x_mm": -10.000000000000002,
+      "center_y_mm": 17.320508075689002,
+      "radius_mm": 3.5
+    },
+    {
+      "pad": 3,
+      "center_x_mm": -10.000000000000002,
+      "center_y_mm": -17.320508075680003,
+      "radius_mm": 3.5
+    }
+  ],
+  "section_source": "work/final40/section.json",
+  "nominal_dimensions_only": true,
+  "spring_radial_gap_mm": 0.2201626762915323
+}

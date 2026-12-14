@@ -1,0 +1,119 @@
+# Veusz 4.2.1 native plot document
+Set('width', '17cm')
+Set('height', '10cm')
+Set('StyleSheet/Font/font', 'Heiti SC')
+Set('StyleSheet/Font/size', '10pt')
+ImportString('case(numeric)', '''
+1
+2
+3
+4
+5
+6
+7
+8
+''')
+ImportString('P0(numeric)', '''
+-0.02016562571210745
+0.7200695038976686
+0.0693637635539377
+0.8095988931637133
+-0.21762235003886832
+0.6391498682091548
+-0.13292879944097047
+0.7238434188070533
+''')
+ImportString('Q(numeric)', '''
+0.3745741867246961
+0.8854821880374901
+0.5302180333636888
+1.0411260346764823
+0.13373933574973407
+0.7349543803605441
+0.28349399647976004
+0.8847090410905696
+''')
+ImportString('QF(numeric)', '''
+0.3815883769834163
+0.9012152852789885
+0.5398883134359338
+1.0595153493613725
+0.14090287217535113
+0.7523101699388457
+0.2931962275705591
+0.9046036583487287
+''')
+Add('page', name='p')
+To('p')
+Add('graph', name='g')
+To('g')
+Set('leftMargin', '1.65cm')
+Set('rightMargin', '.35cm')
+Set('topMargin', '.45cm')
+Set('bottomMargin', '1.55cm')
+To('x')
+Set('label', '规定边界工况编号')
+Set('min', 1)
+Set('max', 8)
+Set('Label/size', '10pt')
+Set('TickLabels/size', '9pt')
+To('..')
+To('y')
+Set('label', '末段保守摩擦余量 / N')
+Set('min', -0.4)
+Set('max', 1.4)
+Set('Label/size', '10pt')
+Set('TickLabels/size', '9pt')
+Set('GridLines/hide', False)
+Set('GridLines/color', '#E5E9ED')
+To('..')
+Add('xy', name='mP0')
+To('mP0')
+Set('xData', 'case')
+Set('yData', 'P0')
+Set('key', '前期参数 P0')
+Set('PlotLine/color', '#4578B4')
+Set('PlotLine/style', 'solid')
+Set('PlotLine/width', '1.3pt')
+Set('PlotLine/hide', False)
+Set('marker', 'none')
+Set('markerSize', '2pt')
+Set('MarkerLine/hide', True)
+Set('MarkerFill/color', '#4578B4')
+To('..')
+Add('xy', name='mQ')
+To('mQ')
+Set('xData', 'case')
+Set('yData', 'Q')
+Set('key', '联合筛选 Q')
+Set('PlotLine/color', '#DC8640')
+Set('PlotLine/style', 'solid')
+Set('PlotLine/width', '1.3pt')
+Set('PlotLine/hide', False)
+Set('marker', 'none')
+Set('markerSize', '2pt')
+Set('MarkerLine/hide', True)
+Set('MarkerFill/color', '#DC8640')
+To('..')
+Add('xy', name='mQF')
+To('mQF')
+Set('xData', 'case')
+Set('yData', 'QF')
+Set('key', '近恒力 QF')
+Set('PlotLine/color', '#248E85')
+Set('PlotLine/style', 'solid')
+Set('PlotLine/width', '1.3pt')
+Set('PlotLine/hide', False)
+Set('marker', 'none')
+Set('markerSize', '2pt')
+Set('MarkerLine/hide', True)
+Set('MarkerFill/color', '#248E85')
+To('..')
+Add('key', name='legend')
+To('legend')
+Set('Border/hide', True)
+Set('Background/hide', True)
+Set('Text/size', '9pt')
+Set('horzPosn', 'left')
+Set('vertPosn', 'top')
+To('..')

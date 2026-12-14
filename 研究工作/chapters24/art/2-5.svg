@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1120 792"><metadata>项目团队</metadata><rect width="1120" height="792" fill="white"/><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#426779"/></marker><marker id="arrowW" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#A35B27"/></marker></defs><g font-family="PingFang SC,Noto Sans CJK SC,sans-serif"><rect x="32" y="32" width="1056" height="728" rx="0" fill="white" stroke="#C6D5DD" stroke-width="1.2"/>
+<rect x="57" y="63" width="378" height="548" rx="0" fill="white" stroke="#C6D5DD" stroke-width="1.1"/>
+<rect x="57" y="63" width="378" height="49" rx="0" fill="#EAF3F8" stroke="none" stroke-width="1.6"/>
+<text x="75" y="95" font-size="20" fill="#183345" text-anchor="start" font-weight="650">多壁几何输入</text>
+<polyline points="112,213 368,213 368,483 112,483" fill="none" stroke="#183345" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="248" cy="344" r="49" fill="#EAF3F8" stroke="#426779" stroke-width="2"/>
+<polyline points="187,344 309,344" fill="none" stroke="#183345" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="248,292 248,216" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="270" y="262" font-size="17" fill="#183345" text-anchor="start" font-weight="400">h_c</text>
+<polyline points="248,397 248,478" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="269" y="450" font-size="17" fill="#183345" text-anchor="start" font-weight="400">h_g</text>
+<polyline points="299,344 366,344" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="333" y="325" font-size="17" fill="#183345" text-anchor="start" font-weight="400">h_w</text>
+<text x="78" y="130" font-size="16" fill="#183345" text-anchor="start" font-weight="400">地面、侧墙、顶棚或角点交互</text>
+<text x="78" y="535" font-size="18" fill="#183345" text-anchor="start" font-weight="650">输入壁距和机体姿态</text>
+<text x="78" y="562" font-size="16" fill="#183345" text-anchor="start" font-weight="400">距离可按桨半径 R 归一化。</text>
+<rect x="463" y="63" width="600" height="548" rx="0" fill="white" stroke="#C6D5DD" stroke-width="1.1"/>
+<rect x="463" y="63" width="600" height="49" rx="0" fill="#EAF3F8" stroke="none" stroke-width="1.6"/>
+<text x="481" y="95" font-size="20" fill="#183345" text-anchor="start" font-weight="650">气动前馈与稳定接触</text>
+<rect x="487" y="136" width="550" height="98" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="502" y="162" font-size="19" fill="#183345" text-anchor="start" font-weight="650">近壁修正模型</text>
+<text x="502" y="186" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">识别各旋翼的推力、反扭矩及桨毂力矩变化</text>
+<rect x="487" y="249" width="550" height="98" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="502" y="275" font-size="19" fill="#183345" text-anchor="start" font-weight="650">更新前馈与分配矩阵</text>
+<text x="502" y="299" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">壁距、姿态、末端形态与残差观测共同输入</text>
+<polyline points="762.0,234 762.0,249" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="487" y="362" width="550" height="98" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="502" y="388" font-size="19" fill="#183345" text-anchor="start" font-weight="650">联立姿态与接触任务</text>
+<text x="502" y="412" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">限制推力、变化率、倾角、力峰及滑轨行程</text>
+<polyline points="762.0,347 762.0,362" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="487" y="475" width="550" height="98" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="502" y="501" font-size="19" fill="#183345" text-anchor="start" font-weight="650">接触响应回传</text>
+<text x="502" y="525" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">足端载荷、摩擦、倾角、行程和推力裕度反馈</text>
+<polyline points="762.0,460 762.0,475" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="435,340 487,340" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="57" y="625" width="1006" height="53" rx="0" fill="#FCF0E4" stroke="none" stroke-width="1.6"/>
+<text x="73" y="647" font-size="17" fill="#183345" text-anchor="start" font-weight="650">稳定裕度管理</text>
+<text x="73" y="668" font-size="15.2" fill="#183345" text-anchor="start" font-weight="400">正常时稳持检测。预警时卸载并恢复姿态，危险时回撤。短暂测量失效时按异常工况处理。</text>
+<polyline points="53,694 1067,694" fill="none" stroke="#C6D5DD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="560" y="735" font-size="23" fill="#183345" text-anchor="middle" font-weight="650">图 2-5  多近壁气动扰动与接触闭环</text></g></svg>

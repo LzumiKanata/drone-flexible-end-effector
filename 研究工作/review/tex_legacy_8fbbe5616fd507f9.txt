@@ -1,0 +1,42 @@
+  \node[title,anchor=west] at (0,103) {接触几何、误差源与稳定性约束};
+  \node[subtitle,anchor=west] at (0,98.2) {以壁面法向、切向和检测头位姿定义末端机构的设计边界};
+  \node[title,anchor=west] at (0,103) {研究定位：空中接触检测、被动柔顺与接触稳定性};
+  \node[subtitle,anchor=west] at (0,98.2) {图中位置用于说明研究侧重点，不表示文献计量评分};
+  \node[title,anchor=west] at (0,103) {研究总体框架：需求—设计—建模—样机—验证闭环};
+  \node[subtitle,anchor=west] at (0,98.2) {采用V模型组织，避免把“流程图”写成单向步骤清单};
+  \node[title,anchor=west] at (0,103) {技术路线：阶段任务、阶段门与可检查交付物};
+  \node[subtitle,anchor=west] at (0,98.2) {每阶段以文件或实物判定，不以“已讨论”判定完成};
+  \node[title,anchor=west] at (0,103) {无人机—被动柔顺末端—桥梁壁面接触系统};
+  \node[subtitle,anchor=west] at (0,98.2) {机械接口不替代飞控、导航与检测算法；图中定义力、位移和姿态的测量位置};
+  \node[title,anchor=west] at (0,103) {候选柔顺构型比较};
+  \node[subtitle,anchor=west] at (0,98.2) {评分仅用于立项筛选；最终结论需查新、参数化和样机实验};
+  \node[title,anchor=west] at (0,103) {被动柔顺末端机构剖视与载荷路径};
+  \node[subtitle,anchor=west] at (0,98.2) {概念设计图；尺寸、公差与材料需在CAD和样机阶段冻结};
+  \node[title,anchor=west] at (0,103) {接触阶段划分与指标对应};
+  \node[subtitle,anchor=west] at (0,98.2) {机械需求随阶段变化；统一使用多指标而非单一“是否接触”判据};
+      xmin=0,xmax=0.65,ymin=0,ymax=2.2,
+  \node[title,anchor=west] at (0,103) {接触动力学简化模型};
+  \node[subtitle,anchor=west] at (0,98.2) {等效质量—弹簧—阻尼与单边接触约束；用于参数筛选，不替代样机实验};
+      xmin=0,xmax=0.65,ymin=0,ymax=2.2,
+      title={三种末端的参数化冲击响应}]
+    \node[annotation,anchor=west] at (axis cs:.33,1.55) {刚性};
+    \node[annotation,anchor=west] at (axis cs:.40,1.15) {单轴弹性};
+    \node[annotation,anchor=west] at (axis cs:.46,0.72) {拟设计柔顺};
+  \node[title,anchor=west] at (0,103) {方向性刚度设计与可行域};
+  \node[subtitle,anchor=west] at (0,98.2) {法向弹簧与横向约束分开设计，避免单一支撑角同时承担相互冲突的目标};
+  \node[title,anchor=west] at (0,103) {接触稳定性测量链与指标定义};
+  \node[subtitle,anchor=west] at (0,98.2) {所有指标必须对应真实传感器、采样率、时间同步和判定窗口};
+    {判据：检测头未确定前，只定义测量方法和单位；检测头确定后再设定力窗口、允许倾角和采样率。};
+  \node[title,anchor=west] at (0,103) {台架实验平台与三组对照};
+  \node[subtitle,anchor=west] at (0,98.2) {先验证末端机构本体，再讨论无人机集成；两类数据分别记录};
+  \node[title,anchor=west] at (0,103) {十二个月实施进度};
+  \node[subtitle,anchor=west] at (0,98.2) {里程碑可按学校正式立项时间整体平移};
+  \filldraw[draw=none,fill=red] (71,41.5) rectangle (105.5,46.5);
+  \filldraw[draw=none,fill=magenta] (82.5,34.5) rectangle (128.5,39.5);
+  \filldraw[draw=none,fill=cyan] ({25+7*11.5},{62.5-5*7}) rectangle ({25+10*11.5},{67.5-5*7});
+  \node[title,anchor=west] at (0,103) {经费预算结构};
+  \node[subtitle,anchor=west] at (0,98.2) {暂按20,000元测算；最终金额和科目以学校核定为准};
+  \node[title,anchor=west] at (0,103) {风险矩阵与回退路径};
+  \node[subtitle,anchor=west] at (0,98.2) {位置为立项阶段主观评估；随专利检索、仿真和实验证据更新};
+  \node[title,anchor=west] at (0,103) {成果形成与验收证据链};
+  \node[subtitle,anchor=west] at (0,98.2) {模型、样机、数据和文档之间可追溯，避免只有结果图没有证据};

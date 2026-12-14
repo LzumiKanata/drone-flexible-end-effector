@@ -1,0 +1,12 @@
+{
+  "top_plate_d": 120.0,
+  "top_plate_t": 8.0,
+  "lower_plate_d": 88.0,
+  "lower_plate_t": 7.0,
+  "spring_pcd": 68.0,
+  "spring_free_length": 58.0,
+  "spring_coil_d": 11.0,
+  "guide_d": 3.2,
+  "probe_d": 26.0,
+  "overall_height": 156.0
+}

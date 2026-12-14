@@ -1,0 +1,79 @@
+{
+  "parts": {
+    "upper_plate": {
+      "volume_mm3": 86706.952
+    },
+    "uav_adapter": {
+      "volume_mm3": 17693.45
+    },
+    "guide_sleeve": {
+      "volume_mm3": 13084.671
+    },
+    "guide_rod": {
+      "volume_mm3": 1428.545
+    },
+    "lateral_flexures": {
+      "volume_mm3": 13926.632
+    },
+    "lower_platform": {
+      "volume_mm3": 41167.43
+    },
+    "spring_bases": {
+      "volume_mm3": 6450.13
+    },
+    "spring_lower_seats": {
+      "volume_mm3": 765.528
+    },
+    "spring_upper_seats": {
+      "volume_mm3": 3168.61
+    },
+    "spring_guides": {
+      "volume_mm3": 1688.92
+    },
+    "spring_coils": {
+      "volume_mm3": 2381.659
+    },
+    "damper_cartridges": {
+      "volume_mm3": 9160.884
+    },
+    "damper_collars": {
+      "volume_mm3": 1268.01
+    },
+    "stop_posts": {
+      "volume_mm3": 4778.362
+    },
+    "stop_caps": {
+      "volume_mm3": 1099.306
+    },
+    "ball_joint": {
+      "volume_mm3": 2144.661
+    },
+    "socket": {
+      "volume_mm3": 1848.685
+    },
+    "force_sensor": {
+      "volume_mm3": 6333.451
+    },
+    "sensor_collar": {
+      "volume_mm3": 600.83
+    },
+    "probe_shaft": {
+      "volume_mm3": 1413.717
+    },
+    "contact_tip": {
+      "volume_mm3": 6754.698
+    },
+    "wear_face": {
+      "volume_mm3": 621.728
+    },
+    "cable_gland": {
+      "volume_mm3": 868.588
+    }
+  },
+  "figures": [
+    "fig07_3d_concept.png",
+    "system_3d.png",
+    "fig05_system_composition.png",
+    "fig00_cover.png"
+  ]
+}

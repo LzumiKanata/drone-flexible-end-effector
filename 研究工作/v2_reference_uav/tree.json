@@ -1,0 +1,370 @@
+{
+  "sha": "d8cdb80a96e415cf3f5d19db7a90d0f621ada819",
+  "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/trees/d8cdb80a96e415cf3f5d19db7a90d0f621ada819",
+  "tree": [
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "86bea1daf3d5e4450827e531f23de31420391fb6",
+      "size": 1703,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/86bea1daf3d5e4450827e531f23de31420391fb6"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "45876b7f2c361b3b4a815fdd8acd4745d9f36272",
+      "size": 2263,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/45876b7f2c361b3b4a815fdd8acd4745d9f36272"
+    },
+    {
+      "path": "docs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b471afee18c0dfbf43719adf408bcd06cb76b888",
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/trees/b471afee18c0dfbf43719adf408bcd06cb76b888"
+    },
+    {
+      "path": "docs/_static",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "77889f651ebf09d4ede025a1d985092cc33305ad",
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/trees/77889f651ebf09d4ede025a1d985092cc33305ad"
+    },
+    {
+      "path": "docs/_static/full_assembly.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ebfb734e0516b0b413663e7cd47e894b4cab37be",
+      "size": 254792,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/ebfb734e0516b0b413663e7cd47e894b4cab37be"
+    },
+    {
+      "path": "docs/_static/full_assembly_v2.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "616fe3a4d68162f739dfef06bd32f8e772830684",
+      "size": 464745,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/616fe3a4d68162f739dfef06bd32f8e772830684"
+    },
+    {
+      "path": "docs/_static/ist_logo.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "710c44072b720261d3cf72cc8cb660d7a06442a0",
+      "size": 11498,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/710c44072b720261d3cf72cc8cb660d7a06442a0"
+    },
+    {
+      "path": "docs/_static/larsys_logo.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5bff4efbf98e1c5c49ff050258774f933c0bf86f",
+      "size": 382962,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/5bff4efbf98e1c5c49ff050258774f933c0bf86f"
+    },
+    {
+      "path": "docs/_static/logo.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5836e208435d2741e0b39c8482fc764e27338b33",
+      "size": 24588,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/5836e208435d2741e0b39c8482fc764e27338b33"
+    },
+    {
+      "path": "docs/_static/logo_fct.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7dbe4bb4bb1e6a41010920d8459b06906475f183",
+      "size": 56335,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/7dbe4bb4bb1e6a41010920d8459b06906475f183"
+    },
+    {
+      "path": "docs/_static/logo_isr.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a448fcd47906dd7cfef4e20cc96f59285c20124",
+      "size": 6165748,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/0a448fcd47906dd7cfef4e20cc96f59285c20124"
+    },
+    {
+      "path": "models",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "76f2dc283a93a5e5211e284dd493dde20e14b306",
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/trees/76f2dc283a93a5e5211e284dd493dde20e14b306"
+    },
+    {
+      "path": "models/version1",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e8c33a658691d5f399bad88b3309773fa54edeb3",
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/trees/e8c33a658691d5f399bad88b3309773fa54edeb3"
+    },
+    {
+      "path": "models/version1/arm",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e9baccde906a4719e677d3df4b159102233941fa",
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/trees/e9baccde906a4719e677d3df4b159102233941fa"
+    },
+    {
+      "path": "models/version1/arm/arm.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "091783746db4487617c8ea43ca69e5718a616e06",
+      "size": 46608,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/091783746db4487617c8ea43ca69e5718a616e06"
+    },
+    {
+      "path": "models/version1/arm/arm.step",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "95dd5da2019d295473e23b5ae6dfc6813eb4d27b",
+      "size": 610435,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/95dd5da2019d295473e23b5ae6dfc6813eb4d27b"
+    },
+    {
+      "path": "models/version1/arm/arm.stl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "91b5c849d45a289e37f39f740a2a5092eceff05e",
+      "size": 4282584,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/91b5c849d45a289e37f39f740a2a5092eceff05e"
+    },
+    {
+      "path": "models/version1/battery_feet",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "be26a945da3ecab6119c928022c587b09201d390",
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/trees/be26a945da3ecab6119c928022c587b09201d390"
+    },
+    {
+      "path": "models/version1/battery_feet/battery_feet.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31868b6a333bf60a2ef3ab06a0d2354e51081c68",
+      "size": 182766,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/31868b6a333bf60a2ef3ab06a0d2354e51081c68"
+    },
+    {
+      "path": "models/version1/battery_feet/battery_feet.step",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bdea5eabed655aab1717eb70df64fd13c21feaf0",
+      "size": 1710257,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/bdea5eabed655aab1717eb70df64fd13c21feaf0"
+    },
+    {
+      "path": "models/version1/battery_feet/battery_feet.stl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2633c0d029c26999cac119344571a1721fa57b58",
+      "size": 7992584,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/2633c0d029c26999cac119344571a1721fa57b58"
+    },
+    {
+      "path": "models/version1/computer_base",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d73f63890549a2872c9671ecb51190aadc71da47",
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/trees/d73f63890549a2872c9671ecb51190aadc71da47"
+    },
+    {
+      "path": "models/version1/computer_base/computer_base.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff2b13224b3822f80403b1d367ca9ac67ed44526",
+      "size": 236370,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/ff2b13224b3822f80403b1d367ca9ac67ed44526"
+    },
+    {
+      "path": "models/version1/computer_base/computer_base.step",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83d76500826f3b8b2fad8ce6cfb23917d0e13b49",
+      "size": 1163017,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/83d76500826f3b8b2fad8ce6cfb23917d0e13b49"
+    },
+    {
+      "path": "models/version1/computer_base/computer_base.stl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "580248df82eaba62d532f3f70acb62f58e00acbf",
+      "size": 1167384,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/580248df82eaba62d532f3f70acb62f58e00acbf"
+    },
+    {
+      "path": "models/version1/computer_top",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a9858a72e06554f89c6b85718b7097675e9336c1",
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/trees/a9858a72e06554f89c6b85718b7097675e9336c1"
+    },
+    {
+      "path": "models/version1/computer_top/computer_top.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "03472af52d8be3df4acea6d70599f4f84aafcf7e",
+      "size": 90795,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/03472af52d8be3df4acea6d70599f4f84aafcf7e"
+    },
+    {
+      "path": "models/version1/computer_top/computer_top.step",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f5e37d966acb0ff4db1c8d4f6c022b09f8ea6525",
+      "size": 286050,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/f5e37d966acb0ff4db1c8d4f6c022b09f8ea6525"
+    },
+    {
+      "path": "models/version1/computer_top/computer_top.stl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d514d8f92e762f49ea2483f3df11a461defeafc1",
+      "size": 351184,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/d514d8f92e762f49ea2483f3df11a461defeafc1"
+    },
+    {
+      "path": "models/version1/electronics_base",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3fb86c892b64c6f1f4c35a79c8a6cebf1d6ad46e",
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/trees/3fb86c892b64c6f1f4c35a79c8a6cebf1d6ad46e"
+    },
+    {
+      "path": "models/version1/electronics_base/electronics_base.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1635f76eaae8bfae010a231b3c35afa26442d126",
+      "size": 179840,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/1635f76eaae8bfae010a231b3c35afa26442d126"
+    },
+    {
+      "path": "models/version1/electronics_base/electronics_base.step",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "845dc54de2f9a9624276c1739d7424d50d8999c9",
+      "size": 755978,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/845dc54de2f9a9624276c1739d7424d50d8999c9"
+    },
+    {
+      "path": "models/version1/electronics_base/electronics_base.stl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d2ee6ebe4f2f343b8a5cb822f9e27893469bd123",
+      "size": 1385484,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/d2ee6ebe4f2f343b8a5cb822f9e27893469bd123"
+    },
+    {
+      "path": "models/version2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "608d0bb068537a392d1007dc715a4c844afa9b9b",
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/trees/608d0bb068537a392d1007dc715a4c844afa9b9b"
+    },
+    {
+      "path": "models/version2/3d_print",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cf97ffe115ffa5e632ec4d4b95e3ec1a8b11fde3",
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/trees/cf97ffe115ffa5e632ec4d4b95e3ec1a8b11fde3"
+    },
+    {
+      "path": "models/version2/3d_print/Antenna Holder.stl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "697962c8db042d84d24413a382589fe15b5f4a72",
+      "size": 194884,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/697962c8db042d84d24413a382589fe15b5f4a72"
+    },
+    {
+      "path": "models/version2/3d_print/Base Bottom Carbon Fiber.stl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ead65d9888b523ac78fe71c3cc275cffde1ad5a",
+      "size": 253684,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/7ead65d9888b523ac78fe71c3cc275cffde1ad5a"
+    },
+    {
+      "path": "models/version2/3d_print/Camera Holder.stl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2bf9736e74f46bf4d4bd465413811002bac8ca1",
+      "size": 772084,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/a2bf9736e74f46bf4d4bd465413811002bac8ca1"
+    },
+    {
+      "path": "models/version2/3d_print/Jetson Slim Case Bottom.stl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "272fc8e3f4842260f046b0a153c4ad1b671b98e0",
+      "size": 58684,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/272fc8e3f4842260f046b0a153c4ad1b671b98e0"
+    },
+    {
+      "path": "models/version2/3d_print/Jetson Slim Case Top.stl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "91bb3d727f9cd997f13f3e4c772d798773472a8d",
+      "size": 169484,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/91bb3d727f9cd997f13f3e4c772d798773472a8d"
+    },
+    {
+      "path": "models/version2/3d_print/Kakute H7 mini holes adapter.stl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e58bb51f9a531d7ede86b36ed11a475d71d44c43",
+      "size": 175484,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/e58bb51f9a531d7ede86b36ed11a475d71d44c43"
+    },
+    {
+      "path": "models/version2/3d_print/Motor Tilted Holder.stl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "583e54a622ff9c457751a5f660ff36f2e6f97aa4",
+      "size": 699884,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/583e54a622ff9c457751a5f660ff36f2e6f97aa4"
+    },
+    {
+      "path": "models/version2/carbon fiber",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9bbe7446b4eecd5070a88dc7485f786de123cc31",
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/trees/9bbe7446b4eecd5070a88dc7485f786de123cc31"
+    },
+    {
+      "path": "models/version2/carbon fiber/Bottom Carbon Fiber.stl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ba0c63173b3486f7a095d96ca5c3f084a06cb790",
+      "size": 715884,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/ba0c63173b3486f7a095d96ca5c3f084a06cb790"
+    },
+    {
+      "path": "models/version2/carbon fiber/Top Carbon Fiber.stl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33e7760f9e012ba4adb95a3d481bba5e3f5967f1",
+      "size": 4624584,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/33e7760f9e012ba4adb95a3d481bba5e3f5967f1"
+    },
+    {
+      "path": "models/version2/sketch",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "99dc4537279669a836b32d21cfbc61fb47794d0b",
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/trees/99dc4537279669a836b32d21cfbc61fb47794d0b"
+    },
+    {
+      "path": "models/version2/sketch/Carbon-Fiber Dimensions.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "909197414f090499d06af49c01b71f18d831ae6e",
+      "size": 46315,
+      "url": "https://api.github.com/repos/PegasusResearch/pegasus_cad/git/blobs/909197414f090499d06af49c01b71f18d831ae6e"
+    }
+  ],
+  "truncated": false
+}

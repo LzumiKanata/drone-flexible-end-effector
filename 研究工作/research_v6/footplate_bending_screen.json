@@ -1,0 +1,62 @@
+{
+  "owner": "项目团队",
+  "case_count": 24,
+  "available_normal_deflection_for_clearance_target_mm": 0.04388169630810329,
+  "maximum_ring_projection_mm": 18.286153231338734,
+  "screening_verification": {
+    "uniform_strip_displacement_error_mm": 1.3877787807814457e-17,
+    "half_pad_resultant_verified": true
+  },
+  "reference_8N_grooved_cases": [
+    {
+      "section": "grooved",
+      "ideal_clamp_radius_mm": 10.0,
+      "effective_strip_width_mm": 7.0,
+      "single_pad_load_N": 8.0,
+      "hypothetical_modulus_MPa": 3000.0,
+      "deflection_at_ring_projection_mm": 0.17523722041061013,
+      "deflection_at_pad_center_mm": 0.24006771987359002,
+      "minimum_modulus_for_full_gap_target_MPa": 11980.203717301405,
+      "smooth_nominal_bending_stress_MPa": 17.142857142857142
+    },
+    {
+      "section": "grooved",
+      "ideal_clamp_radius_mm": 10.0,
+      "effective_strip_width_mm": 14.0,
+      "single_pad_load_N": 8.0,
+      "hypothetical_modulus_MPa": 3000.0,
+      "deflection_at_ring_projection_mm": 0.08761861020530506,
+      "deflection_at_pad_center_mm": 0.12003385993679501,
+      "minimum_modulus_for_full_gap_target_MPa": 5990.1018586507025,
+      "smooth_nominal_bending_stress_MPa": 8.571428571428571
+    },
+    {
+      "section": "grooved",
+      "ideal_clamp_radius_mm": 12.2,
+      "effective_strip_width_mm": 7.0,
+      "single_pad_load_N": 8.0,
+      "hypothetical_modulus_MPa": 3000.0,
+      "deflection_at_ring_projection_mm": 0.09296966977969785,
+      "deflection_at_pad_center_mm": 0.13862467225454236,
+      "minimum_modulus_for_full_gap_target_MPa": 6355.930440355142,
+      "smooth_nominal_bending_stress_MPa": 16.84626791893228
+    },
+    {
+      "section": "grooved",
+      "ideal_clamp_radius_mm": 12.2,
+      "effective_strip_width_mm": 14.0,
+      "single_pad_load_N": 8.0,
+      "hypothetical_modulus_MPa": 3000.0,
+      "deflection_at_ring_projection_mm": 0.046484834890177705,
+      "deflection_at_pad_center_mm": 0.06931233612727118,
+      "minimum_modulus_for_full_gap_target_MPa": 3177.965220200048,
+      "smooth_nominal_bending_stress_MPa": 8.42313395946614
+    }
+  ],
+  "evidence_scope": [
+    "Single fixed radial strip and a uniform pressure over one circular footpad.",
+    "Width, clamping radius, force and modulus are scenario inputs without material validation.",
+    "Three-dimensional plate spreading, screw and flange compliance, notch and contact state are excluded.",
+    "Deflection budget assigns the full residual clearance to footplate normal deflection."
+  ]
+}

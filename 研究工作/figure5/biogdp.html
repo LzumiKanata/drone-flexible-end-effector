@@ -1,0 +1,73 @@
+<!doctype html><html data-v="?v=20261202172159" lang="en" translate="no"><link rel="preconnect" href="https://global.biogdp.com" crossorigin><link rel="preconnect" href="https://gateway.rjmart.cn" crossorigin><head><meta charset="UTF-8"/><title>BioGDP - Generic Diagramming Platform for Biomedical Graphics</title><meta name="keywords" content="Generic Diagramming Platform,BioGDP,biomedical graphics" id="seoKeyword"/><meta name="description" content="Generic Diagramming Platform (BioGDP,https://BioGDP.com), a comprehensive database of high-quality biomedical graphics." id="seoDescription"/><meta http-equiv="Cache-Control" content="no-transform"/><meta http-equiv="Cache-Control" content="no-siteapp"/><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=yes,shrink-to-fit=no"/><meta name="format-detection" content="telephone=no,email=no,address=no"/><meta name="renderer" content="webkit"/><meta name="x5-orientation" content="portrait"/><meta name="mobile-web-app-capable" content="yes"/><meta name="referrer" content="no-referrer"/><meta name="google" content="no-translate"/><meta name="google" content="notranslate"/><script>let loaderVersion="260709",PUBLISHENV="publish",TESTENV="test",LOCALENV='localhost';
+			function getBuildVersion(){
+				return "20261202172158";
+			}
+			function getEnv(){
+				let host=location.host;
+				if (/localhost/.test(host)) {
+					return LOCALENV
+				}else if(/test/.test(host)){
+					return TESTENV
+				}else{
+					return PUBLISHENV
+
+				}
+			}
+			function getOssDomain(){
+				let env=getEnv();
+				if (env==PUBLISHENV) {
+					return "https://global.biogdp.com";
+				}else{
+					return "https://globaltest.biogdp.com";
+
+				}
+			}
+
+			function getDBDResourceDomain() {
+				return /test|rj-info\.com|rjmart\.net/.test(location.hostname) ? "https://globaltest.biogdp.com" : "https://global.biogdp.com";
+			}
+			// 把旧站静态资源域名改写到 OSS（与 DBDResourceUrl.js 规则对齐）
+			function rewriteDBDResourceUrls(text) {
+				if (!text || /localhost|127\.0\.0\.1/.test(location.hostname)) {
+					return text;
+				}
+				var resourceDomain = getDBDResourceDomain();
+				return String(text)
+					.replace(/https?:\/\/dlfile\.rjmart\.cn(\/[^\s)"']*)/g, resourceDomain + "/resources/" + loaderVersion + "/dlfile$1")
+					.replace(/https?:\/\/www\.rjmart\.cn(\/[^\s)"']*)/g, resourceDomain + "/resources/" + loaderVersion + "/www$1");
+			}
+			function getDBDResourceUrl(rawUrl) {
+				return rewriteDBDResourceUrls(rawUrl);
+			}
+			// style-loader 通过 createTextNode 注入 CSS，在此改写旧站 URL，避免打到 dlfile/www
+			var OLDCREATETEXT = document.createTextNode;
+			document.createTextNode = function(contentString) {
+				if (contentString) {
+					contentString = rewriteDBDResourceUrls(contentString);
+				}
+				return OLDCREATETEXT.call(document, contentString);
+			};
+			document.write('<link rel="shortcut icon" type="image/x-icon" href="' + getDBDResourceUrl("https://dlfile.rjmart.cn/imgs/gdp/favicon.ico") + '" />');
+
+			let rawBaseUrl = getOssDomain()+"/remoteConfig/"+loaderVersion+"/OptimizeVersionControl.min.js?v=20261202172159";
+			let cacheControl = "random=" + new Date().getTime();
+			let joinSymbol = "?";
+			if (/\?/.test(rawBaseUrl)) {
+				joinSymbol = "&";
+			}
+			// rawBaseUrl += joinSymbol + cacheControl;
+
+			// let libUrl="https://dlfile.rjmart.cn/libCache/loadLib-base.js?v=20221124100439";
+			let libUrl = rawBaseUrl;
+
+			let host = location.host;
+			function checkHostIsExternal() {
+				// if (!/localhost|rjmart\.cn|rj-info\.com|tmmu\.edu\.cn|gkcx\.rjmart\.net/.test(host)) {
+				// return true;
+				// }
+			}
+
+			if (checkHostIsExternal()) {
+				//
+			}
+			document.write('<script src="' + libUrl + '"><\/script>');</script><script>initProject("dbd", "pc");</script><script defer="defer" src="https://global.biogdp.com/BioGDP/20261202172158/manifest.637b7f504a77b484b975.js"></script><script defer="defer" src="https://global.biogdp.com/BioGDP/20261202172158/main.3ed8be64364069c2de54.js"></script></head><body class="dbd-body"><div id="reactRoot"></div></body></html>

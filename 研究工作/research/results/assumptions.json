@@ -1,0 +1,41 @@
+{
+  "base_mass": 0.8,
+  "tip_mass": 0.08,
+  "base_k": 2500.0,
+  "base_c": 80.0,
+  "contact_k": 30000.0,
+  "contact_c": 8.0,
+  "stroke": 0.012,
+  "stop_k": 150000.0,
+  "speed": 0.12,
+  "overtravel": 0.005,
+  "duration": 0.6,
+  "force_window": [
+    3.0,
+    8.0
+  ],
+  "speed_range": [
+    0.04,
+    0.2
+  ],
+  "overtravel_range": [
+    0.003,
+    0.007
+  ],
+  "contact_k_range": [
+    18000.0,
+    60000.0
+  ],
+  "friction_min": 0.35,
+  "lateral_error": 0.003,
+  "disturbance": 0.6,
+  "guide_friction_budget": 0.1,
+  "free_drift_limit": 0.002,
+  "stiffness_tolerance": 0.1,
+  "preload_tolerance": 0.05,
+  "pad_radius": 0.02,
+  "pivot_to_pad": 0.013,
+  "pivot_eccentricity": 0.001,
+  "tilt_max_deg": 12.0,
+  "residual_tilt_limit_deg": 1.0
+}

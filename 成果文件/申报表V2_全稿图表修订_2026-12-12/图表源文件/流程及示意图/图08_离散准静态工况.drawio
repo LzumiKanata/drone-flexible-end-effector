@@ -1,0 +1,414 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="Desktop">
+  <!-- 项目团队 -->
+  <diagram name="图08_离散准静态工况" id="figure">
+    <mxGraphModel background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" value="P0" vertex="1" style="text;fillColor=none;strokeColor=none;strokeWidth=1.6;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=25;fontStyle=1;spacing=0;">
+          <mxGeometry as="geometry" x="10" y="37" width="125" height="36" />
+        </mxCell>
+        <mxCell id="3" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="152.7" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="4" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="167.1" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="5" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="181.5" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="6" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="195.89999999999998" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="7" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="210.29999999999998" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="8" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="224.7" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="9" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="239.1" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="10" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="253.5" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="11" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="267.9" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="12" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="282.3" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="13" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="296.7" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="14" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="311.09999999999997" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="15" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="325.5" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="16" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="339.90000000000003" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="17" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="354.3" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="18" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="368.7" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="19" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="383.09999999999997" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="20" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="397.5" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="21" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="411.90000000000003" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="22" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="426.29999999999995" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="23" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="440.7" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="24" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="455.1" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="25" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="469.5" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="26" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="483.9" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="27" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="498.3" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="28" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="512.7" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="29" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="527.1000000000001" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="30" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="541.5" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="31" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="555.9000000000001" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="32" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="570.3000000000001" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="33" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="584.7" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="34" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="599.1000000000001" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="35" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="613.5" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="36" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="627.9000000000001" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="37" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="642.3000000000001" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="38" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="656.7" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="39" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="671.1000000000001" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="40" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="685.5000000000001" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="41" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="699.9" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="42" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="714.3000000000001" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="43" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="728.7" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="44" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="743.1000000000001" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="45" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="757.5000000000001" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="46" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="771.9" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="47" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="786.3000000000001" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="48" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="800.7000000000002" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="49" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="815.1" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="50" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="829.5000000000001" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="51" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="843.9000000000001" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="52" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="858.3" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="53" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="872.7" y="50.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="54" parent="1" value="2.4" vertex="1" style="text;fillColor=none;strokeColor=none;strokeWidth=1.6;html=1;whiteSpace=wrap;align=right;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=21;fontStyle=0;spacing=0;">
+          <mxGeometry as="geometry" x="421.6" y="12" width="80" height="24" />
+        </mxCell>
+        <mxCell id="55" parent="1" value="2.5" vertex="1" style="text;fillColor=none;strokeColor=none;strokeWidth=1.6;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=21;fontStyle=0;spacing=0;">
+          <mxGeometry as="geometry" x="521.0" y="66" width="78" height="24" />
+        </mxCell>
+        <mxCell id="56" parent="1" value="Q" vertex="1" style="text;fillColor=none;strokeColor=none;strokeWidth=1.6;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=25;fontStyle=1;spacing=0;">
+          <mxGeometry as="geometry" x="10" y="139" width="125" height="36" />
+        </mxCell>
+        <mxCell id="57" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="152.7" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="58" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="167.1" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="59" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="181.5" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="60" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="195.89999999999998" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="61" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="210.29999999999998" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="62" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="224.7" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="63" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="239.1" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="64" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="253.5" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="65" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="267.9" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="66" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="282.3" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="67" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="296.7" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="68" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="311.09999999999997" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="69" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="325.5" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="70" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="339.90000000000003" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="71" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="354.3" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="72" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="368.7" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="73" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="383.09999999999997" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="74" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="397.5" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="75" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="411.90000000000003" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="76" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="426.29999999999995" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="77" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="440.7" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="78" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="455.1" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="79" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="469.5" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="80" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="483.9" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="81" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="498.3" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="82" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="512.7" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="83" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="527.1000000000001" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="84" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="541.5" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="85" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="555.9000000000001" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="86" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="570.3000000000001" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="87" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="584.7" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="88" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="599.1000000000001" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="89" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="613.5" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="90" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="627.9000000000001" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="91" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="642.3000000000001" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="92" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="656.7" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="93" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="671.1000000000001" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="94" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="685.5000000000001" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="95" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="699.9" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="96" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="714.3000000000001" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="97" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="728.7" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="98" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="743.1000000000001" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="99" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="757.5000000000001" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="100" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="771.9" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="101" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="786.3000000000001" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="102" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="800.7000000000002" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="103" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="815.1" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="104" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="829.5000000000001" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="105" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="843.9000000000001" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="106" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="858.3" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="107" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="872.7" y="152.7" width="8.6" height="8.6" />
+        </mxCell>
+        <mxCell id="108" parent="1" value="3.3" vertex="1" style="text;fillColor=none;strokeColor=none;strokeWidth=1.6;html=1;whiteSpace=wrap;align=right;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=21;fontStyle=0;spacing=0;">
+          <mxGeometry as="geometry" x="551.2" y="114" width="80" height="24" />
+        </mxCell>
+        <mxCell id="109" parent="1" value="3.4" vertex="1" style="text;fillColor=none;strokeColor=none;strokeWidth=1.6;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=21;fontStyle=0;spacing=0;">
+          <mxGeometry as="geometry" x="650.6" y="168" width="78" height="24" />
+        </mxCell>
+        <mxCell id="110" parent="1" edge="1" style="edgeStyle=none;rounded=0;endArrow=none;endFill=1;strokeWidth=2;strokeColor=#202020;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="157" y="216" />
+            <mxPoint as="targetPoint" x="877" y="216" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="111" parent="1" edge="1" style="edgeStyle=none;rounded=0;endArrow=none;endFill=1;strokeWidth=2;strokeColor=#202020;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="157" y="216" />
+            <mxPoint as="targetPoint" x="157" y="225" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="112" parent="1" value="0" vertex="1" style="text;fillColor=none;strokeColor=none;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=0;">
+          <mxGeometry as="geometry" x="138" y="226" width="38" height="25" />
+        </mxCell>
+        <mxCell id="113" parent="1" edge="1" style="edgeStyle=none;rounded=0;endArrow=none;endFill=1;strokeWidth=2;strokeColor=#202020;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="301" y="216" />
+            <mxPoint as="targetPoint" x="301" y="225" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="114" parent="1" value="1" vertex="1" style="text;fillColor=none;strokeColor=none;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=0;">
+          <mxGeometry as="geometry" x="282" y="226" width="38" height="25" />
+        </mxCell>
+        <mxCell id="115" parent="1" edge="1" style="edgeStyle=none;rounded=0;endArrow=none;endFill=1;strokeWidth=2;strokeColor=#202020;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="445" y="216" />
+            <mxPoint as="targetPoint" x="445" y="225" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="116" parent="1" value="2" vertex="1" style="text;fillColor=none;strokeColor=none;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=0;">
+          <mxGeometry as="geometry" x="426" y="226" width="38" height="25" />
+        </mxCell>
+        <mxCell id="117" parent="1" edge="1" style="edgeStyle=none;rounded=0;endArrow=none;endFill=1;strokeWidth=2;strokeColor=#202020;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="589" y="216" />
+            <mxPoint as="targetPoint" x="589" y="225" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="118" parent="1" value="3" vertex="1" style="text;fillColor=none;strokeColor=none;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=0;">
+          <mxGeometry as="geometry" x="570" y="226" width="38" height="25" />
+        </mxCell>
+        <mxCell id="119" parent="1" edge="1" style="edgeStyle=none;rounded=0;endArrow=none;endFill=1;strokeWidth=2;strokeColor=#202020;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="733" y="216" />
+            <mxPoint as="targetPoint" x="733" y="225" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="120" parent="1" value="4" vertex="1" style="text;fillColor=none;strokeColor=none;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=0;">
+          <mxGeometry as="geometry" x="714" y="226" width="38" height="25" />
+        </mxCell>
+        <mxCell id="121" parent="1" edge="1" style="edgeStyle=none;rounded=0;endArrow=none;endFill=1;strokeWidth=2;strokeColor=#202020;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="877" y="216" />
+            <mxPoint as="targetPoint" x="877" y="225" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="122" parent="1" value="5" vertex="1" style="text;fillColor=none;strokeColor=none;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=0;">
+          <mxGeometry as="geometry" x="858" y="226" width="38" height="25" />
+        </mxCell>
+        <mxCell id="123" parent="1" value="切向定位误差 / mm" vertex="1" style="text;fillColor=none;strokeColor=none;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=22;fontStyle=0;spacing=0;">
+          <mxGeometry as="geometry" x="395" y="260" width="240" height="30" />
+        </mxCell>
+        <mxCell id="124" parent="1" value="" vertex="1" style="ellipse;fillColor=#202020;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="250" y="309" width="10" height="10" />
+        </mxCell>
+        <mxCell id="125" parent="1" value="通过节点" vertex="1" style="text;fillColor=none;strokeColor=none;strokeWidth=1.6;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=20;fontStyle=0;spacing=0;">
+          <mxGeometry as="geometry" x="267" y="300" width="137" height="28" />
+        </mxCell>
+        <mxCell id="126" parent="1" value="" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="465" y="309" width="10" height="10" />
+        </mxCell>
+        <mxCell id="127" parent="1" value="未通过节点" vertex="1" style="text;fillColor=none;strokeColor=none;strokeWidth=1.6;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=20;fontStyle=0;spacing=0;">
+          <mxGeometry as="geometry" x="482" y="300" width="137" height="28" />
+        </mxCell>
+        <mxCell id="128" parent="1" value="采样间隔 0.1 mm" vertex="1" style="text;fillColor=none;strokeColor=none;strokeWidth=1.6;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=20;fontStyle=0;spacing=0;">
+          <mxGeometry as="geometry" x="650" y="300" width="223" height="28" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

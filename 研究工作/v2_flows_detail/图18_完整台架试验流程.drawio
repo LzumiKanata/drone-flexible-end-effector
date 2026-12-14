@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="Desktop">
+  <!-- 项目团队 -->
+  <diagram name="图18_完整台架试验流程" id="figure">
+    <mxGraphModel background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" value="载入本次工况及阈值版本" vertex="1" style="rounded=1;arcSize=50;fillColor=#EAF3FA;strokeColor=#26475B;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="391" y="8" width="316" height="44" />
+        </mxCell>
+        <mxCell id="3" parent="1" value="空载调零、核对触发及通道同步&lt;br&gt;登记壁板、介质、速度和初始姿态" vertex="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=#26475B;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="327" y="77" width="444" height="65" />
+        </mxCell>
+        <mxCell id="4" parent="1" value="校准与采集条件&lt;br&gt;符合预试要求？" vertex="1" style="rhombus;fillColor=#EAF3FA;strokeColor=#26475B;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=21;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="359" y="176" width="380" height="115" />
+        </mxCell>
+        <mxCell id="5" parent="1" value="" edge="1" source="2" target="3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#344651;strokeWidth=1.8;html=1;fontFamily=PingFang SC;fontSize=20;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="6" parent="1" value="" edge="1" source="3" target="4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#344651;strokeWidth=1.8;html=1;fontFamily=PingFang SC;fontSize=20;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="7" parent="1" value="停止启动&lt;br&gt;检查量程、零漂与时标" vertex="1" style="rounded=0;fillColor=#FFF4E8;strokeColor=#8A4F25;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="832" y="197" width="258" height="70" />
+        </mxCell>
+        <mxCell id="8" parent="1" value="否" edge="1" source="4" target="7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#344651;strokeWidth=1.8;html=1;fontFamily=PingFang SC;fontSize=20;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="9" parent="1" value="" edge="1" source="7" target="3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#344651;strokeWidth=1.8;html=1;fontFamily=PingFang SC;fontSize=20;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0;entryX=1;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="961" y="109" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="10" parent="1" value="进给，采集双路力、位姿与足端&lt;br&gt;按力越阈与压缩变化标记初触" vertex="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=#26475B;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="327" y="325" width="444" height="70" />
+        </mxCell>
+        <mxCell id="11" parent="1" value="是" edge="1" source="4" target="10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#344651;strokeWidth=1.8;html=1;fontFamily=PingFang SC;fontSize=20;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="12" parent="1" value="是否过载、触限、&lt;br&gt;饱和、失步或缺测？" vertex="1" style="rhombus;fillColor=#EAF3FA;strokeColor=#26475B;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=21;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="357" y="433" width="384" height="120" />
+        </mxCell>
+        <mxCell id="13" parent="1" value="" edge="1" source="10" target="12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#344651;strokeWidth=1.8;html=1;fontFamily=PingFang SC;fontSize=20;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="14" parent="1" value="停机卸载，保存原始日志&lt;br&gt;按表4记录异常与时刻" vertex="1" style="rounded=0;fillColor=#FFF4E8;strokeColor=#8A4F25;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="6" y="460" width="288" height="68" />
+        </mxCell>
+        <mxCell id="15" parent="1" value="是" edge="1" source="12" target="14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#344651;strokeWidth=1.8;html=1;fontFamily=PingFang SC;fontSize=20;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="16" parent="1" value="结束异常试次&lt;br&gt;复核后另编试次复测" vertex="1" style="rounded=1;arcSize=50;fillColor=#FFF4E8;strokeColor=#8A4F25;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="13" y="571" width="273" height="62" />
+        </mxCell>
+        <mxCell id="17" parent="1" value="" edge="1" source="14" target="16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#344651;strokeWidth=1.8;html=1;fontFamily=PingFang SC;fontSize=20;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="18" parent="1" value="按倾角及三足接触顺序识别贴合" vertex="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=#26475B;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="326" y="592" width="446" height="59" />
+        </mxCell>
+        <mxCell id="19" parent="1" value="否" edge="1" source="12" target="18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#344651;strokeWidth=1.8;html=1;fontFamily=PingFang SC;fontSize=20;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="20" parent="1" value="双力入窗、倾角与漂移达标，&lt;br&gt;三足接触持续达标？" vertex="1" style="rhombus;fillColor=#EAF3FA;strokeColor=#26475B;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=21;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="340" y="692" width="418" height="140" />
+        </mxCell>
+        <mxCell id="21" parent="1" value="" edge="1" source="18" target="20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#344651;strokeWidth=1.8;html=1;fontFamily=PingFang SC;fontSize=20;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="22" parent="1" value="标记未稳、滑移或离壁&lt;br&gt;观测不足记为待复核" vertex="1" style="rounded=0;fillColor=#FFF4E8;strokeColor=#8A4F25;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="838" y="715" width="250" height="92" />
+        </mxCell>
+        <mxCell id="23" parent="1" value="否" edge="1" source="20" target="22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#344651;strokeWidth=1.8;html=1;fontFamily=PingFang SC;fontSize=20;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="24" parent="1" value="提取峰值与有效稳持指标&lt;br&gt;逐次保存原始、处理后数据与工况编号" vertex="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=#26475B;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="326" y="868" width="446" height="65" />
+        </mxCell>
+        <mxCell id="25" parent="1" value="是" edge="1" source="20" target="24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#344651;strokeWidth=1.8;html=1;fontFamily=PingFang SC;fontSize=20;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="26" parent="1" value="" edge="1" source="22" target="24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#344651;strokeWidth=1.8;html=1;fontFamily=PingFang SC;fontSize=20;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=1;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="963" y="900" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="27" parent="1" value="归档有效、失败或待复核试次" vertex="1" style="rounded=1;arcSize=50;fillColor=#EAF3FA;strokeColor=#26475B;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=23;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="390" y="968" width="318" height="54" />
+        </mxCell>
+        <mxCell id="28" parent="1" value="" edge="1" source="24" target="27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#344651;strokeWidth=1.8;html=1;fontFamily=PingFang SC;fontSize=20;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

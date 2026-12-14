@@ -1,0 +1,108 @@
+{
+  "original_figures": 22,
+  "revised_figures": 23,
+  "new_editable_tables": 1,
+  "math_nodes_preserved": 75,
+  "preserved_package_parts": 36,
+  "package_pdf_preview_pages": 55,
+  "v2_local_render_pages": 45,
+  "revised_pages": 45,
+  "research_form_pages": [
+    5
+  ],
+  "unaltered_render_pages": 30,
+  "captions": {
+    "图1": [
+      6
+    ],
+    "图2": [
+      12
+    ],
+    "图3": [
+      14
+    ],
+    "图4": [
+      15
+    ],
+    "图5": [
+      16
+    ],
+    "图6": [
+      16
+    ],
+    "图7": [
+      19
+    ],
+    "图8": [
+      21
+    ],
+    "图9": [
+      22
+    ],
+    "图10": [
+      24
+    ],
+    "图11": [
+      26
+    ],
+    "图12": [
+      27
+    ],
+    "图13": [
+      28
+    ],
+    "图14": [
+      29
+    ],
+    "图15": [
+      30
+    ],
+    "图16": [
+      31
+    ],
+    "图17": [
+      32
+    ],
+    "图18": [
+      32
+    ],
+    "表1": [
+      33
+    ],
+    "表2": [
+      33
+    ],
+    "图19": [
+      37
+    ],
+    "图20": [
+      38
+    ],
+    "图21": [
+      39
+    ],
+    "图22": [
+      40
+    ],
+    "图23": [
+      41
+    ]
+  },
+  "record_owner": "项目团队",
+  "sha256": {
+    "图表检查与修改说明.md": "aa3e92279d9a1e6504f92cafab2c6ec84ffe922e49831d6b56ce876117c50ad5",
+    "创新项目申报表_V2_图表优化版.docx": "abb212196e98aba390fe3e8d5ee21ae1a05b68301e8c0d3b23c45b3c6a6eefed",
+    "创新项目申报表_V2_图表优化版.pdf": "b2d9ab37b03dee2da7099087459833959bdf462228f9206f8ee4e623af02b46f",
+    "图表源文件/图17_拟建台架与测点.png": "67e052ef5e93cb413ed4b17b41b7c9e902d4265bed453cbc38a59a3bddda536b",
+    "图表源文件/图18_台架试验与数据处理.png": "a7c5c3533b7f5c90bd7cb9016e37717652118ac4c93c4a766483bb8d9c698d20",
+    "图表源文件/图17_拟建台架与测点.drawio": "b566a77893709d6c626bb7e97f3680be11a7b0040a5bb68cccdd07d2e917b56e",
+    "图表源文件/图08_原始离散网格.csv": "1406befbb4018f752d71edcd165bcbf83861b9f0a4111f30fa8b036f5d7b9242",
+    "图表源文件/图18_台架试验与数据处理.drawio": "4dc3a728bb11d9f84e9114b36ca564aedc973948948732f1fccc1a08ab428ba0",
+    "图表源文件/图08_边界核对.csv": "d3ab1875d9ab79a134cd863b39e1eb79151f9522c08012f6252953ff20432ad8",
+    "图表源文件/图21_离散边界对照.png": "5bcbf31b5e950e51c120b15be2439c2e2569f0a8bcd77d70f1092abde48d4830",
+    "图表源文件/图21_同编号数值输入.csv": "70f250bbcbdbd90869ef8ce70acda3d51d668eacc7633f729b1fba4dcb8e2356",
+    "图表源文件/图08_准静态通过节点.png": "88427eeacd0abf226e3ff08f23b546270f680a44a8010947b3fd7114468ffb07",
+    "图表源文件/图21_离散边界对照.xlsx": "6a2c6cfc067a1c7f9e4bbf1284b51c1da6cb80d95a3f160d33b604a2c67c7479",
+    "图表源文件/图08_准静态通过节点.drawio": "0bbebdb15a591daa9591078ba4eade4f80e6ee0c16ab629c5b04214acaea9e17"
+  }
+}

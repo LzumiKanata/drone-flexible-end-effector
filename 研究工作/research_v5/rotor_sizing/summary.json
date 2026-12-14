@@ -1,0 +1,71 @@
+{
+  "candidates": [
+    {
+      "roller_radius_mm": 1.0,
+      "cam_mass_g": 2.8548625309052977,
+      "cam_axis_inertia_kg_m2": 1.7029391210533816e-07,
+      "plunger_mass_g": 1.9347011167051111,
+      "reflected_max_g": 48.03633853515565,
+      "plunger_plus_reflected_max_g": 49.971039651860764,
+      "roller_torque_coefficient_max_per_mm": 7.498071772456667,
+      "crosshead_nominal_gap_mm": 2.0,
+      "clearance_criterion_pass": true
+    },
+    {
+      "roller_radius_mm": 1.5,
+      "cam_mass_g": 2.679001799985947,
+      "cam_axis_inertia_kg_m2": 1.455327746520923e-07,
+      "plunger_mass_g": 2.027181750445161,
+      "reflected_max_g": 41.05174133778846,
+      "plunger_plus_reflected_max_g": 43.07892308823362,
+      "roller_torque_coefficient_max_per_mm": 4.821677477934074,
+      "crosshead_nominal_gap_mm": 1.5,
+      "clearance_criterion_pass": true
+    },
+    {
+      "roller_radius_mm": 2.0,
+      "cam_mass_g": 2.511991743291501,
+      "cam_axis_inertia_kg_m2": 1.238356504733116e-07,
+      "plunger_mass_g": 2.15665463768123,
+      "reflected_max_g": 34.93143797869645,
+      "plunger_plus_reflected_max_g": 37.08809261637768,
+      "roller_torque_coefficient_max_per_mm": 3.4834803306727777,
+      "crosshead_nominal_gap_mm": 1.0,
+      "clearance_criterion_pass": true
+    },
+    {
+      "roller_radius_mm": 2.5,
+      "cam_mass_g": 2.3538825601264226,
+      "cam_axis_inertia_kg_m2": 1.0493444823802349e-07,
+      "plunger_mass_g": 2.3231197784133193,
+      "reflected_max_g": 29.59980552002044,
+      "plunger_plus_reflected_max_g": 31.92292529843376,
+      "roller_torque_coefficient_max_per_mm": 2.680562042316,
+      "crosshead_nominal_gap_mm": 0.5,
+      "clearance_criterion_pass": true
+    },
+    {
+      "roller_radius_mm": 3.0,
+      "cam_mass_g": 2.2047320255294216,
+      "cam_axis_inertia_kg_m2": 8.857386263137522e-08,
+      "plunger_mass_g": 2.526577172641428,
+      "reflected_max_g": 24.984827690700165,
+      "plunger_plus_reflected_max_g": 27.511404863341593,
+      "roller_torque_coefficient_max_per_mm": 2.1452831834114816,
+      "crosshead_nominal_gap_mm": 0.0,
+      "clearance_criterion_pass": false
+    }
+  ],
+  "selected": {
+    "roller_radius_mm": 2.5,
+    "cam_mass_g": 2.3538825601264226,
+    "cam_axis_inertia_kg_m2": 1.0493444823802349e-07,
+    "plunger_mass_g": 2.3231197784133193,
+    "reflected_max_g": 29.59980552002044,
+    "plunger_plus_reflected_max_g": 31.92292529843376,
+    "roller_torque_coefficient_max_per_mm": 2.680562042316,
+    "crosshead_nominal_gap_mm": 0.5,
+    "clearance_criterion_pass": true
+  },
+  "scope": "CAM+roller sizing with fixed housing and target force law; no independent manufacturing, contact strength or full assembly validation"
+}

@@ -1,0 +1,72 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{mechfig}[2026/12/02 publication-style mechanical figures]
+\RequirePackage{fontspec}
+\RequirePackage{xeCJK}
+\RequirePackage{amsmath,amssymb}
+\RequirePackage{tikz}
+\RequirePackage{pgfplots}
+\usetikzlibrary{arrows.meta,positioning,calc,fit,backgrounds,patterns,shapes.geometric,decorations.pathmorphing,decorations.markings}
+\pgfplotsset{compat=1.18}
+
+\IfFontExistsTF{Arial}{\setsansfont{Arial}}{\setsansfont{Latin Modern Sans}}
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{Latin Modern Roman}}
+\setCJKmainfont{Microsoft YaHei}
+\setCJKsansfont{Microsoft YaHei}
+
+\definecolor{ink}{HTML}{17212B}
+\definecolor{graytext}{HTML}{59636E}
+\definecolor{midgray}{HTML}{6B747D}
+\definecolor{lightgray}{HTML}{D8DEE4}
+\definecolor{rules}{HTML}{8E99A3}
+\definecolor{blue}{HTML}{0072B2}
+\definecolor{green}{HTML}{009E73}
+\definecolor{orange}{HTML}{E69F00}
+\definecolor{vermillion}{HTML}{D55E00}
+\definecolor{purple}{HTML}{CC79A7}
+\definecolor{sky}{HTML}{56B4E9}
+\definecolor{paleblue}{HTML}{EAF3F8}
+\definecolor{palegreen}{HTML}{EAF5F1}
+\definecolor{paleorange}{HTML}{FBF1DE}
+\definecolor{palered}{HTML}{F8E8E4}
+
+\tikzset{
+  figbase/.style={x=1mm,y=1mm,font=\sffamily\fontsize{7.6}{9.2}\selectfont,text=ink},
+  title/.style={font=\sffamily\bfseries\fontsize{9.5}{11}\selectfont,text=ink},
+  subtitle/.style={font=\sffamily\fontsize{7.2}{8.5}\selectfont,text=graytext},
+  annotation/.style={font=\sffamily\fontsize{6.7}{8}\selectfont,text=graytext},
+  mathlabel/.style={font=\fontsize{8.6}{10}\selectfont},
+  box/.style={draw=rules,line width=.45pt,fill=white,align=center,inner sep=1.5mm},
+  dbox/.style={draw=ink,line width=.6pt,fill=white,align=center,inner sep=1.5mm},
+  arrow/.style={-{Triangle[length=1.6mm,width=1.0mm]},draw=graytext,line width=.55pt},
+  strongarrow/.style={-{Triangle[length=1.8mm,width=1.2mm]},draw=ink,line width=.75pt},
+  dashedarrow/.style={dashed,-{Triangle[length=1.5mm,width=.9mm]},draw=graytext,line width=.55pt},
+  dim/.style={<->,draw=ink,line width=.45pt},
+  gridline/.style={draw=lightgray,line width=.35pt},
+  wallfill/.style={fill=lightgray,draw=ink,line width=.7pt},
+  sensor/.style={draw=ink,fill=white,line width=.45pt},
+  labelbox/.style={fill=white,draw=none,inner sep=.35mm},
+}
+
+\pgfplotsset{
+  pubaxis/.style={
+    width=80mm,height=56mm,
+    axis lines=left,
+    axis line style={draw=ink,line width=.55pt},
+    tick style={draw=ink,line width=.45pt},
+    tick label style={font=\sffamily\fontsize{6.7}{8}\selectfont,text=graytext},
+    label style={font=\sffamily\fontsize{7.3}{8.5}\selectfont,text=ink},
+    title style={font=\sffamily\bfseries\fontsize{8.0}{9.5}\selectfont,text=ink},
+    grid=major,
+    grid style={draw=lightgray,line width=.25pt},
+    legend style={draw=none,fill=white,font=\sffamily\fontsize{6.5}{7.6}\selectfont},
+    legend cell align=left,
+    every axis plot/.append style={line width=.8pt}
+  }
+}
+
+\tikzset{
+  spring/.style={decorate,decoration={coil,aspect=0.45,segment length=1.0mm,amplitude=1.3mm},draw=#1,line width=.8pt},
+  spring/.default=blue,
+}
+
+\endinput

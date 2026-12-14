@@ -1,0 +1,19 @@
+﻿图号,图注,专业工具,原生源文件,稿件图像来源,图像SHA256
+1,图1  壁面检测中的缓冲、对准与稳定承载任务（设计示意）,Keynote,work/final40/工程与流程图源.key，第1页,work/report40_v5/figures/01_application.png,5106e23ff82bec3c0d474bb2653d18593091cf67df6341e6f6fc4cf690753d39
+2,图2  前期双质量模型的独立数值对照（与新模型分批报告）,Veusz / Inkscape,work/final40/figures/04_numerical_results.vsz,work/report40_v5/figures/04_numerical_results.png,a2594bfd535db972c2967c0a41878f2e61efed32a880fbfe4ad8dc213448a7a3
+3,图3  四接触载荷预算与两条功能路径（本项目推导）,Keynote,work/final40/工程与流程图源.key，第2页,work/report40_v5/figures/09_load_path.png,b0f2e63ac0a4fcc56f51ad3d2161bd5f81e2ead7ae49ea5b2e5576c4a505a3e6
+4,图4  探头分流使前期可行带消失；重新配置后恢复可行区间,Veusz / Inkscape,work/final40/figures/10_force_budget.vsz,work/report40_v5/figures/10_force_budget.png,6e6d5fae9968e51a65a8db109fc508be752bdcb7cdcb9c10882961f22964ab60
+5,图5  公差角点下的名义突出量上下界（下界低于上界处可行）,Veusz / Inkscape,work/final40/figures/11_probe_tolerance.vsz,work/report40_v5/figures/11_probe_tolerance.png,cecb07bc36db7ddf6ef776a98b9e2615114dd1d0858aa5e1276acb5f31331c9e
+6,图6  四接触准静态可用区域，左P0、右Q（黄色满足、蓝紫色失效）,Veusz / Inkscape,work/final40/figures/12_four_contact.vsz,work/report40_v5/figures/12_four_contact.png,cfd96b99e598636d6267c044d88bfea4117d9bb7639c04a74e702fe9e9edf3d2
+7,图7  机械坐标及接触速度与广义载荷的一致映射,Keynote,work/final40/工程与流程图源.key，第3页,work/report40_v5/figures/13_dof_model.png,77c3bb601d103ef9feb8eba2a0907da4a27a0843bf844ce20e6d690b76204438
+8,图8  左为CAD传动反射质量；右为12组先导场景的探头峰值分布,Veusz / Inkscape,work/report40_v5/figures/inertia_comparison.vsz,work/report40_v5/figures/inertia_comparison.png,16a8278f8607bd494679585330441bd6394d5052d2ebe33f024574864b004edd
+9,图9  三种配置在120个共同场景中的总力峰值与稳定探头力,Veusz / Inkscape,work/final40/figures/holdout.vsz,work/report40_v5/figures/holdout.png,68867915bf453ef0053ab615aff61cc7b0b48018675fa4e896029a18895d224d
+10,图10  八个规定边界工况的末段摩擦余量（负值表示预算不足）,Veusz / Inkscape,work/final40/figures/boundary.vsz,work/report40_v5/figures/boundary.png,a6209ac2c527519b1c5207620960011c87a6f85c9899fe0fad625aeed456912b
+11,图11  预紧选择的误差预算与两处轴承损失的联合可行边界,Veusz / Inkscape,work/report40_v5/figures/force_budget.vsz,work/report40_v5/figures/force_budget.png,6bf167b6c15c96367c0d20bc2d338c9a67c8396672a3435536dd8d10f0b3458f
+12,图12  候选C的节曲线、滚子补偿工作轮廓及压力角,Veusz / Inkscape,work/report40_v5/figures/cam_c.vsz,work/report40_v5/figures/cam_c.png,adbf0f2230ba18d85caa211d262825909f4ce836133833d7ee0853b445f8cbee
+13,图13  两档名义突出量下的安装误差与稳定探头力（384条配对结果）,Veusz / Inkscape,work/final40/figures/paired.vsz,work/report40_v5/figures/paired.png,371a76a3bad7040b42fbc1b35c09645b8ec654ad6da5a24b4a305c438c55b3e9
+14,图14  原目标力律模型的无外部输入释放算例,Veusz / Inkscape,work/final40/figures/energy.vsz,work/report40_v5/figures/energy.png,dbea671b678119ac6d0f5fd4804937eef8085afb54fed98f861ca96f4a5fdeac
+15,图15  接触面侧总装与线性探头芯剖切（参数化设计模型）,Keynote,work/final40/工程与流程图源.key，第5页,work/report40_v5/figures/assembly.png,0e9af1007b124a6b3bc5f81ce18b6a39b98a71de59850979b34ee98da87d0230
+16,图16  线性探头芯轴向截面及主要设计尺寸,Keynote,work/final40/工程与流程图源.key，第6页,work/report40_v5/figures/section.png,d1da271266ce88b23f53e0985a0e82f99313b38f3eba6f1f64f500953800883e
+17,图17  候选C移除前侧板；金色为凸轮，青色为随动架,Blender / Open CASCADE,work/research_v5/cam_cartridge_c/scene_assembly_paper.blend；同目录STEP,work/report40_v5/figures/variants_c.png,a222ad734fed0eed9557c4f088245a988813b3b0ad16fdeedcb266df9c2cd173
+18,图18  从任务确认到样机验证的技术路线,Keynote,work/final40/工程与流程图源.key，第4页,work/report40_v5/figures/workflow.png,34f2823125578936ccd1838f58e77f29b22ef30d74dc1169cbed6867dafd4d4f

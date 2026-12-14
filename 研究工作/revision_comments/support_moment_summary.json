@@ -1,0 +1,175 @@
+{
+  "total_normal_N": 5.408152592568725,
+  "probe_N": 1.2,
+  "foot_normal_sum_N": 4.208152592568725,
+  "foot_friction_moment_bound_Nm": 0.021009734128410545,
+  "nominal_gravity_moment_bound_Nm": 0.0007199234119992642,
+  "normal_foot_moment_inradius_Nm": 0.04208152592568725,
+  "normal_foot_moment_reserve_for_0p05_each_Nm": 0.04058152592568725,
+  "stiffness_corners": 8,
+  "worst_certified_foot_load_N": 0.2634533479235458,
+  "largest_tilt_bound_deg": 1.3014832695639094,
+  "root_checks": 24,
+  "max_root_residual": 1.1006551603072729e-17,
+  "assumptions": {
+    "alpha_disk_deg": 12,
+    "height_error_box_mm": 0.08,
+    "tilt_stiffness_Nm_rad": 0.06,
+    "probe_moment_arm_m": 0.01552199860185707,
+    "foot_moment_arm_m": 0.013
+  },
+  "limitations": [
+    "Local linear fixed-force model with Q=1.2 N; not coupled actual force-law/protrusion equilibrium",
+    "For each of eight explicitly evaluated foot-stiffness configurations, bounds cover all direction/error disks and height boxes; the eight corner results are not proof over all intermediate stiffnesses",
+    "Gravity generalized moment uses the nominal CAD pose; complete finite-pose gravity mapping is not yet coupled",
+    "Friction moment bound assumes normal loads are positive; positive certified load bounds make this self-consistent, but tangential force demand must independently meet friction capacity",
+    "No yaw moment, tangential compliance/history, impact or flight validation",
+    "V4 linear reference assembly, not an integrated candidate C"
+  ],
+  "witnesses": [
+    {
+      "corner": 0,
+      "foot": 1,
+      "load_lower_N": 0.272398244169908,
+      "root_residual": 1.1006551603072729e-17
+    },
+    {
+      "corner": 0,
+      "foot": 2,
+      "load_lower_N": 0.27239824416990693,
+      "root_residual": 0.0
+    },
+    {
+      "corner": 0,
+      "foot": 3,
+      "load_lower_N": 0.27239824416990766,
+      "root_residual": 3.469446951953614e-18
+    },
+    {
+      "corner": 1,
+      "foot": 1,
+      "load_lower_N": 0.2679134316550747,
+      "root_residual": 6.112189747387031e-18
+    },
+    {
+      "corner": 1,
+      "foot": 2,
+      "load_lower_N": 0.2679134316550736,
+      "root_residual": 3.469446951953614e-18
+    },
+    {
+      "corner": 1,
+      "foot": 3,
+      "load_lower_N": 0.273639238448586,
+      "root_residual": 3.469446951953614e-18
+    },
+    {
+      "corner": 2,
+      "foot": 1,
+      "load_lower_N": 0.2679134316550742,
+      "root_residual": 2.168404344971009e-19
+    },
+    {
+      "corner": 2,
+      "foot": 2,
+      "load_lower_N": 0.2736392384485851,
+      "root_residual": 0.0
+    },
+    {
+      "corner": 2,
+      "foot": 3,
+      "load_lower_N": 0.26791343165507464,
+      "root_residual": 3.469446951953614e-18
+    },
+    {
+      "corner": 3,
+      "foot": 1,
+      "load_lower_N": 0.2634533479235472,
+      "root_residual": 8.73802052627339e-19
+    },
+    {
+      "corner": 3,
+      "foot": 2,
+      "load_lower_N": 0.26913539048874363,
+      "root_residual": 0.0
+    },
+    {
+      "corner": 3,
+      "foot": 3,
+      "load_lower_N": 0.26913539048874446,
+      "root_residual": 0.0
+    },
+    {
+      "corner": 4,
+      "foot": 1,
+      "load_lower_N": 0.27363923844858606,
+      "root_residual": 1.2861995839089878e-19
+    },
+    {
+      "corner": 4,
+      "foot": 2,
+      "load_lower_N": 0.2679134316550738,
+      "root_residual": 1.0408340855860843e-17
+    },
+    {
+      "corner": 4,
+      "foot": 3,
+      "load_lower_N": 0.2679134316550745,
+      "root_residual": 0.0
+    },
+    {
+      "corner": 5,
+      "foot": 1,
+      "load_lower_N": 0.26913539048874474,
+      "root_residual": 5.5294310796760726e-18
+    },
+    {
+      "corner": 5,
+      "foot": 2,
+      "load_lower_N": 0.2634533479235458,
+      "root_residual": 3.469446951953614e-18
+    },
+    {
+      "corner": 5,
+      "foot": 3,
+      "load_lower_N": 0.2691353904887448,
+      "root_residual": 3.469446951953614e-18
+    },
+    {
+      "corner": 6,
+      "foot": 1,
+      "load_lower_N": 0.2691353904887445,
+      "root_residual": 4.607859233063394e-19
+    },
+    {
+      "corner": 6,
+      "foot": 2,
+      "load_lower_N": 0.2691353904887436,
+      "root_residual": 6.938893903907228e-18
+    },
+    {
+      "corner": 6,
+      "foot": 3,
+      "load_lower_N": 0.2634533479235464,
+      "root_residual": 3.469446951953614e-18
+    },
+    {
+      "corner": 7,
+      "foot": 1,
+      "load_lower_N": 0.26465633124739857,
+      "root_residual": 8.758760005673336e-18
+    },
+    {
+      "corner": 7,
+      "foot": 2,
+      "load_lower_N": 0.2646563312473978,
+      "root_residual": 0.0
+    },
+    {
+      "corner": 7,
+      "foot": 3,
+      "load_lower_N": 0.2646563312473986,
+      "root_residual": 6.938893903907228e-18
+    }
+  ]
+}

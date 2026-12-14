@@ -1,0 +1,13 @@
+{
+  "source_sha256": "01ec643f070fb659e0fdae226fd29b756739c5a60b7e404bdc0058dab5985763",
+  "output_sha256": "0be6b4b2cc1196e935e21c2325a470e9b063785ef12ec35aa0340d3ba0bdf777",
+  "intro_characters": 160,
+  "changed_existing_parts": [
+    "[Content_Types].xml",
+    "word/_rels/document.xml.rels",
+    "word/document.xml"
+  ],
+  "new_images": 7,
+  "personnel_unchanged": true,
+  "geometry_unchanged": true
+}

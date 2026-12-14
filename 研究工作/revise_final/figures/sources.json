@@ -1,0 +1,101 @@
+{
+  "5": [
+    {
+      "source": "work/final40/charts.py",
+      "sha256": "d97f9ecd221e9ba14e63e971646ca008d4d8e652cc95a072b1e7ce2520c2f958",
+      "check": "对原项目约束式的161个评价位置复算。"
+    },
+    {
+      "source": "work/final40/figures/10_force_budget.vsz",
+      "sha256": "4e90a7446fc695d5c2f4d1943eb9b401f884ea254d122485c5cea43f4624fd2f",
+      "check": "对原项目约束式的161个评价位置复算。"
+    }
+  ],
+  "6": [
+    {
+      "source": "work/research_v5/gravity/wall_roll_boundary.csv",
+      "sha256": "5bafd34f79d1059e42d172bb25efb2c8dadc0681f25a2dc2bc94ebf6173ce9d1",
+      "check": "361个方向与181个残余载荷计算点，逐列与CSV匹配。"
+    },
+    {
+      "source": "work/research_v5/gravity/residual_gravity_band.csv",
+      "sha256": "4c44fa594fbec964fbb6f298b8b8c5698983e5f2ebc061b20b79aae51b3cf5a6",
+      "check": "361个方向与181个残余载荷计算点，逐列与CSV匹配。"
+    },
+    {
+      "source": "work/revision_comments/figures/gravity.vsz",
+      "sha256": "4ac5fd0a9e2bff79f3e4f202795f15adc14895e3b145840a3694c801d2e8171e",
+      "check": "361个方向与181个残余载荷计算点，逐列与CSV匹配。"
+    }
+  ],
+  "7": [
+    {
+      "source": "work/final40/figures/11_probe_tolerance.vsz",
+      "sha256": "3d11877eff2b6736ac8b8cf43174b447cf732c256a5b5b7cdd797641bd7b6cf7",
+      "check": "121个刚度位置与原公差角点算法复算一致。"
+    },
+    {
+      "source": "work/research_v3/results/summary.json",
+      "sha256": "4748cb94b2210acbf90c8f4088ff623c355402a731648524d7eb8073aae9f6ea",
+      "check": "121个刚度位置与原公差角点算法复算一致。"
+    },
+    {
+      "source": "work/research_v3/coupled.py",
+      "sha256": "dd78f1a2c5eb727da72fb16d4d8c1fdd02ce293fc81cbf958dae38f02adda507",
+      "check": "121个刚度位置与原公差角点算法复算一致。"
+    }
+  ],
+  "11": [
+    {
+      "source": "work/revision_comments/figures/inertia_comparison.vsz",
+      "sha256": "95da79136c06024a6d569e86ce6b2d30a5780d2591356d913648d6a64cdb6e70",
+      "check": "401个回缩点各两组，36条惯量先导峰值按同工况对齐，逐项匹配。"
+    },
+    {
+      "source": "work/research_v5/reflected_inertia.csv",
+      "sha256": "fe6203ff990122a0bb4610ffba73838be214d9c27842b5956b2560d13b4a6be8",
+      "check": "401个回缩点各两组，36条惯量先导峰值按同工况对齐，逐项匹配。"
+    },
+    {
+      "source": "work/research_v5/reflected_inertia_c.csv",
+      "sha256": "f73d65e867def7d2bfde7a46a3c01090231a73ca033b3b09a43c11d29d7c7c70",
+      "check": "401个回缩点各两组，36条惯量先导峰值按同工况对齐，逐项匹配。"
+    },
+    {
+      "source": "work/research_v5/cam_inertia_pilot.csv",
+      "sha256": "bd161d19f0afb2f862ff112465fd69ba32ee346f04108f7693e9db12c1b59053",
+      "check": "401个回缩点各两组，36条惯量先导峰值按同工况对齐，逐项匹配。"
+    }
+  ],
+  "20": [
+    {
+      "source": "work/research_v3/results/holdout.csv",
+      "sha256": "fa7353b6a886efaa9ec08c41b790796ac6ec6363e93e525e17ca5451f5b7d026",
+      "check": "3种配置、同一批120个工况，两项指标与CSV逐项匹配。"
+    },
+    {
+      "source": "work/final40/figures/holdout.vsz",
+      "sha256": "08f2ac78addd003236f17cd6a5d69506efa359c59800a2e14535d3225544d3ba",
+      "check": "3种配置、同一批120个工况，两项指标与CSV逐项匹配。"
+    }
+  ],
+  "21": [
+    {
+      "source": "outputs/无图片版_40页研究整合版_2026-12-13/图源与仿真数据/边界模型CSV.csv",
+      "sha256": "70f250bbcbdbd90869ef8ce70acda3d51d668eacc7633f729b1fba4dcb8e2356",
+      "check": "8个原场景逐项保留；同编号的横向间距仅用于清楚显示。"
+    }
+  ],
+  "22": [
+    {
+      "source": "outputs/02_研究数据/四组配对工况.csv",
+      "sha256": "9790346c05651a2957f07d664fa69a7e036f031de384b26327c00561a686c507",
+      "check": "384条逐次结果均与CSV匹配，按工况编号重排，同误差用于四种组合。"
+    },
+    {
+      "source": "work/final40/figures/paired.vsz",
+      "sha256": "3bc52f31e40e4bd681998e3110cba763bb224d6da03e84d2224d085c4f2e7b3b",
+      "check": "384条逐次结果均与CSV匹配，按工况编号重排，同误差用于四种组合。"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "best": {
+    "kn": 500.0,
+    "preload": 5.500000000000002,
+    "cn": 2.0,
+    "kt": 420.63435465642215,
+    "kq": 350.0,
+    "gap": 0.00252199860185707
+  },
+  "normal_bounds": [
+    5.408152592568725,
+    7.768737501899505
+  ],
+  "old_kt_band": [
+    388.8888888888888,
+    315.57837822046724
+  ],
+  "required_total_lower": 4.809523809523809,
+  "static_rows": 250,
+  "static_feasible": 42,
+  "screen_runs": 36,
+  "nominal": [
+    {
+      "group": "P0",
+      "total_peak": 6.5184478406382595,
+      "total_steady": 5.5144066384949655,
+      "probe_peak": 2.0346272321991785,
+      "probe_steady": 0.9600556850847402,
+      "min_pad_steady": 1.4375550862207174,
+      "residual_deg": 0.038467590044546196,
+      "settle": 0.033600000000000005,
+      "max_normal_stroke_mm": 3.5686586971257235,
+      "max_probe_retraction_mm": 2.796934030277937,
+      "contact_shift_mm": 0.14460905246426597,
+      "late_creep_mm": 0.033772108970264725,
+      "static_friction_margin": 0.3969638651743763,
+      "full_contact_tail": true,
+      "success": true
+    },
+    {
+      "group": "Q",
+      "total_peak": 8.039871542132751,
+      "total_steady": 6.523105660153545,
+      "probe_peak": 2.0345229180236797,
+      "probe_steady": 0.9790774877561034,
+      "min_pad_steady": 1.7472719028300583,
+      "residual_deg": 0.04810058384992089,
+      "settle": 0.028800000000000003,
+      "max_normal_stroke_mm": 3.1888821411761623,
+      "max_probe_retraction_mm": 2.879353859042485,
+      "contact_shift_mm": 0.1533991568493981,
+      "late_creep_mm": 0.029580504914967446,
+      "static_friction_margin": 0.6764145451454424,
+      "full_contact_tail": true,
+      "success": true
+    },
+    {
+      "group": "Q_rigid_probe",
+      "total_peak": 8.949632040600685,
+      "total_steady": 6.533086627020266,
+      "probe_peak": 2.467873495976967,
+      "probe_steady": 1.4202362232652752,
+      "min_pad_steady": 1.5813058625158962,
+      "residual_deg": 0.058719744157066704,
+      "settle": null,
+      "max_normal_stroke_mm": 3.2296122654421726,
+      "max_probe_retraction_mm": 0.29982531540167395,
+      "contact_shift_mm": 0.2885303543831378,
+      "late_creep_mm": 0.0339360543595334,
+      "static_friction_margin": 0.5696181996715026,
+      "full_contact_tail": true,
+      "success": false
+    }
+  ],
+  "holdout": {
+    "P0": {
+      "n": 120,
+      "success": 120,
+      "peak_median": 6.967906293640494,
+      "peak_max": 11.55869539901742,
+      "probe_min": 0.8398587500510138,
+      "probe_max": 1.086925345323509,
+      "friction_fail": 0,
+      "full_contact_fail": 0
+    },
+    "Q": {
+      "n": 120,
+      "success": 120,
+      "peak_median": 8.128574986620173,
+      "peak_max": 14.506267195671255,
+      "probe_min": 0.8561971406694795,
+      "probe_max": 1.1008285100316426,
+      "friction_fail": 0,
+      "full_contact_fail": 0
+    },
+    "Q_rigid_probe": {
+      "n": 120,
+      "success": 29,
+      "peak_median": 9.136121463692094,
+      "peak_max": 14.213690372277181,
+      "probe_min": 0.8344164520411572,
+      "probe_max": 2.2343579348352307,
+      "friction_fail": 0,
+      "full_contact_fail": 0
+    }
+  },
+  "solver_max_peak_relative_error": 3.8106152530121686e-06,
+  "equilibrium_max_abs_error": 1.887379141862766e-15,
+  "equilibrium_active_masks": [
+    "0001",
+    "0011",
+    "0101",
+    "0110",
+    "0111",
+    "1001",
+    "1011",
+    "1101",
+    "1111"
+  ],
+  "elapsed_s": 161.56580686569214
+}

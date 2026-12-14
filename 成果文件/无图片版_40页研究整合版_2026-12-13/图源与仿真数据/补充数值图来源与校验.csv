@@ -1,0 +1,15 @@
+﻿图号,交付相对路径,SHA-256,核对方式,申报书图号
+5,图4-8_计算档案/10_force_budget.vsz,4e90a7446fc695d5c2f4d1943eb9b401f884ea254d122485c5cea43f4624fd2f,对原项目约束式的161个评价位置复算。,图4-8
+5,图4-8_计算档案/charts.py,d97f9ecd221e9ba14e63e971646ca008d4d8e652cc95a072b1e7ce2520c2f958,对原项目约束式的161个评价位置复算。,图4-8
+6,图4-9_计算档案/gravity.vsz,4ac5fd0a9e2bff79f3e4f202795f15adc14895e3b145840a3694c801d2e8171e,361个方向与181个残余载荷计算点，逐列与CSV匹配。,图4-9
+6,图4-9_计算档案/residual_gravity_band.csv,4c44fa594fbec964fbb6f298b8b8c5698983e5f2ebc061b20b79aae51b3cf5a6,361个方向与181个残余载荷计算点，逐列与CSV匹配。,图4-9
+6,图4-9_计算档案/wall_roll_boundary.csv,5bafd34f79d1059e42d172bb25efb2c8dadc0681f25a2dc2bc94ebf6173ce9d1,361个方向与181个残余载荷计算点，逐列与CSV匹配。,图4-9
+7,图4-10_计算档案/11_probe_tolerance.vsz,3d11877eff2b6736ac8b8cf43174b447cf732c256a5b5b7cdd797641bd7b6cf7,121个刚度位置与原公差角点算法复算一致。,图4-10
+7,图4-10_计算档案/coupled.py,dd78f1a2c5eb727da72fb16d4d8c1fdd02ce293fc81cbf958dae38f02adda507,121个刚度位置与原公差角点算法复算一致。,图4-10
+7,图4-10_计算档案/summary.json,4748cb94b2210acbf90c8f4088ff623c355402a731648524d7eb8073aae9f6ea,121个刚度位置与原公差角点算法复算一致。,图4-10
+11,图4-11_计算档案/cam_inertia_pilot.csv,bd161d19f0afb2f862ff112465fd69ba32ee346f04108f7693e9db12c1b59053,401个回缩点各两组，36条惯量先导峰值按同工况对齐，逐项匹配。,图4-11
+11,图4-11_计算档案/inertia_comparison.vsz,95da79136c06024a6d569e86ce6b2d30a5780d2591356d913648d6a64cdb6e70,401个回缩点各两组，36条惯量先导峰值按同工况对齐，逐项匹配。,图4-11
+11,图4-11_计算档案/reflected_inertia.csv,fe6203ff990122a0bb4610ffba73838be214d9c27842b5956b2560d13b4a6be8,401个回缩点各两组，36条惯量先导峰值按同工况对齐，逐项匹配。,图4-11
+11,图4-11_计算档案/reflected_inertia_c.csv,f73d65e867def7d2bfde7a46a3c01090231a73ca033b3b09a43c11d29d7c7c70,401个回缩点各两组，36条惯量先导峰值按同工况对齐，逐项匹配。,图4-11
+20,图4-12_计算档案/holdout.csv,fa7353b6a886efaa9ec08c41b790796ac6ec6363e93e525e17ca5451f5b7d026,3种配置、同一批120个工况，两项指标与CSV逐项匹配。,图4-12
+20,图4-12_计算档案/holdout.vsz,08f2ac78addd003236f17cd6a5d69506efa359c59800a2e14535d3225544d3ba,3种配置、同一批120个工况，两项指标与CSV逐项匹配。,图4-12

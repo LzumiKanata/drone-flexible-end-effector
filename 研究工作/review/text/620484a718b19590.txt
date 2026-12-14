@@ -1,0 +1,235 @@
+
+### word/document.xml
+GitHub开源项目调研与科研图表重构说明
+面向无人机桥梁壁面接触检测的被动柔顺末端机构
+图 0-1  GitHub检索后的技术交叉定位
+检索时间：2026年12月2日；仅保留与项目技术问题有直接关系的项目。
+调研对象：空中机器人接触操作、被动柔顺、接触稳定性和科研绘图
+配套交付：40页国家级大创申报书、16组重绘图、MATLAB绘图源码
+说明：本报告区分“仓库原文事实”“可复用方法”和“本项目拟采用方案”。
+一、检索方法与总体结论
+1.1 检索范围
+本次检索使用 GitHub repository search 与 topic 页面，围绕 aerial manipulation、aerial contact inspection、UAV bridge inspection、compliant mechanism、remote center compliance、robot contact dynamics、ultrasonic inspection robot、MATLAB robotics、MATLAB publication figures、scientific figures 等关键词展开。检索结果先去除营销页、纯图像检测页、重复仓库和无法访问的仓库，再按“结构与接口、动力学与接触、实验验证、科研绘图”四类筛选。
+检索类别
+主要关键词
+保留目的
+空中机器人
+aerial manipulator / UAV inspection / drone arm
+系统集成、机械臂载荷接口、飞行接触场景
+被动柔顺
+compliant mechanism / flexure / RCC / self-alignment
+支撑单元、柔性铰链、运动学和参数研究
+接触稳定性
+contact dynamics / force–motion / impedance
+法向力、摩擦、冲击和控制器边界
+桥梁巡检
+bridge inspection / image quality / path planning
+任务场景与检测流程，不直接等同机械方案
+MATLAB科研绘图
+publication figures / export_fig / robotics toolbox
+图宽、字体、线型、单位与矢量导出
+表 1-1  GitHub检索分类
+1.2 关键结论
+GitHub上没有找到一个可直接复现本项目全部内容的同名或等价系统。最接近的能力被分散在空中机械臂平台、接触控制、柔顺梁设计、机器人运动学和科研绘图五类仓库中。因此本项目不能靠复制单一仓库完成，而应按模块组合：以空中操作平台提供接口和场景，以接触控制提供模型与验证指标，以柔顺设计提供结构参数方法，以MATLAB工具生成可复核图表。
+这一定位也意味着，申报书的创新点不能表述为“开源项目中没人做过”，而应建立在更窄的结构问题上：方向性刚度配置、检测头自对准与机械限位协同、以及冲击/波动/滑移的统一评价。仓库只作为方法依据和工程实现参照，最终结构与参数仍需CAD设计、专利检索和样机实验。
+二、空中机器人与接触检测项目
+GitHub项目
+可复用内容
+用于申报书
+注意边界
+SaxionMechatronics/sarax
+软硬件模块化框架、ROS/PX4、空中机械臂系统组织
+系统组成、接口设计、集成路线
+偏主动机械臂；不能替代被动柔顺机构本体
+RISC-NYUAD/Aerial-Manipulator-Gazebo
+Harrier/Kinova URDF、Gazebo场景、自适应控制插件
+机体—机械臂耦合和接触场景
+依赖旧版ROS/Gazebo；结构不是本课题方案
+sandeshthapa/Cartesian_Impedance...
+MATLAB/Simulink动力学、笛卡尔阻抗控制、接触结果绘图
+接触模型、力和运动耦合、仿真结构
+偏主动控制；适合作为对照和上层约束
+sandeshthapa/Adaptive_Sliding_Mode...
+完整Euler–Lagrange动力学与自适应滑模控制示例
+上部平台扰动、鲁棒控制背景
+控制器不是本项目主创新
+marcomelloni/AirPicking
+PX4 SITL + Gazebo + MAVSDK，视觉接近与抓取流程
+接近—对准—接触—脱离时序
+以仿真抓取为主，接触物理较简化
+pryre/litur
+ROS2空中操作框架、状态/控制/参数组织
+后续集成验证的软件结构
+安装说明和成熟度有限
+pryre/mantis
+ROS空中操作元包、欠驱动/全驱动平台描述
+系统架构与仿真参考
+偏旋翼控制，不是接触端设计
+ethz-asl/rotors_simulator
+多旋翼Gazebo仿真
+上层平台测试、扰动场景
+不提供本项目柔顺机构模型
+表 2-1  空中机器人项目筛选
+从这些仓库抽取的共同工程逻辑是：末端结构不能与载荷惯性、机体重心和飞控响应割裂。本项目在申报书中将无人机作为边界条件和外部扰动，不承诺开发主动机械臂控制器；但会在实验方案中加入机体等效质量和横向扰动，避免把单自由度台架结论直接外推到整机。
+2.1 对当前方案的直接影响
+系统组成图采用平台、载荷接口、末端机构、检测头和测量链的明确分层。
+技术路线中增加“台架级验证”和“无人机集成验证”的分离，避免混淆实验边界。
+接触动力学模型增加上部平台等效质量、初始接触速度和壁面姿态误差作为输入。
+接口设计保留安装刚度、快速更换、线缆应力和安全脱离要求。
+图 2-1  重绘的接触动力学模型与参数化响应
+曲线由明确的质量、刚度和阻尼参数计算，仅用于建模趋势说明。
+三、被动柔顺、机构与接触控制项目
+GitHub项目
+核心内容
+本项目可学习/采用的模块
+petercorke/robotics-toolbox-matlab
+机器人对象、运动学、雅可比、动力学和MATLAB可视化
+坐标系、雅可比映射、刚度和连杆可视化
+petercorke/spatialmath-matlab
+SO(3)/SE(3)、四元数、旋转矩阵与位姿变换
+接触面姿态、法线和偏心接触建模
+zichen929/robot-contact-control
+接触任务中的运动方向与法向力调节、MATLAB模型与结果可视化
+壁面法线、接触约束、稳态力指标
+ParagChourasia/Impedance_Control_MatLab_robotics
+平面二连杆机器人阻抗控制
+基础阻抗模型和绘图方式
+sanadmadi12/robotic-contact-driven-pick-and-place-simulation
+Simscape Multibody接触、摩擦、夹持和载荷传递
+接触刚度/阻尼/摩擦参数设置
+mstoelzle/focodyn
+浮基动力学、接触雅可比和接触位姿
+后续机体—末端耦合模型的扩展思路
+srl-ethz/sors
+有限元软体变形与接触仿真
+柔性件非线性变形与接触的高保真验证
+JakeCamenzuli/BEng-TNL-CM-initial-design-step
+柔顺机构PRBM、设计空间筛选、输入—输出仿真
+柔顺梁几何、行程和输出关系
+gigalgi/monolithic-robotics
+单件柔顺关节、FEA、STEP模型和增材制造
+柔性铰链/一体化关节备选方案
+表 3-1  被动柔顺与接触项目筛选
+在这些项目中，最适合直接迁移的是接触面坐标系和法向量的构造方式，以及柔顺机构的参数扫描方法。Satellite仓库和软体仿真仓库提供了更复杂的模型，但对本阶段40页申报而言，计算量和可解释性超过必要范围。项目将把高保真仿真留作后续验证，不把通用软体或足式机器人代码硬套到桥梁检测末端。
+3.1 机构方案学习结论
+`BEng-TNL-CM-initial-design-step` 的伪刚体建模思想适合用于柔性梁或柔性铰链候选，而不是直接把整段软体结构引入无人机。`monolithic-robotics` 的STEP/FEA资料说明了一体化柔顺关节在减重、减少装配间隙方面的价值，但其单体打印和材料疲劳控制需要额外实验。`robot-contact-control` 则提醒本项目：接触法线、表面坐标系、切向运动和法向力必须分开定义。
+图 3-1  重绘的方向性刚度分析与候选设计域
+左图为三支撑线性模型；右图为方案筛选用归一化指标。
+三倾斜弹簧的线性模型还揭示了一个申报书必须正视的问题：当支撑角较小时，横向刚度可能低于法向刚度，与“法向柔、横向硬”的目标相反。因此最终方案不应只写“三弹簧锥形RCC”，而应改为两条结构路径：法向采用可调压缩弹簧与阻尼，横向由导向/柔性叶片提供较高约束，中心球铰负责自对准。申报书已把这一点写成待验证的设计折中。
+四、桥梁巡检任务与软件边界
+GitHub项目
+可借鉴内容
+与机械末端的关系
+raaslab/3D_bridge_meshes
+面向桥梁的3D环境建图、巡检路径和ROS仿真
+提供接近路径和局部表面几何约束
+fwan133/IIQC
+无人机桥梁图像质量、相机位姿和3D表示
+说明最终检测任务对姿态与连续观测的要求
+YESHENGHS/Mul-UAV
+多无人机桥梁巡检覆盖路径规划
+后续多机协同和任务层参考
+Runitup-Hemanth/Bridge_crack_detection_UAVImages
+混凝土裂缝分割流程
+检测任务背景；不是接触机构方案
+Lakshan-D/bridge-defect-detector
+YOLOv8桥梁缺陷检测
+可替换检测头的图像/辅助任务参考
+表 4-1  桥梁巡检项目筛选
+这些仓库说明桥梁巡检系统通常把计算资源投入视觉、建图和路径规划，而接触式检测的机械接口常被简化。它们对本项目的价值不在结构复用，而在于约束条件：局部壁面法线、接近方向和检测持续时间都会影响末端机构。项目据此把“检测方式未定”保留为可替换接口，而不提前宣称超声或敲击方案。
+图 4-1  重绘的系统接口与力学量定义
+末端机构负责机械接触适应，不替代飞控、导航或检测算法。
+五、科研绘图项目与本次重构
+GitHub项目
+已学习规则
+本报告/申报书中的落实
+hanlulong/matlab-plot-skill
+先定打印尺寸；Arial；轴字号10、图例9、线宽1.3；矢量PDF；渲染后复核
+全部图统一画布、黑色文字、无多余边框、固定纵横比
+YW81/Export_Fig_Matlab
+export_fig用于忠实导出、抗锯齿和嵌字体
+MATLAB源码同时输出PDF和PNG
+Wookai/paper-tips-and-tricks
+一张数据图一个脚本；PDF优先；不要复制屏幕截图
+接触响应、刚度空间、Gantt和风险图分别成脚本
+qwdwqfwq/topconf-paper-figure-gallery
+用少颜色、强层次和直接标注组织科研主图
+删除卡片式装饰色块，改为论文式线图、面板和物理量标注
+mathworks-robotics/awesome-matlab-robotics
+MATLAB/Simulink机器人资源目录
+选择运动学、接触和Simscape学习路径
+表 5-1  科研绘图与学习项目
+本次图版重构不再沿用“彩色卡片+宣传语”的结构。坐标轴、物理量、单位、力的方向、接触阶段和可验证阈值优先展示；颜色仅用于区分系列，并尽量保证黑白打印也可读。所有参数化曲线明确标注“模型示意，不是实测数据”。
+图 5-1  重绘的风险矩阵与回退路径
+风险位置为申报阶段主观评估，随证据更新。
+六、申报书各部分的项目映射
+申报书部分
+主要学习来源
+下一步动作
+研究现状与创新边界
+Sarax、Aerial-Manipulator-Gazebo、robot-contact-control
+补写各项目的具体局限与与本课题差异
+系统组成与接口
+Sarax、Aerial-Manipulator-Gazebo、mantis
+建立无人机载荷接口参数表，待实际平台填写
+机构与刚度设计
+BEng-TNL-CM、monolithic-robotics、robotics-toolbox
+补做多支撑参数扫描与柔性梁备选方案
+接触动力学
+robot-contact-control、Simscape contact、focodyn
+把当前简化模型扩展为含法向/切向/倾转的三维刚度矩阵
+实验方案
+sanadmadi12、robot-contact-control、IIQC
+根据真实检测头补充实验量程、采样和对照组
+科研图表
+matlab-plot-skill、export_fig、paper-tips-and-tricks
+在MATLAB环境复核导出，替换参数化示例为实测数据
+表 6-1  开源项目到申报书章节的映射
+下一步优先级是：先把三维刚度矩阵和接触面坐标系做对，再确定支撑单元参数；随后用台架实验校准等效质量、刚度和阻尼，最后才做无人机集成。绘图交付不应先于模型和测量链定型，否则图表看起来精细但技术依据不足。
+七、MATLAB环境与绘图交付
+7.1 本机检测结果
+已检查 PATH、常见 MathWorks 安装路径、开始菜单快捷方式和 Windows 注册表。系统存在 MathWorks 用户配置键，但未找到可执行的 matlab.exe，也没有 Octave。因此本次不能声称 MATLAB 图已经实际渲染或通过 MATLAB 复核。
+7.2 已交付的绘图源码
+与申报书一起提供 `MATLAB绘图源码` 文件夹，包含统一导出函数、接触响应、刚度空间、候选矩阵、甘特图、风险矩阵和二维机构示意脚本。脚本按 R2021a+ 语法编写，优先输出矢量PDF与300 dpi PNG。安装 MATLAB 后可执行：
+matlab -batch "cd('MATLAB绘图源码'); run_all"
+如果本机实际安装路径不在 PATH 中，可用完整路径调用 matlab.exe。运行后应检查输出图的字体替换、PDF页面尺寸、坐标轴单位、图例遮挡和灰度打印可读性。
+八、完整仓库清单
+空中机器人与接触操作
+Sarax  https://github.com/SaxionMechatronics/sarax
+Aerial-Manipulator-Gazebo  https://github.com/RISC-NYUAD/Aerial-Manipulator-Gazebo
+Cartesian Impedance MATLAB  https://github.com/sandeshthapa/Cartesian_Impedance_Control_Aerial_Manipulator
+Adaptive Sliding Mode MATLAB  https://github.com/sandeshthapa/Adaptive_Sliding_Mode_Control_of_Aerial_Manipulator
+AirPicking  https://github.com/marcomelloni/AirPicking
+mantis  https://github.com/pryre/mantis
+litur  https://github.com/pryre/litur
+RotorS  https://github.com/ethz-asl/rotors_simulator
+桥梁巡检与感知
+3D bridge meshes  https://github.com/raaslab/3D_bridge_meshes
+IIQC  https://github.com/fwan133/IIQC
+Mul-UAV  https://github.com/YESHENGHS/Mul-UAV
+Bridge crack UAV images  https://github.com/Runitup-Hemanth/Bridge_crack_detection_UAVImages
+Bridge defect detector  https://github.com/Lakshan-D/bridge-defect-detector
+机构、接触与控制
+Robotics Toolbox MATLAB  https://github.com/petercorke/robotics-toolbox-matlab
+Spatial Math MATLAB  https://github.com/petercorke/spatialmath-matlab
+robot-contact-control  https://github.com/zichen929/robot-contact-control
+Impedance Control MATLAB  https://github.com/ParagChourasia/Impedance_Control_MatLab_robotics
+Simscape contact  https://github.com/sanadmadi12/robotic-contact-driven-pick-and-place-simulation
+FoCoDyn  https://github.com/mstoelzle/focodyn
+SORS  https://github.com/srl-ethz/sors
+Monolithic Robotics  https://github.com/gigalgi/monolithic-robotics
+TNL compliant design  https://github.com/JakeCamenzuli/BEng-TNL-CM-initial-design-step
+科研绘图与MATLAB
+MATLAB plot skill  https://github.com/hanlulong/matlab-plot-skill
+Export_Fig_Matlab  https://github.com/YW81/Export_Fig_Matlab
+Paper tips and tricks  https://github.com/Wookai/paper-tips-and-tricks
+Top conference figure gallery  https://github.com/qwdwqfwq/topconf-paper-figure-gallery
+Awesome MATLAB Robotics  https://github.com/mathworks-robotics/awesome-matlab-robotics
+以上清单为本次检索后保留的相关项目，不代表已获得所有仓库全文的复制许可。实际复用代码前应检查各仓库许可证、依赖版本和论文引用要求。
+九、下一步工作
+用 MATLAB 或 Simulink 复核接触响应和方向性刚度图，保留原始参数与脚本。
+将三倾斜弹簧模型改为“法向弹簧+横向导向/柔性叶片+中心球铰”的混合机构，形成真正的方向性刚度方案。
+补做三维刚度矩阵和壁面法线/偏心接触模型，明确每个参数的物理单位与可测方法。
+根据检测头和无人机平台真实参数，重设质量、行程、接触力窗口、预算和实验量程。
+完成专利权利要求与GitHub开源代码的边界核查，避免复制受保护结构或错误表述原创性。
+本次图表已经替换为论文式线图与物理量表达，但在没有 MATLAB 实际运行和真实检测头数据的情况下，仍属于可编辑的方案级图版，不是最终实验室结果。下一步应优先用手工样机或低速台架获取第一组真实接触力曲线，再用实测数据重绘。

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1120 792"><metadata>项目团队</metadata><rect width="1120" height="792" fill="white"/><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#426779"/></marker><marker id="arrowW" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#A35B27"/></marker></defs><g font-family="PingFang SC,Noto Sans CJK SC,sans-serif"><rect x="32" y="32" width="1056" height="728" rx="0" fill="white" stroke="#C6D5DD" stroke-width="1.2"/>
+<rect x="59" y="63" width="25" height="25" rx="3" fill="#183345" stroke="none" stroke-width="1.6"/>
+<text x="71.5" y="81" font-size="15" fill="white" text-anchor="middle" font-weight="650">a</text>
+<text x="95" y="82" font-size="20" fill="#183345" text-anchor="start" font-weight="650">以第 i 个桨盘中心为距离基准</text>
+<rect x="467" y="63" width="25" height="25" rx="3" fill="#183345" stroke="none" stroke-width="1.6"/>
+<text x="479.5" y="81" font-size="15" fill="white" text-anchor="middle" font-weight="650">b</text>
+<text x="503" y="82" font-size="20" fill="#183345" text-anchor="start" font-weight="650">气动前馈与接触反馈</text>
+<polyline points="443,106 443,539" fill="none" stroke="#C6D5DD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="57" y="132" width="361" height="20" rx="0" fill="#EDF2F5" stroke="none" stroke-width="1.6"/>
+<rect x="399" y="151" width="19" height="344" rx="0" fill="#EDF2F5" stroke="none" stroke-width="1.6"/>
+<rect x="57" y="495" width="361" height="20" rx="0" fill="#EDF2F5" stroke="none" stroke-width="1.6"/>
+<polyline points="59,152 399,152 399,495 59,495" fill="none" stroke="#183345" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="400,170 416,158" fill="none" stroke="#C5D4DB" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="400,186 416,174" fill="none" stroke="#C5D4DB" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="400,202 416,190" fill="none" stroke="#C5D4DB" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="400,218 416,206" fill="none" stroke="#C5D4DB" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="400,234 416,222" fill="none" stroke="#C5D4DB" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="400,250 416,238" fill="none" stroke="#C5D4DB" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="400,266 416,254" fill="none" stroke="#C5D4DB" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="400,282 416,270" fill="none" stroke="#C5D4DB" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="400,298 416,286" fill="none" stroke="#C5D4DB" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="400,314 416,302" fill="none" stroke="#C5D4DB" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="400,330 416,318" fill="none" stroke="#C5D4DB" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="400,346 416,334" fill="none" stroke="#C5D4DB" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="400,362 416,350" fill="none" stroke="#C5D4DB" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="400,378 416,366" fill="none" stroke="#C5D4DB" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="400,394 416,382" fill="none" stroke="#C5D4DB" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="400,410 416,398" fill="none" stroke="#C5D4DB" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="400,426 416,414" fill="none" stroke="#C5D4DB" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="400,442 416,430" fill="none" stroke="#C5D4DB" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="400,458 416,446" fill="none" stroke="#C5D4DB" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="400,474 416,462" fill="none" stroke="#C5D4DB" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="400,490 416,478" fill="none" stroke="#C5D4DB" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="141" font-size="15" fill="#183345" text-anchor="start" font-weight="650">顶棚</text>
+<text x="344" y="136" font-size="15" fill="#183345" text-anchor="start" font-weight="650">侧壁</text>
+<text x="70" y="535" font-size="15" fill="#183345" text-anchor="start" font-weight="650">地面</text>
+<polyline points="111,326 311,326" fill="none" stroke="#183345" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="198" y="328" width="28" height="29" rx="0" fill="#EAF3F8" stroke="#183345" stroke-width="1.8"/>
+<circle cx="212" cy="326" r="4.7" fill="#183345" stroke="#183345" stroke-width="2"/>
+<polyline points="212,311 212,408" fill="none" stroke="#53656E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 4"/>
+<text x="106" y="311" font-size="15" fill="#183345" text-anchor="start" font-weight="400">桨盘平面</text>
+<text x="105" y="408" font-size="16" fill="#183345" text-anchor="start" font-weight="400">桨盘中心</text>
+<polyline points="172,401 187,372 212,333" fill="none" stroke="#426779" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="212,320 212,155" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="229" y="232" font-size="19" fill="#183345" text-anchor="start" font-weight="650">h_c</text>
+<polyline points="218,326 396,326" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="343" y="310" font-size="19" fill="#183345" text-anchor="start" font-weight="650">h_w</text>
+<polyline points="212,363 212,493" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="229" y="448" font-size="19" fill="#183345" text-anchor="start" font-weight="650">h_g</text>
+<text x="71" y="180" font-size="15" fill="#53656E" text-anchor="start" font-weight="400">局部剖面示意</text>
+<rect x="468" y="127" width="269" height="102" rx="4" fill="#EAF3F8" stroke="#426779" stroke-width="1.5"/>
+<text x="483" y="153" font-size="19" fill="#183345" text-anchor="start" font-weight="650">近壁气动模型</text>
+<text x="483" y="177" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">输入 h_g、h_w、h_c、θ</text>
+<text x="483" y="197" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">修正各桨 Tᵢ、Qᵢ 与 Mᵢ</text>
+<rect x="775" y="127" width="286" height="102" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="790" y="153" font-size="19" fill="#183345" text-anchor="start" font-weight="650">接触与姿态状态</text>
+<text x="790" y="177" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">输入姿态、各足力、行程</text>
+<text x="790" y="197" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">估计接触状态与姿态误差</text>
+<polyline points="418,203 459,203 459,175 468,175" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="527" y="268" width="463" height="80" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="542" y="294" font-size="19" fill="#183345" text-anchor="start" font-weight="650">合成控制目标与更新分配矩阵</text>
+<text x="542" y="318" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">w_d = w_att + w_contact + w_aero</text>
+<text x="542" y="338" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">A 随壁距、姿态与末端形态 qₘ 更新</text>
+<polyline points="604,229 604,250 665,250 665,268" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="919,229 919,250 854,250 854,268" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="527" y="379" width="463" height="73" rx="4" fill="#EAF3F8" stroke="#426779" stroke-width="1.5"/>
+<text x="542" y="405" font-size="19" fill="#183345" text-anchor="start" font-weight="650">约束优化与执行</text>
+<text x="542" y="429" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">限制推力与变化率，核查力峰、倾角、行程</text>
+<polyline points="758,348 758,379" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="527" y="482" width="463" height="68" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="542" y="508" font-size="19" fill="#183345" text-anchor="start" font-weight="650">测量与残差更新</text>
+<text x="542" y="532" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">以新位姿和接触量更新状态，补偿未建模残差</text>
+<polyline points="758,452 758,482" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="990,517 1074,517 1074,176 1061,176" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" marker-end="url(#arrow)"/>
+<text x="1056" y="369" font-size="15" fill="#183345" text-anchor="end" font-weight="400">反馈</text>
+<polyline points="56,577 1067,577" fill="none" stroke="#C6D5DD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="57" y="600" width="241" height="79" rx="4" fill="#EAF3F8" stroke="#426779" stroke-width="1.5"/>
+<text x="72" y="626" font-size="19" fill="#183345" text-anchor="start" font-weight="650">稳持</text>
+<text x="72" y="650" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">稳定裕度满足要求</text>
+<text x="72" y="670" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">继续检测</text>
+<rect x="310" y="600" width="241" height="79" rx="4" fill="#FCF0E4" stroke="#A35B27" stroke-width="1.5"/>
+<text x="325" y="626" font-size="19" fill="#183345" text-anchor="start" font-weight="650">预警</text>
+<text x="325" y="650" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">裕度接近下限</text>
+<text x="325" y="670" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">减载并恢复姿态</text>
+<rect x="563" y="600" width="241" height="79" rx="4" fill="#FCF0E4" stroke="#A35B27" stroke-width="1.5"/>
+<text x="578" y="626" font-size="19" fill="#183345" text-anchor="start" font-weight="650">卸载重对准</text>
+<text x="578" y="650" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">可恢复的偏载或接触异常</text>
+<text x="578" y="670" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">卸载后重对准</text>
+<rect x="816" y="600" width="241" height="79" rx="4" fill="#FCF0E4" stroke="#A35B27" stroke-width="1.5"/>
+<text x="831" y="626" font-size="19" fill="#183345" text-anchor="start" font-weight="650">紧急回撤</text>
+<text x="831" y="650" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">触限、失稳或接触丢失</text>
+<text x="831" y="670" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">退出贴壁并保留记录</text>
+<polyline points="53,694 1067,694" fill="none" stroke="#C6D5DD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="560" y="735" font-size="23" fill="#183345" text-anchor="middle" font-weight="650">图 2-5  近壁几何定义、气动模型与稳定接触闭环</text></g></svg>

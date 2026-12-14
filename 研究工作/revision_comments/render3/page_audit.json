@@ -1,0 +1,289 @@
+[
+  {
+    "page": 1,
+    "characters": 213,
+    "text_bottom_pt": 120.6,
+    "text_top_pt": 622.2,
+    "head": "大学生创新训练计划 创新 项目申报表 所属二级学院 ： （盖章） 推 荐 排 序 ："
+  },
+  {
+    "page": 2,
+    "characters": 411,
+    "text_bottom_pt": 308.4,
+    "text_top_pt": 749.5,
+    "head": "填写说明 1、本申报表所列各项内容均须实事求是，认真填写，表达明确严谨， 简明扼要。"
+  },
+  {
+    "page": 3,
+    "characters": 417,
+    "text_bottom_pt": 185.3,
+    "text_top_pt": 749.7,
+    "head": "项目名称 无人机桥梁壁面检测被动柔顺末端设计与稳定性研究 项目关键词 无人机；桥梁壁"
+  },
+  {
+    "page": 4,
+    "characters": 243,
+    "text_bottom_pt": 338.7,
+    "text_top_pt": 695.6,
+    "head": "主要成果 一、申请理由（包括自身具备的知识条件、自己的特长、兴趣、已有的实践创新成 "
+  },
+  {
+    "page": 5,
+    "characters": 657,
+    "text_bottom_pt": 107.0,
+    "text_top_pt": 753.6,
+    "head": "1、项目研究背景 1.1 应用任务与研究边界 桥梁壁面接触检测需要探头在测点处保持合"
+  },
+  {
+    "page": 6,
+    "characters": 904,
+    "text_bottom_pt": 97.0,
+    "text_top_pt": 747.1,
+    "head": "研究路线 已解决的重点 本项目需进一步回答的问题 碰撞缓解载荷 [1] 降低接触过程"
+  },
+  {
+    "page": 7,
+    "characters": 887,
+    "text_bottom_pt": 93.3,
+    "text_top_pt": 732.5,
+    "head": "跨领域整合的研究路径为：把空中机器人接触约束、夹具支撑载荷分配和被动 恒力计量整合为"
+  },
+  {
+    "page": 8,
+    "characters": 854,
+    "text_bottom_pt": 135.1,
+    "text_top_pt": 753.7,
+    "head": "1.5 任务窗口、参数来源与验收口径 检测头质量、允许压力及平台载荷上限尚未落实，现"
+  },
+  {
+    "page": 9,
+    "characters": 451,
+    "text_bottom_pt": 252.2,
+    "text_top_pt": 515.2,
+    "head": "图 2  前期双质量模型的独立数值对照（与新模型分批报告） 前期已完成双质量法向模型"
+  },
+  {
+    "page": 10,
+    "characters": 429,
+    "text_bottom_pt": 283.9,
+    "text_top_pt": 512.5,
+    "head": "图 3  法向缓冲、支撑接触与独立探头的等效机械原理 法向 弹簧按合成刚度 500 "
+  },
+  {
+    "page": 11,
+    "characters": 564,
+    "text_bottom_pt": 201.5,
+    "text_top_pt": 511.3,
+    "head": "图 4  四接触载荷预算与两条功能路径（本项目推导） 支撑足和探头接触材料可 能不同"
+  },
+  {
+    "page": 12,
+    "characters": 599,
+    "text_bottom_pt": 230.0,
+    "text_top_pt": 518.2,
+    "head": "图 5  探头分流使前期可行带消失；重新配置后恢复可行区间 在 D=0.6 N、Fg"
+  },
+  {
+    "page": 13,
+    "characters": 727,
+    "text_bottom_pt": 106.2,
+    "text_top_pt": 530.7,
+    "head": "图 6  竖直壁面安装方向与残余重力对保守刚度区间的影响 重力由势能梯度和解析雅可比"
+  },
+  {
+    "page": 14,
+    "characters": 922,
+    "text_bottom_pt": 103.9,
+    "text_top_pt": 753.8,
+    "head": "按名义刚度开环设置、而实际刚度仍有±10%误差时，x 向残余可达约0.0828 N，"
+  },
+  {
+    "page": 15,
+    "characters": 738,
+    "text_bottom_pt": 161.0,
+    "text_top_pt": 753.6,
+    "head": "2.5 研究内容二：线性探头的力分配设计 中心探头采用可更换弹性芯，独立于三点足环伸"
+  },
+  {
+    "page": 16,
+    "characters": 600,
+    "text_bottom_pt": 115.9,
+    "text_top_pt": 515.2,
+    "head": "图 7  公差角点下的名义突出量上下界（下界低于上界处可行） 本次取探头和机构刚度误"
+  },
+  {
+    "page": 17,
+    "characters": 577,
+    "text_bottom_pt": 109.8,
+    "text_top_pt": 753.1,
+    "head": "探头刚度／突出量 350  N/m ／2.522  mm 共同决定探头分力 静态总力"
+  },
+  {
+    "page": 18,
+    "characters": 862,
+    "text_bottom_pt": 144.2,
+    "text_top_pt": 753.6,
+    "head": "独立的 240 组非线性平衡复核覆盖9 类已出现的接触组合，最大坐标绝对差约 1.8"
+  },
+  {
+    "page": 19,
+    "characters": 624,
+    "text_bottom_pt": 93.1,
+    "text_top_pt": 753.6,
+    "head": "2.9.1 接触面平面几何与力矩预算 三足位置与探头中心必须同载荷模型使用同一坐标。"
+  },
+  {
+    "page": 20,
+    "characters": 665,
+    "text_bottom_pt": 280.7,
+    "text_top_pt": 753.7,
+    "head": "对每个明确的足端刚度组合，利用载荷对初始倾角、外力矩与高度误差的线性 映射，按欧氏球"
+  },
+  {
+    "page": 21,
+    "characters": 606,
+    "text_bottom_pt": 107.8,
+    "text_top_pt": 515.5,
+    "head": "图 10  机械坐标及接触速度与广义载荷的一致映射 q =  [ zb, z,ux,"
+  },
+  {
+    "page": 22,
+    "characters": 733,
+    "text_bottom_pt": 300.8,
+    "text_top_pt": 753.9,
+    "head": "ψ_x 2.19427×10⁻⁶ kg·m²；第一倾转项 ψ_y 2.81820×1"
+  },
+  {
+    "page": 23,
+    "characters": 689,
+    "text_bottom_pt": 99.3,
+    "text_top_pt": 515.1,
+    "head": "图 11  左为 CAD 传动反射质量；右为 12 组先导场景的探头峰值分布 B 版"
+  },
+  {
+    "page": 24,
+    "characters": 602,
+    "text_bottom_pt": 97.1,
+    "text_top_pt": 754.0,
+    "head": "0.40 68 / 96 0.666–1.241 内部摩擦达到0.30–0.40 N"
+  },
+  {
+    "page": 25,
+    "characters": 577,
+    "text_bottom_pt": 107.0,
+    "text_top_pt": 753.8,
+    "head": "综合通过检查末段0.65–0.80 s 的总力、探头力、残余倾角与足端接触，同时检 "
+  },
+  {
+    "page": 26,
+    "characters": 510,
+    "text_bottom_pt": 100.2,
+    "text_top_pt": 753.7,
+    "head": "图 中编号 对 应 三因素两水平 的全组合 ， 配置间使用 相 同 工况： 刚 度 "
+  },
+  {
+    "page": 27,
+    "characters": 817,
+    "text_bottom_pt": 111.3,
+    "text_top_pt": 753.4,
+    "head": "取Q =0.8 N₋ 、 Q =1.2 N₊ 、 L=4 mm 、 s=20 N/m"
+  },
+  {
+    "page": 28,
+    "characters": 639,
+    "text_bottom_pt": 95.9,
+    "text_top_pt": 753.6,
+    "head": "候选已形成滚子、D 形轴、端部支承和限位实体。实际刚度、回差、磨损及接 触材料仍需标"
+  },
+  {
+    "page": 29,
+    "characters": 452,
+    "text_bottom_pt": 134.9,
+    "text_top_pt": 753.7,
+    "head": "擦下均通过该场景集判据；它不含凸轮转动惯量，不代表C 实体性能。真实探头峰 值上限另"
+  },
+  {
+    "page": 30,
+    "characters": 849,
+    "text_bottom_pt": 143.8,
+    "text_top_pt": 753.7,
+    "head": "新增六配置关键工 况及两种凸轮惯量构型 均以 Radau 复核。 转动耦合项另用 1"
+  },
+  {
+    "page": 31,
+    "characters": 474,
+    "text_bottom_pt": 227.4,
+    "text_top_pt": 512.9,
+    "head": "图 18  接触面侧总装与线性探头芯剖切（参数化设计模型） 原参数装配共有 84 个"
+  },
+  {
+    "page": 32,
+    "characters": 648,
+    "text_bottom_pt": 111.1,
+    "text_top_pt": 563.9,
+    "head": "图 19  线性探头芯同源 CAD 剖视、尺寸界线与径向包络局部放大 上一版弹簧中径"
+  },
+  {
+    "page": 33,
+    "characters": 543,
+    "text_bottom_pt": 104.2,
+    "text_top_pt": 753.1,
+    "head": "线性探头芯 350 N/m ， 独 立行程 5  mm 止挡环名义间隙0.220 m"
+  },
+  {
+    "page": 34,
+    "characters": 832,
+    "text_bottom_pt": 108.9,
+    "text_top_pt": 753.1,
+    "head": "C 版单元 33 实体、九行程位 置及零 位弹簧检查 运动变形、制造与材料验证 原位"
+  },
+  {
+    "page": 35,
+    "characters": 458,
+    "text_bottom_pt": 156.6,
+    "text_top_pt": 753.5,
+    "head": "预期形成设计方法、可标定样机、对照数据和接口要求。新 颖性以最接近文献 与实测结果继"
+  },
+  {
+    "page": 36,
+    "characters": 857,
+    "text_bottom_pt": 96.7,
+    "text_top_pt": 753.7,
+    "head": "4.1 台架试验设计与测量不确定度 核心试验采用 3 级接近速度×3 级姿态×3 类"
+  },
+  {
+    "page": 37,
+    "characters": 1390,
+    "text_bottom_pt": 93.3,
+    "text_top_pt": 753.1,
+    "head": "2027 年 3—8 月 模型复算、 弹簧与接触 元件标定 力律、摩擦、 阻尼与实际"
+  },
+  {
+    "page": 38,
+    "characters": 1972,
+    "text_bottom_pt": 100.2,
+    "text_top_pt": 753.7,
+    "head": "[6] 一种接触式桥梁检测空中机器人、控制方法及相关设备. CN117657488B"
+  },
+  {
+    "page": 39,
+    "characters": 763,
+    "text_bottom_pt": 110.6,
+    "text_top_pt": 753.6,
+    "head": "测量资源优先配置总力与探头独立力的同 步通道，配合位移、倾角及足端接触 观测。共享设"
+  },
+  {
+    "page": 40,
+    "characters": 567,
+    "text_bottom_pt": 204.7,
+    "text_top_pt": 753.8,
+    "head": "论文与知识产权 1000 根据实际成果安排申请等费用 合计 20000 预算估算，不"
+  },
+  {
+    "page": 41,
+    "characters": 78,
+    "text_bottom_pt": 680.1,
+    "text_top_pt": 753.7,
+    "head": "                            学院（部）负责人签名：   "
+  }
+]

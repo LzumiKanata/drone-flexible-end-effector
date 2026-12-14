@@ -1,0 +1,163 @@
+[
+  {
+    "name": "01_working_cam",
+    "module": "cam",
+    "material": "Steel",
+    "valid": true,
+    "volume_mm3": 343.9791687216495
+  },
+  {
+    "name": "02_cam_shaft",
+    "module": "cam",
+    "material": "Steel",
+    "valid": true,
+    "volume_mm3": 141.37166941154067
+  },
+  {
+    "name": "03_side_plate_-8.5",
+    "module": "fixed",
+    "material": "Al",
+    "valid": true,
+    "volume_mm3": 2625.3595213106078
+  },
+  {
+    "name": "04_shaft_bearing_-8.5",
+    "module": "fixed",
+    "material": "Steel",
+    "valid": true,
+    "volume_mm3": 41.453315064117305
+  },
+  {
+    "name": "03_side_plate_6.5",
+    "module": "fixed",
+    "material": "Al",
+    "valid": true,
+    "volume_mm3": 2625.3595213106078
+  },
+  {
+    "name": "04_shaft_bearing_6.5",
+    "module": "fixed",
+    "material": "Steel",
+    "valid": true,
+    "volume_mm3": 41.453315064117305
+  },
+  {
+    "name": "05_guide_bridge",
+    "module": "fixed",
+    "material": "Al",
+    "valid": true,
+    "volume_mm3": 1046.107972914142
+  },
+  {
+    "name": "06_tie_spacer_-13_15",
+    "module": "fixed",
+    "material": "Al",
+    "valid": true,
+    "volume_mm3": 98.01769079200153
+  },
+  {
+    "name": "06_tie_spacer_-13_49",
+    "module": "fixed",
+    "material": "Al",
+    "valid": true,
+    "volume_mm3": 98.01769079200159
+  },
+  {
+    "name": "06_tie_spacer_13_15",
+    "module": "fixed",
+    "material": "Al",
+    "valid": true,
+    "volume_mm3": 98.01769079200153
+  },
+  {
+    "name": "06_tie_spacer_13_49",
+    "module": "fixed",
+    "material": "Al",
+    "valid": true,
+    "volume_mm3": 98.01769079200159
+  },
+  {
+    "name": "10_follower_fork",
+    "module": "plunger",
+    "material": "Polymer",
+    "valid": true,
+    "volume_mm3": 314.607079934123
+  },
+  {
+    "name": "11_probe_guide_rod",
+    "module": "plunger",
+    "material": "Steel",
+    "valid": true,
+    "volume_mm3": 113.09733552923255
+  },
+  {
+    "name": "12_probe_envelope",
+    "module": "plunger",
+    "material": "Sensor",
+    "valid": true,
+    "volume_mm3": 201.06192982974676
+  },
+  {
+    "name": "13_roller",
+    "module": "plunger",
+    "material": "Steel",
+    "valid": true,
+    "volume_mm3": 17.812830345854124
+  },
+  {
+    "name": "14_roller_pin",
+    "module": "plunger",
+    "material": "Steel",
+    "valid": true,
+    "volume_mm3": 8.07782011054276
+  },
+  {
+    "name": "15_retraction_stop_-6_-5",
+    "module": "fixed",
+    "material": "Al",
+    "valid": true,
+    "volume_mm3": 11.999999999999998
+  },
+  {
+    "name": "15_retraction_stop_-6_5",
+    "module": "fixed",
+    "material": "Al",
+    "valid": true,
+    "volume_mm3": 11.999999999999998
+  },
+  {
+    "name": "15_retraction_stop_6_-5",
+    "module": "fixed",
+    "material": "Al",
+    "valid": true,
+    "volume_mm3": 11.999999999999998
+  },
+  {
+    "name": "15_retraction_stop_6_5",
+    "module": "fixed",
+    "material": "Al",
+    "valid": true,
+    "volume_mm3": 11.999999999999998
+  },
+  {
+    "name": "20_torsion_spring",
+    "module": "spring",
+    "material": "Spring",
+    "valid": true,
+    "volume_mm3": 6.651322589663362
+  },
+  {
+    "name": "21_spring_anchor",
+    "module": "fixed",
+    "material": "Steel",
+    "valid": true,
+    "volume_mm3": 2.8274333882308125
+  },
+  {
+    "name": "22_spring_drive_arm",
+    "module": "cam",
+    "material": "Steel",
+    "valid": true,
+    "volume_mm3": 6.131012510856474
+  }
+]

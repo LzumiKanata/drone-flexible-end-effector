@@ -1,0 +1,840 @@
+[
+  {
+    "hash": "d60a94324c8b41b4",
+    "name": "05_CAD模型与工程图/ball_joint.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 1
+  },
+  {
+    "hash": "9c89647cdb455910",
+    "name": "05_CAD模型与工程图/ball_joint.stl",
+    "triangles": 8002,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "aa0c99d8f8b91003",
+    "name": "05_CAD模型与工程图/cable_gland.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 1
+  },
+  {
+    "hash": "4dc3c44ae8e0477c",
+    "name": "05_CAD模型与工程图/cable_gland.stl",
+    "triangles": 500,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "b40fa8e9cd676bd5",
+    "name": "05_CAD模型与工程图/compliant_end_effector_assembly.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 47
+  },
+  {
+    "hash": "95e095f4cc7bad5f",
+    "name": "05_CAD模型与工程图/compliant_end_effector_assembly.stl",
+    "triangles": 575405,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "9bf12bcc7e7ebf37",
+    "name": "05_CAD模型与工程图/contact_tip.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 1
+  },
+  {
+    "hash": "d35074ccc031eb46",
+    "name": "05_CAD模型与工程图/contact_tip.stl",
+    "triangles": 8564,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "737d9efb755165dd",
+    "name": "05_CAD模型与工程图/damper_cartridges.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 3
+  },
+  {
+    "hash": "752dcd64f1b6853a",
+    "name": "05_CAD模型与工程图/damper_cartridges.stl",
+    "triangles": 1500,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "8d814177c50095ab",
+    "name": "05_CAD模型与工程图/damper_collars.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 3
+  },
+  {
+    "hash": "50c0f962efc2300e",
+    "name": "05_CAD模型与工程图/damper_collars.stl",
+    "triangles": 1500,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "965fca2a78916a65",
+    "name": "05_CAD模型与工程图/engineering_front.svg",
+    "root": "{http://www.w3.org/2000/svg}svg"
+  },
+  {
+    "hash": "f2a47629fa97158e",
+    "name": "05_CAD模型与工程图/engineering_iso.svg",
+    "root": "{http://www.w3.org/2000/svg}svg"
+  },
+  {
+    "hash": "28dd67167a6fd7d7",
+    "name": "05_CAD模型与工程图/engineering_top.svg",
+    "root": "{http://www.w3.org/2000/svg}svg"
+  },
+  {
+    "hash": "88c8bb625db1101b",
+    "name": "05_CAD模型与工程图/force_sensor.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 1
+  },
+  {
+    "hash": "93422c762f7e72f2",
+    "name": "05_CAD模型与工程图/force_sensor.stl",
+    "triangles": 500,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "52ec8fa9579e55d5",
+    "name": "05_CAD模型与工程图/guide_rod.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 1
+  },
+  {
+    "hash": "778a05c3c7318b69",
+    "name": "05_CAD模型与工程图/guide_rod.stl",
+    "triangles": 500,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "0c605b46c4c1bcd5",
+    "name": "05_CAD模型与工程图/guide_sleeve.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 1
+  },
+  {
+    "hash": "8a25df2f89395833",
+    "name": "05_CAD模型与工程图/guide_sleeve.stl",
+    "triangles": 1008,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "c1c751dc2815ecf5",
+    "name": "05_CAD模型与工程图/lateral_flexures.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 4
+  },
+  {
+    "hash": "d3bc1505bcaaa79d",
+    "name": "05_CAD模型与工程图/lateral_flexures.stl",
+    "triangles": 2096,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "b0d69eff43880ce2",
+    "name": "05_CAD模型与工程图/lower_platform.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 1
+  },
+  {
+    "hash": "658c81f07ed5a79d",
+    "name": "05_CAD模型与工程图/lower_platform.stl",
+    "triangles": 1008,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "6419e80288d0c270",
+    "name": "05_CAD模型与工程图/probe_shaft.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 1
+  },
+  {
+    "hash": "43bc9a2ef7213f15",
+    "name": "05_CAD模型与工程图/probe_shaft.stl",
+    "triangles": 500,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "0b737665352f6c8c",
+    "name": "05_CAD模型与工程图/sensor_collar.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 1
+  },
+  {
+    "hash": "453cc75f1cc915cb",
+    "name": "05_CAD模型与工程图/sensor_collar.stl",
+    "triangles": 1008,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "aca45e6c04500dd6",
+    "name": "05_CAD模型与工程图/single_compliant_support_unit.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 6
+  },
+  {
+    "hash": "e17b755ffe517563",
+    "name": "05_CAD模型与工程图/single_compliant_support_unit.stl",
+    "triangles": 178096,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "95a76120e6ac6f50",
+    "name": "05_CAD模型与工程图/socket.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 1
+  },
+  {
+    "hash": "ea29ead073a82967",
+    "name": "05_CAD模型与工程图/socket.stl",
+    "triangles": 3119,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "997c6b7e9b6c98fa",
+    "name": "05_CAD模型与工程图/spring_bases.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 6
+  },
+  {
+    "hash": "43381b288217eff7",
+    "name": "05_CAD模型与工程图/spring_bases.stl",
+    "triangles": 3000,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "e97e9fa303495a48",
+    "name": "05_CAD模型与工程图/spring_coils.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 3
+  },
+  {
+    "hash": "1b7f88de01e62f70",
+    "name": "05_CAD模型与工程图/spring_coils.stl",
+    "triangles": 521472,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "e3a10651c0c8f18a",
+    "name": "05_CAD模型与工程图/spring_guides.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 3
+  },
+  {
+    "hash": "8a21f4a3bd029fe5",
+    "name": "05_CAD模型与工程图/spring_guides.stl",
+    "triangles": 1500,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "4aca1ee1680f82df",
+    "name": "05_CAD模型与工程图/spring_lower_seats.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 3
+  },
+  {
+    "hash": "848ba73455d2bfe3",
+    "name": "05_CAD模型与工程图/spring_lower_seats.stl",
+    "triangles": 1500,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "e65fb40a935eba57",
+    "name": "05_CAD模型与工程图/spring_upper_seats.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 3
+  },
+  {
+    "hash": "b87879d28a3e91cc",
+    "name": "05_CAD模型与工程图/spring_upper_seats.stl",
+    "triangles": 1500,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "dc16e7a83117b0f0",
+    "name": "05_CAD模型与工程图/stop_caps.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 3
+  },
+  {
+    "hash": "56af05f977a56c6b",
+    "name": "05_CAD模型与工程图/stop_caps.stl",
+    "triangles": 1500,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "616fa1994b0186b3",
+    "name": "05_CAD模型与工程图/stop_posts.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 3
+  },
+  {
+    "hash": "fc003cc6f4bf82b7",
+    "name": "05_CAD模型与工程图/stop_posts.stl",
+    "triangles": 1500,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "7420322d80feca01",
+    "name": "05_CAD模型与工程图/uav_adapter.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 1
+  },
+  {
+    "hash": "3d88df1afe25d052",
+    "name": "05_CAD模型与工程图/uav_adapter.stl",
+    "triangles": 1008,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "1ea7bd90fe76abd3",
+    "name": "05_CAD模型与工程图/upper_plate.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 1
+  },
+  {
+    "hash": "4364c72021c8d092",
+    "name": "05_CAD模型与工程图/upper_plate.stl",
+    "triangles": 4056,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "f027d8df17947ecb",
+    "name": "05_CAD模型与工程图/wear_face.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 1
+  },
+  {
+    "hash": "bec23448390aad90",
+    "name": "05_CAD模型与工程图/wear_face.stl",
+    "triangles": 8564,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "c77b9fc79fe07617",
+    "name": "06_桥梁工况与接触时序模型/bridge_segment_bridge_bottom_flange.stl",
+    "triangles": 12,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "a0aaa84a8334ef6b",
+    "name": "06_桥梁工况与接触时序模型/bridge_segment_bridge_deck_slab.stl",
+    "triangles": 700,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "17227b15671d0451",
+    "name": "06_桥梁工况与接触时序模型/bridge_segment_bridge_girder_web.stl",
+    "triangles": 524,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "86cacb96e6ea3a6e",
+    "name": "06_桥梁工况与接触时序模型/bridge_segment_bridge_surface_defect.stl",
+    "triangles": 36,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "c6bcaab2f6af9de8",
+    "name": "06_桥梁工况与接触时序模型/bridge_segment.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 6
+  },
+  {
+    "hash": "27dc789b4ac6719c",
+    "name": "06_桥梁工况与接触时序模型/candidate_proposed_frame.stl",
+    "triangles": 18701,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "c6ad3b54bb529141",
+    "name": "06_桥梁工况与接触时序模型/candidate_proposed_probe.stl",
+    "triangles": 19136,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "2b447d65b5729129",
+    "name": "06_桥梁工况与接触时序模型/candidate_proposed_supports.stl",
+    "triangles": 533354,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "83a5febf5f3e6c32",
+    "name": "06_桥梁工况与接触时序模型/candidate_proposed.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 46
+  },
+  {
+    "hash": "b8048ecc70fb15b8",
+    "name": "06_桥梁工况与接触时序模型/candidate_single_axis_frame.stl",
+    "triangles": 1000,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "160b3219040cf60b",
+    "name": "06_桥梁工况与接触时序模型/candidate_single_axis_probe.stl",
+    "triangles": 1004,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "d6722a0a02ab309e",
+    "name": "06_桥梁工况与接触时序模型/candidate_single_axis_supports.stl",
+    "triangles": 702216,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "1c9f5cff1ea00a0d",
+    "name": "06_桥梁工况与接触时序模型/candidate_single_axis.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 11
+  },
+  {
+    "hash": "d0ed5924748c9040",
+    "name": "06_桥梁工况与接触时序模型/candidate_three_leg_frame.stl",
+    "triangles": 1000,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "f91ee98047d4c2ef",
+    "name": "06_桥梁工况与接触时序模型/candidate_three_leg_supports.stl",
+    "triangles": 1500,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "55d81a7e6cc60da2",
+    "name": "06_桥梁工况与接触时序模型/candidate_three_leg.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 6
+  },
+  {
+    "hash": "41b2aa010df7e92c",
+    "name": "06_桥梁工况与接触时序模型/mission_mechanism_ball_joint.stl",
+    "triangles": 8002,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "6455f95d4f496c69",
+    "name": "06_桥梁工况与接触时序模型/mission_mechanism_cable_gland.stl",
+    "triangles": 500,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "e0a51e825453d7d3",
+    "name": "06_桥梁工况与接触时序模型/mission_mechanism_contact_tip.stl",
+    "triangles": 8564,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "95f8997997858832",
+    "name": "06_桥梁工况与接触时序模型/mission_mechanism_damper_cartridges.stl",
+    "triangles": 1500,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "1d6580210db46336",
+    "name": "06_桥梁工况与接触时序模型/mission_mechanism_damper_collars.stl",
+    "triangles": 1500,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "a267734512172c4d",
+    "name": "06_桥梁工况与接触时序模型/mission_mechanism_force_sensor.stl",
+    "triangles": 500,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "e8793dc9d6ff0fab",
+    "name": "06_桥梁工况与接触时序模型/mission_mechanism_guide_rod.stl",
+    "triangles": 500,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "e09a6c12a1694608",
+    "name": "06_桥梁工况与接触时序模型/mission_mechanism_guide_sleeve.stl",
+    "triangles": 1008,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "4668f4f94b220cbf",
+    "name": "06_桥梁工况与接触时序模型/mission_mechanism_lateral_flexures.stl",
+    "triangles": 2096,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "2862aa024d32c701",
+    "name": "06_桥梁工况与接触时序模型/mission_mechanism_lower_platform.stl",
+    "triangles": 1008,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "4f3ba2970b9d1c58",
+    "name": "06_桥梁工况与接触时序模型/mission_mechanism_probe_shaft.stl",
+    "triangles": 500,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "f09171794473e694",
+    "name": "06_桥梁工况与接触时序模型/mission_mechanism_sensor_collar.stl",
+    "triangles": 1008,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "e2dd4968c01ffef0",
+    "name": "06_桥梁工况与接触时序模型/mission_mechanism_socket.stl",
+    "triangles": 3119,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "e677894705268fba",
+    "name": "06_桥梁工况与接触时序模型/mission_mechanism_spring_bases.stl",
+    "triangles": 3000,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "e222f2e3c59631cd",
+    "name": "06_桥梁工况与接触时序模型/mission_mechanism_spring_coils.stl",
+    "triangles": 521472,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "44142ece167bb03a",
+    "name": "06_桥梁工况与接触时序模型/mission_mechanism_spring_guides.stl",
+    "triangles": 1500,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "6b4acf76e48a0f7f",
+    "name": "06_桥梁工况与接触时序模型/mission_mechanism_spring_lower_seats.stl",
+    "triangles": 1500,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "384c6ed08d0d32d0",
+    "name": "06_桥梁工况与接触时序模型/mission_mechanism_spring_upper_seats.stl",
+    "triangles": 1500,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "cce29c913cafac73",
+    "name": "06_桥梁工况与接触时序模型/mission_mechanism_stop_caps.stl",
+    "triangles": 1500,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "f669e78574dd37d7",
+    "name": "06_桥梁工况与接触时序模型/mission_mechanism_stop_posts.stl",
+    "triangles": 1500,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "fe76b6886019bfc2",
+    "name": "06_桥梁工况与接触时序模型/mission_mechanism_uav_adapter.stl",
+    "triangles": 1008,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "7fcccfcbb81cb714",
+    "name": "06_桥梁工况与接触时序模型/mission_mechanism_upper_plate.stl",
+    "triangles": 4056,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "c230848e4255d0cf",
+    "name": "06_桥梁工况与接触时序模型/mission_mechanism_wear_face.stl",
+    "triangles": 8564,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "1931e3836544b51e",
+    "name": "06_桥梁工况与接触时序模型/mission_mechanism.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 47
+  },
+  {
+    "hash": "848def3ea94aa732",
+    "name": "06_桥梁工况与接触时序模型/mission_uav_uav_arms.stl",
+    "triangles": 48,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "0ba30788bcc955ae",
+    "name": "06_桥梁工况与接触时序模型/mission_uav_uav_battery.stl",
+    "triangles": 700,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "bb48724b6781a0d6",
+    "name": "06_桥梁工况与接触时序模型/mission_uav_uav_body.stl",
+    "triangles": 700,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "a20cabb2efb8ae2d",
+    "name": "06_桥梁工况与接触时序模型/mission_uav_uav_hubs.stl",
+    "triangles": 2000,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "082746b274653925",
+    "name": "06_桥梁工况与接触时序模型/mission_uav_uav_landing_gear.stl",
+    "triangles": 72,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "13ac5214077c20aa",
+    "name": "06_桥梁工况与接触时序模型/mission_uav_uav_motors.stl",
+    "triangles": 2000,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "aae4dfb9739d65ae",
+    "name": "06_桥梁工况与接触时序模型/mission_uav_uav_payload_mount.stl",
+    "triangles": 572,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "a60142ee64421692",
+    "name": "06_桥梁工况与接触时序模型/mission_uav_uav_propellers.stl",
+    "triangles": 4704,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "10fdc9784ff16c31",
+    "name": "06_桥梁工况与接触时序模型/mission_uav.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 29
+  },
+  {
+    "hash": "faf451af75c8b851",
+    "name": "06_桥梁工况与接触时序模型/test_rig_rig_base.stl",
+    "triangles": 700,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "b9e9702e636b49c5",
+    "name": "06_桥梁工况与接触时序模型/test_rig_rig_camera_marker.stl",
+    "triangles": 700,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "d11741999cefbeaf",
+    "name": "06_桥梁工况与接触时序模型/test_rig_rig_carriage.stl",
+    "triangles": 700,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "a930352cf788765a",
+    "name": "06_桥梁工况与接触时序模型/test_rig_rig_rails.stl",
+    "triangles": 24,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "a7c9f9b5de3159a4",
+    "name": "06_桥梁工况与接触时序模型/test_rig_rig_top_frame.stl",
+    "triangles": 12,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "1592f7a684e75536",
+    "name": "06_桥梁工况与接触时序模型/test_rig_rig_uprights.stl",
+    "triangles": 48,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "a38f9d7e0d0702f9",
+    "name": "06_桥梁工况与接触时序模型/test_rig_rig_wall_module.stl",
+    "triangles": 524,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "3703a96098d7747b",
+    "name": "06_桥梁工况与接触时序模型/test_rig.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 11
+  },
+  {
+    "hash": "8a91e207e67efe27",
+    "name": "05_CAD模型与工程图/ball_joint.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 1
+  },
+  {
+    "hash": "e1d8e3db38772e06",
+    "name": "05_CAD模型与工程图/compliant_end_effector_assembly.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 34
+  },
+  {
+    "hash": "8f60076385205c73",
+    "name": "05_CAD模型与工程图/compliant_end_effector_assembly.stl",
+    "triangles": 560237,
+    "binary_length_ok": true
+  },
+  {
+    "hash": "ef21e7244772ce5e",
+    "name": "05_CAD模型与工程图/contact_tip.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 1
+  },
+  {
+    "hash": "829f5fb47e6de7f7",
+    "name": "05_CAD模型与工程图/engineering_front.svg",
+    "root": "{http://www.w3.org/2000/svg}svg"
+  },
+  {
+    "hash": "130009407a465789",
+    "name": "05_CAD模型与工程图/engineering_top.svg",
+    "root": "{http://www.w3.org/2000/svg}svg"
+  },
+  {
+    "hash": "83ff0ec25897d01c",
+    "name": "05_CAD模型与工程图/force_sensor.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 1
+  },
+  {
+    "hash": "69d7a2cdba5684b0",
+    "name": "05_CAD模型与工程图/guide_rod.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 1
+  },
+  {
+    "hash": "98fe8cbd00978114",
+    "name": "05_CAD模型与工程图/guide_sleeve.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 1
+  },
+  {
+    "hash": "7efe4e114852b0d8",
+    "name": "05_CAD模型与工程图/lower_platform.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 1
+  },
+  {
+    "hash": "ff3140d5cb8a7a70",
+    "name": "05_CAD模型与工程图/probe_shaft.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 1
+  },
+  {
+    "hash": "46f7db5820c47f95",
+    "name": "05_CAD模型与工程图/single_compliant_support_unit.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 6
+  },
+  {
+    "hash": "3dc35aeb5dec543f",
+    "name": "05_CAD模型与工程图/socket.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 1
+  },
+  {
+    "hash": "e11e716a7b5e3823",
+    "name": "05_CAD模型与工程图/spring_bases.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 6
+  },
+  {
+    "hash": "1b34d09d0f7ceca9",
+    "name": "05_CAD模型与工程图/spring_coils.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 3
+  },
+  {
+    "hash": "e6bddab3a9e276ed",
+    "name": "05_CAD模型与工程图/spring_guides.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 3
+  },
+  {
+    "hash": "ccbb034efdf214fc",
+    "name": "05_CAD模型与工程图/spring_lower_seats.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 3
+  },
+  {
+    "hash": "7e95fe232801d820",
+    "name": "05_CAD模型与工程图/spring_upper_seats.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 3
+  },
+  {
+    "hash": "3a90ed6fe164c13c",
+    "name": "05_CAD模型与工程图/stop_caps.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 3
+  },
+  {
+    "hash": "53517da0b95c3050",
+    "name": "05_CAD模型与工程图/stop_posts.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 3
+  },
+  {
+    "hash": "3c78721dbd531826",
+    "name": "05_CAD模型与工程图/uav_adapter.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 1
+  },
+  {
+    "hash": "b11624d14101938c",
+    "name": "05_CAD模型与工程图/upper_plate.step",
+    "iso10303": true,
+    "ends": true,
+    "brep_solids": 1
+  }
+]

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 322" width="1040" height="322" role="img">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#333"/></marker></defs>
+<rect width="1040" height="322" fill="white"/>
+<rect x="16" y="14" width="300" height="101" fill="#fff" stroke="#333" stroke-width="1.8"/>
+<text x="166.0" y="46.1" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="20" font-weight="700" fill="#161616">1　传感器标定</text>
+<text x="166.0" y="71.1" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="20" font-weight="400" fill="#161616">总力、探头力、位移和倾角</text>
+<text x="166.0" y="96.1" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="20" font-weight="400" fill="#161616">检查零点、量程与同步</text>
+<rect x="370" y="14" width="300" height="101" fill="#fff" stroke="#333" stroke-width="1.8"/>
+<text x="520.0" y="46.1" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="20" font-weight="700" fill="#161616">2　低速预试</text>
+<text x="520.0" y="71.1" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="20" font-weight="400" fill="#161616">确认限位、采样率和保护阈值</text>
+<text x="520.0" y="96.1" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="20" font-weight="400" fill="#161616">冻结速度和姿态档位</text>
+<rect x="724" y="14" width="300" height="101" fill="#fff" stroke="#333" stroke-width="1.8"/>
+<text x="874.0" y="46.1" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="20" font-weight="700" fill="#161616">3　同条件对照</text>
+<text x="874.0" y="71.1" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="20" font-weight="400" fill="#161616">刚性、单轴弹性、复合柔顺</text>
+<text x="874.0" y="96.1" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="20" font-weight="400" fill="#161616">核心拟做 270 次，另设边界工况</text>
+<rect x="724" y="142" width="300" height="101" fill="#fff" stroke="#333" stroke-width="1.8"/>
+<text x="874.0" y="174.1" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="20" font-weight="700" fill="#161616">4　数据质检</text>
+<text x="874.0" y="199.1" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="20" font-weight="400" fill="#161616">核对同步、饱和和缺测</text>
+<text x="874.0" y="224.1" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="20" font-weight="400" fill="#161616">保留触限、离壁、卡滞记录</text>
+<rect x="370" y="142" width="300" height="101" fill="#fff" stroke="#333" stroke-width="1.8"/>
+<text x="520.0" y="174.1" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="20" font-weight="700" fill="#161616">5　指标计算</text>
+<text x="520.0" y="199.1" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="20" font-weight="400" fill="#161616">统一峰值、稳定段和滤波口径</text>
+<text x="520.0" y="224.1" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="20" font-weight="400" fill="#161616">计算漂移、倾角与重复性</text>
+<rect x="16" y="142" width="300" height="101" fill="#fff" stroke="#333" stroke-width="1.8"/>
+<text x="166.0" y="174.1" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="20" font-weight="700" fill="#161616">6　模型复核</text>
+<text x="166.0" y="199.1" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="20" font-weight="400" fill="#161616">比较模型与实测</text>
+<text x="166.0" y="224.1" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="20" font-weight="400" fill="#161616">归档修订前后的配置与结果</text>
+<path d="M316 65 H365" fill="none" stroke="#333" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M670 65 H719" fill="none" stroke="#333" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M874 115 V137" fill="none" stroke="#333" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M724 193 H675" fill="none" stroke="#333" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M370 193 H321" fill="none" stroke="#333" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="16" y="263" width="1008" height="46" fill="#fff" stroke="#333" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="520.0" y="292.93" text-anchor="middle" font-family="Noto Serif CJK SC, SimSun, serif" font-size="21" font-weight="400" fill="#161616">复测条件｜仪器或同步异常先复核标定，机构失效按预定规则记录并保留原始数据</text>
+</svg>

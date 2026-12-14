@@ -1,0 +1,1866 @@
+[
+  {
+    "path": "01_申报书/创新项目申报书_40页图文修订版.docx",
+    "method": "Word自定义属性",
+    "owner": "项目团队",
+    "mark_id": "416d2c9f-778c-48ca-b066-889bcf69a5b4",
+    "original_sha256": "dab815f13bdea036548e44c67fd2be543897b5f18dc0053385e1d2a0d5e1e0c9",
+    "marked_sha256": "f3499b27c57187842b6756215faf1b7cbd380c8bb793705d6e6d452e09374222"
+  },
+  {
+    "path": "01_申报书/创新项目申报书_40页图文修订版.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "482af3b0-0d82-4c46-91e6-07fd31b77d60",
+    "original_sha256": "c06104710ff05754e4a25f5b7fc5996feefc41597b832c7e8f2449d67abc4328",
+    "marked_sha256": "2d358e42581d7482911b5b1a7b1924e6f402bbe9d9e35f7c989bba78aaa96421"
+  },
+  {
+    "path": "01_申报书/创新项目申报书_40页完整版.docx",
+    "method": "Word自定义属性",
+    "owner": "项目团队",
+    "mark_id": "080feda7-b5bd-48af-8090-fb8e28329a76",
+    "original_sha256": "01655e097fbf416ec5f925d0f974990bca21a02dda6a32e2427a26bdc717e49b",
+    "marked_sha256": "fd9c1b59a11c990d2f29197578f2cdedad0b9b3de0ec18579e503127e64ef645"
+  },
+  {
+    "path": "01_申报书/创新项目申报书_40页完整版.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "03b12ed7-7953-4b7b-b5a8-6f25682286f7",
+    "original_sha256": "f5392cf9986768fb8feb97c8152bf3a6b44e6324c33e110e0b8e756fa562a81c",
+    "marked_sha256": "7969eae18ecbdae2189e5557046cf5cb9a430c8204913603db5d46d1f0e7fd79"
+  },
+  {
+    "path": "01_申报书/创新项目申报书_40页研究深化版.docx",
+    "method": "Word自定义属性",
+    "owner": "项目团队",
+    "mark_id": "d9b3b31e-5def-423e-b3ef-188a400455bf",
+    "original_sha256": "164963ed6a4cf688f9bc9bcc4976b733c39b5b68603712a5921782eba180c547",
+    "marked_sha256": "9bc748c4e0daa5d546cb09222b8ead62949767e217d77863c659193b9f3b1749"
+  },
+  {
+    "path": "01_申报书/创新项目申报书_40页研究深化版.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "caa854c0-88ca-4bea-8c2d-aad7b32f6019",
+    "original_sha256": "63bebc42bcefd6835d8de509725c828fa2e80fe666ead8c90c9dd08a4d7b388e",
+    "marked_sha256": "89ee43d2d350ce6d0c4eaa641015b9cff9f79726eec478c6f8b0a5715c653a8b"
+  },
+  {
+    "path": "02_研究数据/V5候选C_惯量参数.json",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "be995e11-8f4a-4969-95d1-65fa10fcc909",
+    "original_sha256": "6df65fca9e8191a592c2ebb5e9e771911142af1359acbe9050a39f7ae7752888",
+    "marked_sha256": "6df65fca9e8191a592c2ebb5e9e771911142af1359acbe9050a39f7ae7752888"
+  },
+  {
+    "path": "02_研究数据/V5共同惯量_576次结果.csv",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "130418f7-8edf-4900-af1a-59a27f037ae8",
+    "original_sha256": "523c39f4eeaacef7fe0c239ec5e7a114c47bb3955a42dad603c8fa453cb68d5d",
+    "marked_sha256": "523c39f4eeaacef7fe0c239ec5e7a114c47bb3955a42dad603c8fa453cb68d5d"
+  },
+  {
+    "path": "02_研究数据/V5共同惯量_求解复核.json",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "b5f1b219-4adf-4f52-a152-3a30de215c9b",
+    "original_sha256": "759c3c614083197e59fc7b17f099092f4ff5f3a33be72f0f75756ff07f6dfea6",
+    "marked_sha256": "759c3c614083197e59fc7b17f099092f4ff5f3a33be72f0f75756ff07f6dfea6"
+  },
+  {
+    "path": "02_研究数据/V5共同惯量_结果说明.json",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "204068a2-6182-410d-a2b1-0ad81b6a4aaa",
+    "original_sha256": "8d57f10b1643e0889eaee2110e10756abc1a2fffcba9a46799dc1a85a179ca36",
+    "marked_sha256": "8d57f10b1643e0889eaee2110e10756abc1a2fffcba9a46799dc1a85a179ca36"
+  },
+  {
+    "path": "02_研究数据/V5凸轮惯量_36次先导结果.csv",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "c2665558-c282-437c-a772-90c1eaa0696d",
+    "original_sha256": "bd161d19f0afb2f862ff112465fd69ba32ee346f04108f7693e9db12c1b59053",
+    "marked_sha256": "bd161d19f0afb2f862ff112465fd69ba32ee346f04108f7693e9db12c1b59053"
+  },
+  {
+    "path": "02_研究数据/V5凸轮惯量_先导说明.json",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "14c77637-5b68-44f9-9d59-17a2b4e6ae2e",
+    "original_sha256": "b67956fee6b0ebbf6dd27a89362c8e9eff492f34ace01ff999303ba973ba2864",
+    "marked_sha256": "b67956fee6b0ebbf6dd27a89362c8e9eff492f34ace01ff999303ba973ba2864"
+  },
+  {
+    "path": "02_研究数据/cam_loss_coefficients.csv",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "904196ed-1894-42f3-bcc1-b9d1dea0fd84",
+    "original_sha256": "d2a986ed01048024645d85284f667f6451d8e70aece292bd60f6da6d2a7eb2b0",
+    "marked_sha256": "d2a986ed01048024645d85284f667f6451d8e70aece292bd60f6da6d2a7eb2b0"
+  },
+  {
+    "path": "02_研究数据/friction_budget_candidates.csv",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "ba5df124-0488-4ea6-b73b-850e25f7380b",
+    "original_sha256": "9c5c1cd0f8cd3a23d3acdaa615f35acefc2808af0f1b07d25c6ef24f99ac8f63",
+    "marked_sha256": "9c5c1cd0f8cd3a23d3acdaa615f35acefc2808af0f1b07d25c6ef24f99ac8f63"
+  },
+  {
+    "path": "02_研究数据/friction_budget_summary.json",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "c472d235-1930-49b8-bcf1-b6630226102e",
+    "original_sha256": "f34c44dec93750ea8e123135752b41c8c8028f658a99eb39864caadab7cd1cf9",
+    "marked_sha256": "f34c44dec93750ea8e123135752b41c8c8028f658a99eb39864caadab7cd1cf9"
+  },
+  {
+    "path": "02_研究数据/friction_solver_check.json",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "5a58ede0-13a5-4dff-b9f6-f8eb2b333920",
+    "original_sha256": "d9459d5330387ff4878f3091d319b490fb57e656dc5f262bbf8224e1a43ef61a",
+    "marked_sha256": "d9459d5330387ff4878f3091d319b490fb57e656dc5f262bbf8224e1a43ef61a"
+  },
+  {
+    "path": "02_研究数据/probe_friction.csv",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "93deb068-9173-4707-91f5-d6c661038e98",
+    "original_sha256": "9644d856e5b8c34fe0aa6a4d5bc2ea7887722f1562d1d06070864437867eb5e6",
+    "marked_sha256": "9644d856e5b8c34fe0aa6a4d5bc2ea7887722f1562d1d06070864437867eb5e6"
+  },
+  {
+    "path": "02_研究数据/probe_friction_summary.json",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "4200436b-04ca-45b1-b5bf-904776817b0f",
+    "original_sha256": "c06a4d8e071c10320861d8d80e5556f90e27c0cc940c229787de9560ef37c7a6",
+    "marked_sha256": "c06a4d8e071c10320861d8d80e5556f90e27c0cc940c229787de9560ef37c7a6"
+  },
+  {
+    "path": "02_研究数据/profile_certificate.json",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "d659e9d8-85cf-495c-8c34-62f6b78fdf8d",
+    "original_sha256": "4147da888a3e5b6c0e056b1cbeef17ac43b95bf32ae527344559408a4b081171",
+    "marked_sha256": "4147da888a3e5b6c0e056b1cbeef17ac43b95bf32ae527344559408a4b081171"
+  },
+  {
+    "path": "02_研究数据/reflected_inertia_c.csv",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "18279f2c-7232-417c-bce3-ad29b2712ae8",
+    "original_sha256": "f73d65e867def7d2bfde7a46a3c01090231a73ca033b3b09a43c11d29d7c7c70",
+    "marked_sha256": "f73d65e867def7d2bfde7a46a3c01090231a73ca033b3b09a43c11d29d7c7c70"
+  },
+  {
+    "path": "02_研究数据/reflected_inertia_summary_c.json",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "1a645964-10a6-46b4-acb4-61a0a93219f4",
+    "original_sha256": "6df65fca9e8191a592c2ebb5e9e771911142af1359acbe9050a39f7ae7752888",
+    "marked_sha256": "6df65fca9e8191a592c2ebb5e9e771911142af1359acbe9050a39f7ae7752888"
+  },
+  {
+    "path": "02_研究数据/四组配对工况.csv",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "2ca270c1-bc44-4e16-b1d2-3939aea8faf5",
+    "original_sha256": "9790346c05651a2957f07d664fa69a7e036f031de384b26327c00561a686c507",
+    "marked_sha256": "9790346c05651a2957f07d664fa69a7e036f031de384b26327c00561a686c507"
+  },
+  {
+    "path": "02_研究数据/壁面重力边界/potential_virtual_work_checks.csv",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "d47ebfce-3f43-4b7c-a915-80f8a357aede",
+    "original_sha256": "116a9717d9a47be7ee25f911c3115ea6c6981ec2b996291e12b53bdf20f62825",
+    "marked_sha256": "116a9717d9a47be7ee25f911c3115ea6c6981ec2b996291e12b53bdf20f62825"
+  },
+  {
+    "path": "02_研究数据/壁面重力边界/residual_gravity_band.csv",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "2f6bdbf2-874e-4486-8bc3-84c79394ade4",
+    "original_sha256": "4c44fa594fbec964fbb6f298b8b8c5698983e5f2ebc061b20b79aae51b3cf5a6",
+    "marked_sha256": "4c44fa594fbec964fbb6f298b8b8c5698983e5f2ebc061b20b79aae51b3cf5a6"
+  },
+  {
+    "path": "02_研究数据/壁面重力边界/summary.json",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "d779313e-10d0-43a1-8d18-3c402fcc82ed",
+    "original_sha256": "e6c98b1f6f2313a95b7689e0cbd5bf1752b37bb84fe35bf5e36407c8fe1c602b",
+    "marked_sha256": "e6c98b1f6f2313a95b7689e0cbd5bf1752b37bb84fe35bf5e36407c8fe1c602b"
+  },
+  {
+    "path": "02_研究数据/壁面重力边界/wall_roll_boundary.csv",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "8e557771-3e23-4e87-aa2f-8fd3736454ac",
+    "original_sha256": "5bafd34f79d1059e42d172bb25efb2c8dadc0681f25a2dc2bc94ebf6173ce9d1",
+    "marked_sha256": "5bafd34f79d1059e42d172bb25efb2c8dadc0681f25a2dc2bc94ebf6173ce9d1"
+  },
+  {
+    "path": "02_研究数据/峰值力分位数.csv",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "455cb16a-83d5-4a20-85f1-58562cceb055",
+    "original_sha256": "25d70d6dd620cf175278aa87c310ea064a9f08b6a40014356ea2022d91537e34",
+    "marked_sha256": "25d70d6dd620cf175278aa87c310ea064a9f08b6a40014356ea2022d91537e34"
+  },
+  {
+    "path": "02_研究数据/探头力统计复核.numbers",
+    "method": "ZIP包注释",
+    "owner": "项目团队",
+    "mark_id": "c91f3584-7462-4654-8cc8-34c1e19432b7",
+    "original_sha256": "eab5bfee4bf9bb4c91d3f6eab5ba667909f6cbe0d014f36887fb2bb81792bd74",
+    "marked_sha256": "cb11f6e1fdeb94c818ba6117a96bf21109adebe5c8dc15af2145ce3b17147417"
+  },
+  {
+    "path": "02_研究数据/稳定力分位数.csv",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "8246622b-e313-48e9-aaca-bb8dd9b54363",
+    "original_sha256": "db049fe13be20b1db8e5ec2dd24e796c9e300f9c248c6d8889bc2f9a03e2b945",
+    "marked_sha256": "db049fe13be20b1db8e5ec2dd24e796c9e300f9c248c6d8889bc2f9a03e2b945"
+  },
+  {
+    "path": "02_研究数据/配对仿真输入.csv",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "0b5a984d-250a-4ad0-a671-05d79da9f096",
+    "original_sha256": "01a3dd6cd4ed64dccaacaaea67cff33071d1522c664b40268930e5bc47a7beb2",
+    "marked_sha256": "01a3dd6cd4ed64dccaacaaea67cff33071d1522c664b40268930e5bc47a7beb2"
+  },
+  {
+    "path": "03_研究源文件/V5_研究迭代源文件.zip",
+    "method": "ZIP包注释",
+    "owner": "项目团队",
+    "mark_id": "b4a14c30-a7ce-4ac2-9d00-1a20c092e0d2",
+    "original_sha256": "4abeb65102e9580585377aa3ebf4c606241fea8cf77a787b6c190f7969a23b1b",
+    "marked_sha256": "a098f6e50f883f91781f3cafd2c7eecf288c97daee6e09eee52a067b859bdc99"
+  },
+  {
+    "path": "03_研究源文件/前期研究源文件.zip",
+    "method": "ZIP包注释",
+    "owner": "项目团队",
+    "mark_id": "11b0aaeb-bda2-4cd5-afc5-c6a91628575b",
+    "original_sha256": "94dd547cdbde9c1eda2293e844a9208e549d6b8aae9ee39cc40be523f3fa8606",
+    "marked_sha256": "6ca5169d113388f91a7a4a496938a7cad97d67a021416480ee24039c188f919e"
+  },
+  {
+    "path": "03_研究源文件/历史图表工程/01_稳定接触力.vsz",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "b8065e1a-3dbd-4f69-a099-0c665da04fa3",
+    "original_sha256": "21eeb3df2f5b58cb19a15df05d75478693e14193252fbb36286ef5f46bdc15ed",
+    "marked_sha256": "635626d1c95c711d45e6162afc7e6d26b2fd163be6c2a61f3df92579d6a09f1b"
+  },
+  {
+    "path": "03_研究源文件/历史图表工程/02_瞬态峰值.vsz",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "7efd44ca-b084-464a-88e3-df9c6cafadc8",
+    "original_sha256": "b2d0174fe43de0dfe90cc594002f98954029d6d8cbc2d22167bf4e2d7760d5de",
+    "marked_sha256": "c87776eacafe9248329ee7ad5c76ea0149678eac9cb4718df68efa795f55d475"
+  },
+  {
+    "path": "03_研究源文件/历史图表工程/03_突出量敏感性.vsz",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "a291650a-0ee8-420e-97a2-8ee8bdfa76e2",
+    "original_sha256": "fb70c31a06417722dcd12057d197624fc739801a4813c86b035cf0bdeef66917",
+    "marked_sha256": "480a95205994350118db24cee91ddbb51248a023c998c64244cbde94f14ab682"
+  },
+  {
+    "path": "03_研究源文件/壁面重力边界_研究增量源文件.zip",
+    "method": "ZIP包注释",
+    "owner": "项目团队",
+    "mark_id": "58ae6d82-6000-4cbf-a26f-f882034ceffc",
+    "original_sha256": "4a45d11e48748d6c6586040ddeef8f16c5e021fdd4d94afb453a1cfbae0c61a0",
+    "marked_sha256": "f50c5c7f52525e5d2fd2a8245abd66feb102c8258aeca75ac13afae5faf23a0c"
+  },
+  {
+    "path": "03_研究源文件/研究数据_图表与模型源文件.zip",
+    "method": "ZIP包注释",
+    "owner": "项目团队",
+    "mark_id": "040e2705-92ae-421a-8d53-b454b11417d3",
+    "original_sha256": "4c27e29448c4b7f5c1c3329a81df19d7bb661bcb5cdd5f14e7f2f826eca0c582",
+    "marked_sha256": "9e5ea66e7f30176702e2026c7dc01fe66fbfea27b2176550752eb185d561527b"
+  },
+  {
+    "path": "03_研究源文件/研究深化版_数据图表模型源文件_2026-12-07.zip",
+    "method": "ZIP包注释",
+    "owner": "项目团队",
+    "mark_id": "b28b903f-e07e-4a7f-9a84-ee2e409c7996",
+    "original_sha256": "9d85b33f4607a8198fbcba5109461a1bcc5e2f97af16cdc38cd20393cbbf3ac1",
+    "marked_sha256": "fde3c5df3d9177d4161382ec895a9dbca1fdc0081c75d5cf2d9763c824bb9f2a"
+  },
+  {
+    "path": "04_研究记录/2026-12-07_任务整理与更新说明.md",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "ad8fcede-8091-4a4e-84fe-e5ebc22c7005",
+    "original_sha256": "d156e0751dd04b4022b1cd2480f888e8915ed7ce4fecf3e99d16008ab58b9667",
+    "marked_sha256": "ff3a64d60440afd640af2a8c29dc95320ecbfa2d00b2a7762f14020e584af777"
+  },
+  {
+    "path": "04_研究记录/2026-12-07_壁面重力边界研究.md",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "69e91d30-e1f1-4b86-aa04-d6ce8364408e",
+    "original_sha256": "cac1b2fff0d754e16b30977b2e60bfb8f836faf1db3f8d68f1c4d3a2f3605104",
+    "marked_sha256": "8e3797f38de280a206036fbbaf9629bff329c30293ab983cdc4931249127ea44"
+  },
+  {
+    "path": "04_研究记录/凸轮反射惯量说明.md",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "bc370418-ec26-4d87-9b4e-30edafb7f5a8",
+    "original_sha256": "3244d0e2b0e12d5d02ac537951e8021959e9f1ab5332ab1d76e3b4970d9d7ee2",
+    "marked_sha256": "8a2ad0785492a1e11f447de754772473d7851837e0345ed4ad81b27575cb824a"
+  },
+  {
+    "path": "04_研究记录/原创研究与模型验证说明.md",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "eacd643c-83c6-40ea-b007-9bd07dbf9b8b",
+    "original_sha256": "b5b2370f3fa8c0f2f7a26678ad47f89af3f73557c2b0fa64b02fe4f940d1da1d",
+    "marked_sha256": "cd7ddeb2fbe897d057157e259557e2d5e30a0168cb1b301dec298ed1dbb9407d"
+  },
+  {
+    "path": "04_研究记录/原始资料索引_历史.csv",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "de652062-db66-4567-94cf-572fcde26b68",
+    "original_sha256": "3464212a173f3e999ba44285d66880e25ba6630647309ceb7c4eae19e72ea161",
+    "marked_sha256": "3464212a173f3e999ba44285d66880e25ba6630647309ceb7c4eae19e72ea161"
+  },
+  {
+    "path": "04_研究记录/图注与来源.md",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "735e4889-dc8c-47e7-b4fd-aa5806af0d9f",
+    "original_sha256": "f0ca3bef5aeb8b53f8c9a752b5533f628627e22930c57884b89c3351e85d4a0a",
+    "marked_sha256": "e9c3df7e1eee3b09132902b46774780c8fe5a7bdacb434a96b869cc1ea5c77f5"
+  },
+  {
+    "path": "04_研究记录/总装接口与材料检查.md",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "4772e73c-d46b-44e5-ab1e-95d8d1d0a58d",
+    "original_sha256": "069e3395be450819df2268de300baa9e15ea8c3a61e2c53e49e24dee40398a4d",
+    "marked_sha256": "e8c111e850624ad9f537bbf07e1558baa63dccbaf16e81e2162e151c9969d1a9"
+  },
+  {
+    "path": "04_研究记录/本次完成说明与核验.md",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "94c01e3f-4666-45c9-be2c-e8ae6b53d39a",
+    "original_sha256": "e698522c2c6489356a3af9b6b6a0cf21f8388ab1edfa3dc6d3d0df203ce48e08",
+    "marked_sha256": "0947cd1973cb5d38f284e80d92ec1ae38f9750ca7960fd74e82d0a1fc5e6fa45"
+  },
+  {
+    "path": "04_研究记录/查新特征矩阵.md",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "56939c2d-9518-48cf-80c2-532221143cbb",
+    "original_sha256": "edc804330a89eb7a3a8b9823dbe5ebc0b7fbccccad328e0e631df4ec85b05bb2",
+    "marked_sha256": "96d21a39102d25eb73c31185cbd87bdfa44c91f445d0cc483134eff888a45472"
+  },
+  {
+    "path": "04_研究记录/滚子优化与动态复核说明.md",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "d9479c21-b022-4eec-8a7e-93a1c6802b9a",
+    "original_sha256": "7054ec1399140f0d5f21f9ed340cbe766d740b44a89231ba085ae33f6096f9f4",
+    "marked_sha256": "f14524921851a33e521f18b93313c2ccb5b99a8512a70d17707608bb05531c77"
+  },
+  {
+    "path": "04_研究记录/申报书原创性审查与优化说明.md",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "431ef108-a973-40a3-8eaf-3575ab564999",
+    "original_sha256": "2d362e993c9b7868e4e299fa6a43a104550d36a70ddecb06ed3a6c1d5943fc70",
+    "marked_sha256": "0659f13a1a35a9d6fa3e9a43ea334e62d6b48af857387f4a037e25f1ff7479c4"
+  },
+  {
+    "path": "04_研究记录/申报论证与证据对应_2026-12-07.md",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "0e662a6f-9406-4da6-912f-c31ce21f84a8",
+    "original_sha256": "60cc3be0f59236025d978b108ec712284d9e36667f048304253dd37e071ebfbb",
+    "marked_sha256": "081ba65ba44fa8baedcae073afb76e4cee446f0da457c49e5f564af7b8e964cd"
+  },
+  {
+    "path": "04_研究记录/项目全量理解与版本梳理.md",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "a13155a2-5a05-48ed-b572-d39b8172170f",
+    "original_sha256": "166de007738a5e0c1bff0ca4b88d0f1cfb93fc48de0b6a39a169c365166b50d4",
+    "marked_sha256": "98dd554a14af8d9edc7cf3d786221d9f4e7dbbe8cc0617c1237275eba476b9af"
+  },
+  {
+    "path": "04_研究记录/预紧与摩擦预算推导.md",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "c6e856b5-e848-4ace-b9f1-7c1fa90d34df",
+    "original_sha256": "6a73e5e761e54d3b3e7d73780723fcbe7644bfc23669a091f99ddc7151a2070c",
+    "marked_sha256": "3586d1d67547d97e326947bb6e4c419f1bfd8b883f72a3c7937f15a3f63e13e0"
+  },
+  {
+    "path": "05_新版图稿/图文修订版_21幅图册.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "cf113c4a-fc2c-4fb2-b240-d002ed4d3381",
+    "original_sha256": "cd993f2649c1922bd673736bf8017ff2ec7c5dbee32f61dad0f259b99779bb01",
+    "marked_sha256": "00564bb4771ef5363df15b7145a61cab2f5d1e3135f3b4859acc4e81257d9ced"
+  },
+  {
+    "path": "05_新版图稿/图版说明与网站核实.md",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "d866d329-4a0c-43d7-85d7-2ebfe7c09337",
+    "original_sha256": "a86a40a539cb38a2c1bd6e7c19ed9c20665a6dcaa2fa94c7d1ace993d32da135",
+    "marked_sha256": "fe46c222a1a9018452f47a077b8b63b30ef969b68fd8b0e12c24306bfe8948cf"
+  },
+  {
+    "path": "05_新版图稿/壁面重力与刚度边界.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "5da5a8f0-8e85-47f6-aa93-2b02c7baec4d",
+    "original_sha256": "20877dceee47b2ee8842eb9d51619e6d7fd2e0a725daab5edf177cced846763e",
+    "marked_sha256": "284096c525828da8be2bf188e44a1b2fc68aeaa5cadcdd598cd0e7aba49615e0"
+  },
+  {
+    "path": "05_新版图稿/壁面重力与刚度边界.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "1843a5a8-a92c-42d6-a953-f8c8364ebf7f",
+    "original_sha256": "19eea630ecdcea8d706b49dd099c772630a76de800d683ebd11f1666e5f62465",
+    "marked_sha256": "6cdd8dfca52b2314acb8064f6aae386ca7f48fd7023a299884dd562e59fa41b5"
+  },
+  {
+    "path": "05_新版图稿/壁面重力与刚度边界.svg",
+    "method": "SVG元数据",
+    "owner": "项目团队",
+    "mark_id": "b282a8be-ec58-4b92-a4f4-2cab5d6e0526",
+    "original_sha256": "87551eca50d03df7dd9c19d062c23005e43c97954279f27afdf10f47bcbd83a1",
+    "marked_sha256": "dfe22999f7de94ec807ce2e17b85b09b189df5ae99ae6df9ccdbc6824a36a040"
+  },
+  {
+    "path": "05_新版图稿/壁面重力与刚度边界.vsz",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "75b56ca5-022a-4a43-b39e-0b5c8e5f127c",
+    "original_sha256": "4ac5fd0a9e2bff79f3e4f202795f15adc14895e3b145840a3694c801d2e8171e",
+    "marked_sha256": "3425f7d6fe0f3f79f15660692dd54b6e1726bd1182a730f53ee567ee7e97ec0e"
+  },
+  {
+    "path": "05_新版图稿/工程与流程图_可编辑.key",
+    "method": "ZIP包注释",
+    "owner": "项目团队",
+    "mark_id": "fa3fd175-ab62-4e07-930b-afecc44ad382",
+    "original_sha256": "f2b7e86be5cfd184562eab785b9aab599372aca32f1b40d5642e7b3d606923ed",
+    "marked_sha256": "0a570d93d6ac981731d5c028ba085e34984971c59512dbd2fe47c86f64855419"
+  },
+  {
+    "path": "05_新版图稿/深化版图表与原生源文件对应.csv",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "3c390d84-db54-4f17-b10b-751b0d55d033",
+    "original_sha256": "c8eac6f5742ecd9d238c0dc20ea125d249847c69ae90cde2940362736b6133cd",
+    "marked_sha256": "c8eac6f5742ecd9d238c0dc20ea125d249847c69ae90cde2940362736b6133cd"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图01_01_application.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "5a8ae3e6-5f66-4c68-8f54-a6a0e866b681",
+    "original_sha256": "85059b71fc4fdfc2a06be71114fb38a86afb6bb53e62918c0e085d5a818f21e8",
+    "marked_sha256": "78bf3d90a4ec46d270d6b06da7a60d0cdf4479174ed4dff3cad93540f148fa70"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图01_01_application.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "d09709c8-d392-405a-8207-6dfaf2babc5c",
+    "original_sha256": "7c8a14e449931335ab4af1748fdfe850c3a77743a94d1b539983163cee7f0336",
+    "marked_sha256": "ac9e8509a72af9ff8854205878bd0126417d589135400c907a1c59ab2d79e989"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图02_04_numerical_results.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "c72b0824-fbd4-42f8-8d6e-9a7e7e5599a0",
+    "original_sha256": "3332c2155aa797f52f896aaf3a4d89b29270e552b3e8d74f87ad026ec67591cc",
+    "marked_sha256": "b5d00dee58cb94b4c670e252ac8db746685079cc46e2ff5d98d4d816360266b6"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图02_04_numerical_results.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "cd1d1c8a-46fa-4839-aaba-7976ca111c7b",
+    "original_sha256": "dd421cccd13f12c34c7fe0814b2984f2d787dff70ace40b6e5b5815d8d4f5030",
+    "marked_sha256": "c77807d7d88957ee4ce11886c4a31c893fbe1e04cbb81ef1edea7108ad4fe39a"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图03_09_load_path.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "5d305cc7-fc75-4ede-ae2e-0f242ccf4ca9",
+    "original_sha256": "47914c0396053d74cbb9948c57a3fd8000a8d7ed5685ad45c489baebb6febffc",
+    "marked_sha256": "30744cbea3cf965ed402acb5a9e5441e1fe6f53cfb174b0c967d788ddb1f515a"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图03_09_load_path.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "b3f2aa67-542a-48dd-9883-66b05b2d5b9a",
+    "original_sha256": "204a3f2d4b670ecdfb3992404ebd309a9308af96581722bd570af58fb2fa44d9",
+    "marked_sha256": "16e702b4767b5cd207058941337b8e28412e4419010a94649d0c740096214e2c"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图04_10_force_budget.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "561e3f5c-31bb-4c6c-aba6-e91cb4a34f27",
+    "original_sha256": "48d4bfb0c3194ebfc0bbdcb5b933b238a214be48fb47bc8725aacc564aa1669d",
+    "marked_sha256": "720b5f53d042edc4adee94ae4f72ab7edfa54150ad6181eb681f4eefa2ffdd1a"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图04_10_force_budget.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "93eed4fa-4821-4043-8b56-d330498405fb",
+    "original_sha256": "f19446cdb67c07d3e0c8b350d97c9aa68c4f4d1557b7fa7b33488b2a48466437",
+    "marked_sha256": "d5ac9663cddfc7fded61f1cba54f1272ac0eb8856bb32612a295e4d492d6034e"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图05_11_probe_tolerance.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "1c072775-ce8f-4d36-8cdc-5f3cffa95a48",
+    "original_sha256": "871ff74cb9ceae08b75d5a7a4cb67929cfa154f983ab12c91392605773d55dea",
+    "marked_sha256": "a040d663abaaaaec3695a8e0f88ce4ed133165f2af22e76942cfc636fd27000e"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图05_11_probe_tolerance.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "07fb02d1-7efe-48f5-be90-54cf873c49ff",
+    "original_sha256": "9b37ba42ca53c0316ecd372f71bf2709bf61b499bf147fa1872cffb7ac1a3556",
+    "marked_sha256": "8e273380537c99ea267adb1349c35b5500f5628c50bad1a3a9fd2f5f5a6f3de9"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图06_12_four_contact.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "8368622b-1a3b-402e-a41a-c77bd4d6311e",
+    "original_sha256": "61c1bcc47fe0e9452159e042828872c973cfe18017e77f5ac4d0425f3a8daa9e",
+    "marked_sha256": "882f3b1172c85a0fc70908da8742b5d23cd59ba87aae6027ca939bdf001bfaf6"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图06_12_four_contact.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "1d7a06f2-bfd3-4828-92e7-dbd3c25ac983",
+    "original_sha256": "6ce9d78bffd07daadae9b2564972c969124da404591fa6d102c04e81f5600b2b",
+    "marked_sha256": "0b4e92fbf05b18949d425ca081f7d9f98a85195e44576c8e54af47f79cb4c1e1"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图07_13_dof_model.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "cfca6707-bfca-44d7-a010-62cc3f6e4b66",
+    "original_sha256": "fa8099e20eee3688ecca1c1e225466c6f2bd45f896f1ded459c72fc5172341a8",
+    "marked_sha256": "34a527df96f14e520512b8c28d723461fc600ecbd1363dc10f5dc45801fd9ba5"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图07_13_dof_model.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "fef253cc-d8c3-4d11-ad91-fb7bc56c7ff2",
+    "original_sha256": "163715d3cde6a672329b8d2f812fd5918ebd1734f0399dabdb71d296d3aa0c54",
+    "marked_sha256": "65e2cd72929093103f8da19c35cf21cf191f99b7b2adaad3dc2889609b02e624"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图08_14_coupled_response.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "70b685a4-e5b4-45bf-9620-2d57aa32f78e",
+    "original_sha256": "e1d069f3c870b3c83bac04e15f59f4cd416e4f3136babd6b15f56d7e2dd4f405",
+    "marked_sha256": "759183655109c13a54826420fba56cae8970476afdc9565b0e729b9679f84512"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图08_14_coupled_response.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "9c119c71-a6a2-41f0-a60e-01684a88b484",
+    "original_sha256": "2f722b214b9d0f818c2c9ef1d2169daef9989afb7c475f7cd07943a09320195b",
+    "marked_sha256": "4465e00e0e157a8803b21c48f7301e68df4133ddbbd8b1189cefa36b8aac7fbc"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图09_holdout.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "63045c72-4649-4340-b28d-f986adfe55a7",
+    "original_sha256": "09025cfb7c289a8558b169fcee0cb534122ae305bb00d1040fadd7a390924f6c",
+    "marked_sha256": "ce28daf672fbca9eed0acbc7261448a937bedcc96b00bad5550100713a8319a5"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图09_holdout.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "bb4263ed-9afc-4073-ac19-1c2baa3d2340",
+    "original_sha256": "2f69fc3fb7ca9398e50584d144ba7dce45800eb71fdb5cdd949d6364064ca954",
+    "marked_sha256": "d691f8bfcf67d94900cacd37ef47a71e4e74a47766ef6ff2adbad90bca161e0e"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图10_boundary.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "95c1b117-e98d-4d52-a482-0c2d1da0924f",
+    "original_sha256": "bf2eb7e0d23f12f122a71c128d0bd0170b29040c5e437dc3c0218cbd98bd0038",
+    "marked_sha256": "e02bb91f18397a681bb8c7818db88060afe7ed5971cd4e49fbcacac10babd0a5"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图10_boundary.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "48c4b4e8-47f4-4b18-993d-aa8384ff0e8b",
+    "original_sha256": "3283a5d299ee87df281f2a8e46ecd4e3f41651de7ceb477b738b2ac19e4e96b5",
+    "marked_sha256": "6e0dae26c8a85196e0d1ddc3ca82978e1680227f483f1927ee75f19f1afb1a07"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图11_force_law.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "9a6f5829-cde4-4023-b67f-827230fa4e41",
+    "original_sha256": "d3d9d9e2ebab8f9f325830cfa4feb5f9f12e356611f1688d5538622455a6fea6",
+    "marked_sha256": "a99cebb9d446ff7914ccfce8a695dc899f8d8ae494938c2ca9a8a0e704009dc1"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图11_force_law.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "d8ba9916-63b7-4121-a2a5-f7bae8159d61",
+    "original_sha256": "16aa42713a24c9000767887be247974fd05b3aeb1c4b693fbc5b209f6fab649b",
+    "marked_sha256": "a3728f71ddb093c0a65e9f44175a10212689a4ef67e89d1e54f49d8900f756d3"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图12_cam.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "9957a432-2b0b-43db-be4a-942e56b2931b",
+    "original_sha256": "fb71040c593a1f68f948b5a6eb3f0e31bcc12089d2d6cb9fed0255a6a966204a",
+    "marked_sha256": "0b1f254065d88b6c5c2c5090124348c4cb14dcd94a3713e6c11890db6da34e0f"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图12_cam.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "249dabef-77e0-457a-b860-29087ff209c9",
+    "original_sha256": "4f6dc62506385caf5fe3047ce2d20e3d702ed39a3b7eca449334168547f9756a",
+    "marked_sha256": "e7f5fbe21d4815b66ddb31f5a7b31d2292625bf4742dbd9b43c7065e334b73dd"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图13_paired.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "232a23fd-7f4c-4a8b-9874-93305d6e94cb",
+    "original_sha256": "c7796cde416ec7c286a7d358a52d840ad7c271fd1b606fd752f4fe78afbd66b7",
+    "marked_sha256": "144c2453e71c7fc094ce84a9fcd6454cba64427804c5dcd48737d8d4b5b7fb15"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图13_paired.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "5e2ec330-720a-4003-9e09-c07a3e559eaf",
+    "original_sha256": "0fcb3d29925136bfa15e1d840972eb1bc5d0689debbd3cca5e79f8689f234c92",
+    "marked_sha256": "d6dd75b6049d15687149099e6f50694944db40c523953d79d2be7c80c05a2319"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图14_energy.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "48e6f150-03b1-46f7-bbf8-50b1aa790100",
+    "original_sha256": "f71e737369b3ef2f9a5b4c32ebcc4b477dcf216338ef2c9a8619da3ec5cd4e43",
+    "marked_sha256": "98c18c417ca9bf16a79a771dcfb60d3000b129058caf1e35d8874751fa14e42f"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图14_energy.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "bef1d556-33c6-4342-8b15-7e9e39729fde",
+    "original_sha256": "e5718d544d688066ae9db780efb9e0d2f6f315cd2ce320ff37cdd9cbb3e5b98d",
+    "marked_sha256": "2037951fab8f84cd99ec44383da8278648c8e0ed5f4b4f42456a759e78d868cf"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图15_assembly.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "88dfb4fe-be9a-4a06-a0b1-290f6d4ccd9f",
+    "original_sha256": "bec8f79ba7f53ce7e24353427df1b71e77379b78c88cc7511442af81c11d536f",
+    "marked_sha256": "4b3b1109174eb84960d5f7f6f40f4220d893c197b600b954566e9af7bb3afda4"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图15_assembly.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "489973e5-e397-4791-b58a-c8e8ec2082f9",
+    "original_sha256": "f5353c5444746516b982302c60dde3e389af6831af69c67c70b65362c439e5fe",
+    "marked_sha256": "799d017be1c0e8407f5854b5c642a579bedcde60f7d9e96071d517a4512f1ef0"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图16_section.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "acb040d6-cb11-4cec-9405-28ab7eb60d22",
+    "original_sha256": "38b3e76bf0225c451aac7ec047258f756e7c38e9ff6a66814e4e5df4e44cc7e8",
+    "marked_sha256": "af4fad30b3d031e6b612b628e6a1382a6b947848eab82513810386d9384076e6"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图16_section.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "843d03e2-a2f8-453a-9c2f-5996bf6c4391",
+    "original_sha256": "a730545b75d575f5c23a4eea26a7d4db82d583eb5d978686f559983c4b6b56d7",
+    "marked_sha256": "06d862bb4526cf2fc9e59ab37af7c2c9c8fba428399ec4a74ef09fe0c9714b26"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图17_variants.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "f78583eb-65a8-46ee-94a2-754ad38a5688",
+    "original_sha256": "3d6e77e6f058a783ffcbeb646f51e96df7d83acc7aa7dbbee938b8d5d80ff14d",
+    "marked_sha256": "85d9df3f3c4bbfa7cd0a14799adcccaa7e5a3aa01dbb92b2b5055026ffa4827b"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图17_variants.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "acf87d41-34c2-4d39-a7d9-97efd7131faa",
+    "original_sha256": "37b1340c8f0a21d3819fa84fbc6c0f62ed05c787a80c4689fea19c21bfd38a92",
+    "marked_sha256": "1dacc8b94debd7456d3de9ca2d07ca6c2d6dfb3d25f029c9dd70c631dda82b0d"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图18_workflow.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "fc441cf3-df60-414c-aff0-49abd8e31c76",
+    "original_sha256": "72dd713ea0aa271db2c61de4f5981a1665e177e12b4f201cd1054b1428be74af",
+    "marked_sha256": "77b08de6f75583f3cd228a26e75dd2d79f39f15e6b1aaebbdb4d6f4c15f4d0ae"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图/图18_workflow.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "fc1fc941-e342-4542-9bc7-a96bc02aac4e",
+    "original_sha256": "459783a4bc5319d97cbcd205911efc7360649f4ea83d07ece5aeb034df64736c",
+    "marked_sha256": "6ddec2a9701103f62f3ecb2123622ade9822d2737f34d55020422ef9b1ad1a0f"
+  },
+  {
+    "path": "05_新版图稿/申报书18幅图_高清图册.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "9a763929-6729-43a6-9f5a-801f963abd52",
+    "original_sha256": "1f3c9263a6541b53700624d645928d86f28181897542d11958254dee97d5a8ee",
+    "marked_sha256": "185bf9d54e626ba155d062b9bdebd51d3c8ae0e1fb69f62ab77496645c77b79f"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图01_01_application.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "96efcd20-f4cf-40c4-bdda-2407075bc5df",
+    "original_sha256": "ec7138243ba671328340517dbd05afd800f3e4240fd0fa8d6f471ef9b4cb192f",
+    "marked_sha256": "50968bd83b55abab3ab7cfa4c5fa81abdd95913accb9d177a74a2d38de73564d"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图01_01_application.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "44666d6d-cae8-4bc0-bc69-93ce35a59286",
+    "original_sha256": "5106e23ff82bec3c0d474bb2653d18593091cf67df6341e6f6fc4cf690753d39",
+    "marked_sha256": "26b1ddf1047e05874d0d6f10205c653cc9dc2b498a2e807168059c2d91b791f9"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图02_04_numerical_results.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "837d30eb-f942-44c3-beb0-a494867ba793",
+    "original_sha256": "4dc113c7017d06b6889352928ae5080ba19b1aa10973b3925dba85a06ccd2681",
+    "marked_sha256": "88a4b0330e92149437a5ade89822470b2e710e9be93112191741e0bf630d024f"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图02_04_numerical_results.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "fb0b1ec4-6264-44cf-8c3f-af9796a68520",
+    "original_sha256": "a2594bfd535db972c2967c0a41878f2e61efed32a880fbfe4ad8dc213448a7a3",
+    "marked_sha256": "605d6f8bb9c3c6da7eac541ac1ca336631b3fd8de38091c65f5e56247bcfb01a"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图03_09_load_path.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "b340a3f2-78f8-4e51-bc7f-11544c4f26ec",
+    "original_sha256": "ea08f5a31924ca6fff033a5fdf32a762944b4cb1d3cfaf4755075826b570d6f1",
+    "marked_sha256": "f875a412c1f063f86e02def5294496280312131caf19971f6c8ee933697a6127"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图03_09_load_path.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "c99ce0f3-1f57-4fcd-aeac-a3527c2314f7",
+    "original_sha256": "b0f2e63ac0a4fcc56f51ad3d2161bd5f81e2ead7ae49ea5b2e5576c4a505a3e6",
+    "marked_sha256": "b856a6aca783d7dba74f1b05fc87e00036c8c297de77f7f3e2b3dab0356b3294"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图04_10_force_budget.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "80f9a69e-7d61-4e6e-8ca7-99a3c810a226",
+    "original_sha256": "e99efabd16389790053c96f47b197f8f848f5b39567179dc118b818fc260f850",
+    "marked_sha256": "ec5ade7eec34966be33b7e7912b6d0599813d29782d22efbd9584c446fd3f5b9"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图04_10_force_budget.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "926ee4da-00a6-4147-b31d-b9a5af764709",
+    "original_sha256": "6e6d5fae9968e51a65a8db109fc508be752bdcb7cdcb9c10882961f22964ab60",
+    "marked_sha256": "654e38ec173b71af34f1b7efc97c13581b6ebd132d33601453bf9259b1e6ec12"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图05_11_probe_tolerance.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "6392406c-6c51-40ce-a8ec-88b41e2ea1c9",
+    "original_sha256": "4b71fdd8de565893fdcab9b71e0d490cb496cb2081f5b67e5a75eed6cbedde24",
+    "marked_sha256": "f5fb68ad77309e7aa9fa0e11ffdd42ea23cb5a4057cab8d8e5abfa88e2f961b4"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图05_11_probe_tolerance.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "3c786925-2a70-46e0-a8a5-0389a7f71810",
+    "original_sha256": "cecb07bc36db7ddf6ef776a98b9e2615114dd1d0858aa5e1276acb5f31331c9e",
+    "marked_sha256": "d84d1eb1f97088777bf681e0b3e71b7d78d5ac6c17986b95efb32121a0feb0bd"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图06_12_four_contact.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "deba1dfa-944d-4287-b626-201e0ee4dfe6",
+    "original_sha256": "edd17ffa286cff5ea2f22ae67851bef8e1bb7a175f483e16ae3effb4b0dfd5fb",
+    "marked_sha256": "bae94304cb6e1185d51e071a8831e31c663a8dce4b6a6bb4c540dd438bcc8db2"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图06_12_four_contact.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "9214c8dc-78d4-4ff3-868a-bdc2ce77fff6",
+    "original_sha256": "cfd96b99e598636d6267c044d88bfea4117d9bb7639c04a74e702fe9e9edf3d2",
+    "marked_sha256": "21c084d279713a3112be4b62874a9fe0b0ed4f774fc0dd969b066daa9b970897"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图07_13_dof_model.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "f63a7e49-d927-4eb1-ad2c-2604c442db86",
+    "original_sha256": "eb603377c7957d80af549acc17267cb545adae88119c43db8310d145d26118e2",
+    "marked_sha256": "afba2932f82ef47f9c194f715fe0a0184806d6cad6e08d67121a9011b24e6300"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图07_13_dof_model.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "c106be86-121f-4642-9439-4eb5d0aa6985",
+    "original_sha256": "77c3bb601d103ef9feb8eba2a0907da4a27a0843bf844ce20e6d690b76204438",
+    "marked_sha256": "fda9fbc93ed48473ba9c9cc2d2a4ccc89999c05204bc123ce03b100421b95748"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图08_inertia_comparison.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "ce6f82be-482c-4e37-8fef-b866b34039ab",
+    "original_sha256": "ef222c514b90266510b6f12ca0ed89c53be099f9da354f7cd368f028fe47572a",
+    "marked_sha256": "3d9ea772367c4ac30a3b32385203373d76a99461ab7799a06c128148f78963c8"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图08_inertia_comparison.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "0718506f-c47c-495d-8bcf-ffb520bfee7d",
+    "original_sha256": "16a8278f8607bd494679585330441bd6394d5052d2ebe33f024574864b004edd",
+    "marked_sha256": "fbb4e0ff057f471ef8161826db5c2b9e213169250fc10cb4cc0a3a35e6aad379"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图09_holdout.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "e1d7dc41-84f8-4c93-a432-0fdd3e2ea6a5",
+    "original_sha256": "b16fdbba500670496424a3fc0ddcd3cc78826f637f1eaa6acbe7ec0cf86f664e",
+    "marked_sha256": "c6d54a63cdc6dd4c8513e1ec316774b0baa8e421c4b7dcf11f3e51d4ee39ae8f"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图09_holdout.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "5fb45e76-5c4e-4f94-b520-404a27b2c2b3",
+    "original_sha256": "68867915bf453ef0053ab615aff61cc7b0b48018675fa4e896029a18895d224d",
+    "marked_sha256": "ee09ee35d839e9ac559e953e374554ad8f041085ad1003024a1337c892551a86"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图10_boundary.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "4c0ba1cd-3e8c-4ddd-ad04-7bc9bfa91d56",
+    "original_sha256": "dce446bb375669465ad94ea5c63003f7988677db58ac5a6c02c609cd1e5ce6cf",
+    "marked_sha256": "54a15061be0ca06e3a18d8f2435564b85918831fcb40e615bce98be7d9719e4f"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图10_boundary.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "c582dadb-ad6e-4762-8e42-71743b897359",
+    "original_sha256": "a6209ac2c527519b1c5207620960011c87a6f85c9899fe0fad625aeed456912b",
+    "marked_sha256": "5e39f176b9c3768948112897489cc1bd1fce014929c7d42a93ffe31bbfcbb780"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图11_force_budget.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "d31a00cc-cdba-42d8-a634-1901846ca07c",
+    "original_sha256": "0b0eccfedf37cbad5dd33fe93eac9f2ea338fdbf7350dd36729e5f625a6b2b5d",
+    "marked_sha256": "a0715fc073112ee81bab596d18bbc9d88801917505d9aacc4b64f7d206a3430a"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图11_force_budget.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "20f94421-ef4f-447d-9560-eab29fc1f443",
+    "original_sha256": "6bf167b6c15c96367c0d20bc2d338c9a67c8396672a3435536dd8d10f0b3458f",
+    "marked_sha256": "b6f791ad5d7fdc110f27b315e655ca60d17135917583f399d32431788f93abbf"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图12_cam_c.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "7441ae17-e7bf-4b4f-bc5b-ee97321f19b5",
+    "original_sha256": "d8dda9d1ca9ffe2d8cc1bce440b4204d3c027aae0483e8c59aeb2cb6374651ff",
+    "marked_sha256": "c72200c93b29698f8e1395dd6e672ee8e4ddc5564d5c0ad7cffd6a87f0112db9"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图12_cam_c.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "2ea6e276-3fdc-430d-bd34-acc32391b837",
+    "original_sha256": "adbf0f2230ba18d85caa211d262825909f4ce836133833d7ee0853b445f8cbee",
+    "marked_sha256": "17c0c933c2c1eae63049ccaab3c37abec96bee4db266642ebbcaf2141f7c9161"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图13_paired.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "a24d75c9-8c80-4cf0-95b5-914845355360",
+    "original_sha256": "8aabfe2d3cf4f5e85a60e2d9d7fd9728dc12be41cebccd6c7f7f575b27c3ad07",
+    "marked_sha256": "aaca8e8f010b18cfd7f13625c65c432c2d17048c6eb2babaf1b58b32c92f7f76"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图13_paired.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "dd539fb7-706a-481a-9f4f-59d1372271f8",
+    "original_sha256": "371a76a3bad7040b42fbc1b35c09645b8ec654ad6da5a24b4a305c438c55b3e9",
+    "marked_sha256": "135a13831a687105d1593b64d0e328286c324ace6833d2075e344a8e013d4ffa"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图14_energy.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "cdfe2a7e-2e82-4dd2-b1d0-3d180882a4c8",
+    "original_sha256": "4a58766fc0da4caeba3042ab304bfc731574942a2bc1f2364152b827737d031a",
+    "marked_sha256": "7f3c352f012422593a3c044f217f9c47f47e133192e0d4be6a069a0d7b18d36a"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图14_energy.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "fda94c60-1c03-4a52-92cd-0bfc1c4f4bb5",
+    "original_sha256": "dbea671b678119ac6d0f5fd4804937eef8085afb54fed98f861ca96f4a5fdeac",
+    "marked_sha256": "83297553ee01be5518bc6e54d53970af4e744c3536420b255725915aa65210b9"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图15_assembly.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "5629b27b-1539-4dbb-a709-e24b88f5e5f7",
+    "original_sha256": "9aa29bce7c4d4facabcfa9a83090fc2c7c8ddfa71657b86bd26d70ffc8da5db9",
+    "marked_sha256": "3cbddea0be674738396a4d598aa4f137ed45fbdfc55f057785ba021cccfbf20e"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图15_assembly.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "7ff4cb06-17a0-4335-8ea5-cad07f34d8c3",
+    "original_sha256": "0e9af1007b124a6b3bc5f81ce18b6a39b98a71de59850979b34ee98da87d0230",
+    "marked_sha256": "c7ce9d0414bfd14ef297e34954c42b4f7de8cc3f464ed0543b9fe33ec45c6cc0"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图16_section.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "ea83389e-4893-471f-a311-c77992cf86a0",
+    "original_sha256": "710cb1fa50663de09f68d0cb56fb7f7cd3b954c7c79df594a34210ddadc5c06b",
+    "marked_sha256": "54327dc2551e035b34d65383ca75c8b4f88ccf790caad88cba52f850b8f378a4"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图16_section.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "f3c84c27-5fe5-4462-a20a-d0e5185dbd6d",
+    "original_sha256": "d1da271266ce88b23f53e0985a0e82f99313b38f3eba6f1f64f500953800883e",
+    "marked_sha256": "bf8b604607aecf85d9a31da293ea7c74939dfc21f5ed0c89cbed12b02f1c2053"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图17_variants_c.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "9978ff87-7afd-4fbd-aa3c-29758877447a",
+    "original_sha256": "af794c3cb11235db4c0861c4e1c130f343900c73599073b11d5a8e49f555e5ff",
+    "marked_sha256": "bda2da3ffb630de8108a48702e72d18d1595d118760a3be9c2046f5199745044"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图17_variants_c.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "ed36e389-cc7d-4595-b449-24167dcabcd4",
+    "original_sha256": "a222ad734fed0eed9557c4f088245a988813b3b0ad16fdeedcb266df9c2cd173",
+    "marked_sha256": "1d5ceb7df97bee10d8a20dbb5f631e184ba95ccbc6ec5237350a1e58c3df8e06"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图18_workflow.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "886de349-56f8-4719-a867-50becac83811",
+    "original_sha256": "622cbded42a9d15e9ffb789caa29238d163fe6766b456e03c9b30972c683747e",
+    "marked_sha256": "10ac8a4e4437862dd0254281b380f6aa0341740fdd6f85a88ed7885e74257df2"
+  },
+  {
+    "path": "05_新版图稿/研究深化版18幅图/图18_workflow.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "27ca82b5-7fb1-44d7-bfae-c47fbdab8099",
+    "original_sha256": "34f2823125578936ccd1838f58e77f29b22ef30d74dc1169cbed6867dafd4d4f",
+    "marked_sha256": "1798939a2d42b82b0edc56f57d121ae6cc94f26de85ffa4d5f9fe45d674d1cc5"
+  },
+  {
+    "path": "05_新版图稿/研究深化版_18幅高清图册.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "b48ea1ae-a8cb-42c3-a7b9-c9ba8f67a5ea",
+    "original_sha256": "de66d83a3bb3216f070adc97c89fcd6fb4c3ff84efed93611b36c9c2c6f08d03",
+    "marked_sha256": "2b193b4678a223dab58dd5cb6edc9678ccfca50c0af1c0dbb518bace5181548d"
+  },
+  {
+    "path": "06_三维与二维模型/BridgePassiveContact_V4.step",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "937f8cb6-9a7e-430c-81c6-e6204d7d8450",
+    "original_sha256": "44112dc73bf9df2cb43b09fa81c2c8b61094138b25d055412818d731ad4076fe",
+    "marked_sha256": "44112dc73bf9df2cb43b09fa81c2c8b61094138b25d055412818d731ad4076fe"
+  },
+  {
+    "path": "06_三维与二维模型/CamWorkingPitchCurve.dxf",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "809fd5ea-91f9-47bc-b3fb-ceff5c55739f",
+    "original_sha256": "d57e49e94e39dbc73f1207c609b43986f7578179472f6336632ebe4d212e99bd",
+    "marked_sha256": "d57e49e94e39dbc73f1207c609b43986f7578179472f6336632ebe4d212e99bd"
+  },
+  {
+    "path": "06_三维与二维模型/CamWorkingPitchCurve.step",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "256b4a40-2881-4295-825a-53da41e0a9b5",
+    "original_sha256": "0ccff5347c6f4d37025b05722c657f457c2d46dddee12741f999c723574c495b",
+    "marked_sha256": "0ccff5347c6f4d37025b05722c657f457c2d46dddee12741f999c723574c495b"
+  },
+  {
+    "path": "06_三维与二维模型/ContactHead_V4.step",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "a9c43774-24a7-45a0-baeb-1197cba20675",
+    "original_sha256": "f4902758259b45714d1bb427a226047fc270091b5fbe4642845d8e0601b212d0",
+    "marked_sha256": "f4902758259b45714d1bb427a226047fc270091b5fbe4642845d8e0601b212d0"
+  },
+  {
+    "path": "06_三维与二维模型/ProbeCartridge_V4.step",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "f4a85ad8-0873-49a6-b8f1-333423d1cc50",
+    "original_sha256": "65af739332ef708b160eec48b7585036fc05df245db8489c60a4289d79baa89c",
+    "marked_sha256": "65af739332ef708b160eec48b7585036fc05df245db8489c60a4289d79baa89c"
+  },
+  {
+    "path": "06_三维与二维模型/bill_of_materials.csv",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "bfd632bd-69a6-4df3-836b-89c8c83e0353",
+    "original_sha256": "8548937c974548be024777ea19016acc07b66701a3114e8f6d62f470dc02d4d8",
+    "marked_sha256": "8548937c974548be024777ea19016acc07b66701a3114e8f6d62f470dc02d4d8"
+  },
+  {
+    "path": "06_三维与二维模型/front.svg",
+    "method": "SVG元数据",
+    "owner": "项目团队",
+    "mark_id": "a3e7b9ac-5a9f-48ea-8046-b0e30524b035",
+    "original_sha256": "5fb1e6eba612e799b5c57f4d5f85c1e189d9d25a47c155b903e426496b547dc6",
+    "marked_sha256": "40111a24e88ee88f47167d1b99ab7d612144d0f7f946daf1e7b836a52522a3b3"
+  },
+  {
+    "path": "06_三维与二维模型/motion_checks.json",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "92bc961b-e076-4807-8604-ce06fea4f9e3",
+    "original_sha256": "995e4cbaa33d30a327bb69edcfd98f29f4d5ebd5b80d917e02cbaa9f25dea7e1",
+    "marked_sha256": "995e4cbaa33d30a327bb69edcfd98f29f4d5ebd5b80d917e02cbaa9f25dea7e1"
+  },
+  {
+    "path": "06_三维与二维模型/parameters.json",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "51f3037f-e7f3-412d-9fcf-f85beee8f2e8",
+    "original_sha256": "7605ea055ca364d88c87fa9c332f8693f4a692862704999272c78a582e98c273",
+    "marked_sha256": "7605ea055ca364d88c87fa9c332f8693f4a692862704999272c78a582e98c273"
+  },
+  {
+    "path": "06_三维与二维模型/side.svg",
+    "method": "SVG元数据",
+    "owner": "项目团队",
+    "mark_id": "5217bbeb-19da-4e9f-966c-c152e430b164",
+    "original_sha256": "e7ac193d4c3d1a0f43ac8b35fcceadaeb5c7746c754a20cdffc54ae73e27e0a8",
+    "marked_sha256": "967d517e88ccad10f85e5e3a3e341cba85bf62ece7070027f267bfd61fe92385"
+  },
+  {
+    "path": "06_三维与二维模型/top.svg",
+    "method": "SVG元数据",
+    "owner": "项目团队",
+    "mark_id": "38720206-b211-46d9-b625-7a16bf144a5c",
+    "original_sha256": "419a8af7e4e87fba2885a9adcd2ce2e05d6829e3e31a1cddead147ec3b1ecdde",
+    "marked_sha256": "c54ba5234bdb3635f3864b7b20d1257260de415c892998ccadee444e73f65485"
+  },
+  {
+    "path": "06_三维与二维模型/柔顺末端_V4_渲染场景.blend",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "c7bd16b5-8dc3-4d28-9815-90ea639ca04e",
+    "original_sha256": "f9e6112661c04b3c86faa566bf76d2c95234216c575aeaf2361fad802e047544",
+    "marked_sha256": "f9e6112661c04b3c86faa566bf76d2c95234216c575aeaf2361fad802e047544"
+  },
+  {
+    "path": "06_三维与二维模型/模型说明.md",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "886f42ee-8e9b-4420-b730-e7b71f3e295c",
+    "original_sha256": "7894a7827a2bcfdea3931efc4ace1c44e066c8b6b9a7b519f44ab90cf44bca1f",
+    "marked_sha256": "78bd2adc87e536467590cb6796387065ad568047c0184299b3060f36f6808bb1"
+  },
+  {
+    "path": "07_研究迭代中/interface_audit.json",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "c62a0542-daa1-4419-9689-0fc76ae3e548",
+    "original_sha256": "058edd7f61e99934ef4f6724846aa749d34ffcc0b84195e67ae052a81132ead9",
+    "marked_sha256": "058edd7f61e99934ef4f6724846aa749d34ffcc0b84195e67ae052a81132ead9"
+  },
+  {
+    "path": "07_研究迭代中/material_screen.json",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "4121169d-34a6-4fc1-862e-89476b68c550",
+    "original_sha256": "07cd589fa0e5365bf41929c3eee792422d62d6970dde5de2e3ace8997d71512e",
+    "marked_sha256": "07cd589fa0e5365bf41929c3eee792422d62d6970dde5de2e3ace8997d71512e"
+  },
+  {
+    "path": "07_研究迭代中/reflected_inertia.csv",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "da5c1cd9-0237-496c-90d3-b01daa0616d2",
+    "original_sha256": "fe6203ff990122a0bb4610ffba73838be214d9c27842b5956b2560d13b4a6be8",
+    "marked_sha256": "fe6203ff990122a0bb4610ffba73838be214d9c27842b5956b2560d13b4a6be8"
+  },
+  {
+    "path": "07_研究迭代中/reflected_inertia_summary.json",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "c35a243b-708f-4128-bade-4ae46c3f5920",
+    "original_sha256": "9ae06f6173310c82fa5b5140c281e05182f5a928d950b4a3ca364b2a1f01008e",
+    "marked_sha256": "9ae06f6173310c82fa5b5140c281e05182f5a928d950b4a3ca364b2a1f01008e"
+  },
+  {
+    "path": "07_研究迭代中/候选C九位置检查.json",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "d311d79e-01b5-473b-9eef-f2f91554d444",
+    "original_sha256": "a8f00daec1ace7f377435247dc5087e2f45e2e37e2e4bf734a80950a360397c9",
+    "marked_sha256": "a8f00daec1ace7f377435247dc5087e2f45e2e37e2e4bf734a80950a360397c9"
+  },
+  {
+    "path": "07_研究迭代中/候选九位置检查.json",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "59e7f31d-f461-4c99-b9a4-c4bbfc995884",
+    "original_sha256": "810294f89c192a8a008294259c3f00b4e89a5bc5b8f6227cd6333b72610d15a1",
+    "marked_sha256": "810294f89c192a8a008294259c3f00b4e89a5bc5b8f6227cd6333b72610d15a1"
+  },
+  {
+    "path": "07_研究迭代中/候选轮廓力传递核对.json",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "3e7ab0fa-4e7b-45dc-9aed-3463b5d0a3a1",
+    "original_sha256": "e977867ce2d606bd7745b914f846958be85707eea6eee8b3b1b209abcd71cc49",
+    "marked_sha256": "e977867ce2d606bd7745b914f846958be85707eea6eee8b3b1b209abcd71cc49"
+  },
+  {
+    "path": "07_研究迭代中/摩擦预算与预紧优化.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "68026eb3-50c2-437d-90f4-54e0f7077aa4",
+    "original_sha256": "0b0eccfedf37cbad5dd33fe93eac9f2ea338fdbf7350dd36729e5f625a6b2b5d",
+    "marked_sha256": "59a090b651ae7427f9cd10255382fe002cb06f1a90148d09df6bc88f90e23991"
+  },
+  {
+    "path": "07_研究迭代中/摩擦预算与预紧优化.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "1f5d23d0-0d83-4b56-84b2-567833cc200b",
+    "original_sha256": "6bf167b6c15c96367c0d20bc2d338c9a67c8396672a3435536dd8d10f0b3458f",
+    "marked_sha256": "d1bf084cc6f01d021b9b7eac112516f0027e7d6e0a3140d74916f78a8ea676e9"
+  },
+  {
+    "path": "07_研究迭代中/摩擦预算与预紧优化.svg",
+    "method": "SVG元数据",
+    "owner": "项目团队",
+    "mark_id": "93d7374b-a795-4378-bfab-4caace32423a",
+    "original_sha256": "6d0108dbadd68bce6f44cdc6eb530ca5dc26068086cce9e87b9b210cc5179478",
+    "marked_sha256": "59aff54ba134dc7610d7c328491e0d6e51be50432b7ad0640e2ec7aaa3b02fa4"
+  },
+  {
+    "path": "07_研究迭代中/摩擦预算与预紧优化.vsz",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "d6a1ddc4-1055-4218-adde-8e8378a39a98",
+    "original_sha256": "eeecce6282c06c00f7ac2e54da845ae7a679a274688bd016e8865bcf899f4006",
+    "marked_sha256": "c03553e6493b97913f3cabf16553ea3081a81c91de12004b586f66313f414d3c"
+  },
+  {
+    "path": "07_研究迭代中/近恒力探头_C_候选场景.blend",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "dae5d9ef-3572-4c69-ac73-27c07347b3e7",
+    "original_sha256": "ca87505303fe4c8a8db6b38db4dc596e87c40768b828250aa2b1f318a2f0d5b0",
+    "marked_sha256": "ca87505303fe4c8a8db6b38db4dc596e87c40768b828250aa2b1f318a2f0d5b0"
+  },
+  {
+    "path": "07_研究迭代中/近恒力探头_C_候选实体.step",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "aad8d887-df3a-40f5-8ac0-56e7778102f7",
+    "original_sha256": "74ae26ed5e288af6d9fd39a3e2c4f2a3c1ab33a91c4240323828459f5b3eb6fc",
+    "marked_sha256": "74ae26ed5e288af6d9fd39a3e2c4f2a3c1ab33a91c4240323828459f5b3eb6fc"
+  },
+  {
+    "path": "07_研究迭代中/近恒力探头_C_候选预览.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "168dfaa2-e1d0-4432-ad4a-138cfcbce098",
+    "original_sha256": "d33a63a105f0f53073fcba04786e7d08f428451462e4e662bb4569631329e043",
+    "marked_sha256": "22f047b53db2eaa07a94c817e68703edf842cc187a84126f4ae89add7f5e7935"
+  },
+  {
+    "path": "07_研究迭代中/近恒力探头_候选场景.blend",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "3b446104-6546-4ca7-96ad-75aec7c197bf",
+    "original_sha256": "69ed5e685bf03a25060f1de1afd9a60501ed3401027ad8c48e45970b0a936e7d",
+    "marked_sha256": "69ed5e685bf03a25060f1de1afd9a60501ed3401027ad8c48e45970b0a936e7d"
+  },
+  {
+    "path": "07_研究迭代中/近恒力探头_候选实体.step",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "7dafb268-cb4c-4e1f-a7b1-436986ab57ac",
+    "original_sha256": "8830b23cf0949fb31394bbabc4fad46e07193fc40fb99a70457a7172b1715296",
+    "marked_sha256": "8830b23cf0949fb31394bbabc4fad46e07193fc40fb99a70457a7172b1715296"
+  },
+  {
+    "path": "07_研究迭代中/近恒力探头_候选预览.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "5a7fb41d-d1d1-4d21-b0a4-36f0433e3552",
+    "original_sha256": "de56aefd8e0c9d02e7c8f175b3e7fefca8794d7018005c1d55746da1f8c5b1e0",
+    "marked_sha256": "368658421bf0da4fa8f847b4673414def6f9d6a195a0065bfd52f9254e197ed8"
+  },
+  {
+    "path": "07_研究迭代中/阶段说明.md",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "f45c1c34-8524-4671-afdb-54b29694ebc3",
+    "original_sha256": "fd5ad2e551f9ef0d8cf44980e51d35ff895376822267b14d45629f3dc96bcfe8",
+    "marked_sha256": "83bef3a59fd9f10d86179217f38c17df0e024296acc342c3a0c53b8160aaf212"
+  },
+  {
+    "path": "文件清单.csv",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "5c6167d9-f725-48c7-b27d-60bad302222e",
+    "original_sha256": "c0ad359f777e2f101d16907ec190eea75bbcdac86096cb8c49a7a66546feb98d",
+    "marked_sha256": "c0ad359f777e2f101d16907ec190eea75bbcdac86096cb8c49a7a66546feb98d"
+  },
+  {
+    "path": "文件说明.md",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "441d808b-d74f-4e25-8fe8-23036a234207",
+    "original_sha256": "8776c9198c067c790d870881599c69d65d633cd289bf306bb0c5db4e9fa5164a",
+    "marked_sha256": "07b62569e669fea5187ab929507569793c1bb68bd4692d4f9141c5a05ea0150f"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/.交付核验.json",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "da46048c-7287-4631-8eab-0840464f5009",
+    "original_sha256": "43e20e441bb24da491a462a3df53b7a36d1c327f442496c4cb88009d2f87c4fa",
+    "marked_sha256": "43e20e441bb24da491a462a3df53b7a36d1c327f442496c4cb88009d2f87c4fa"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/00_先读说明.txt",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "6649b6c3-e8c4-4539-a840-47c145668031",
+    "original_sha256": "a74907337f72f16604bb71d4532dc5348b24c01563230942a45915d838438a9e",
+    "marked_sha256": "a74907337f72f16604bb71d4532dc5348b24c01563230942a45915d838438a9e"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/01_申报书/创新项目申报书_40页图文修订版.docx",
+    "method": "Word自定义属性",
+    "owner": "项目团队",
+    "mark_id": "106dfacd-ca14-4286-8c16-1df07bec54ff",
+    "original_sha256": "dab815f13bdea036548e44c67fd2be543897b5f18dc0053385e1d2a0d5e1e0c9",
+    "marked_sha256": "e3baf43c0bd66e9af7c3f1da94d9d73a2b9cb5ee34c7cd2b643e4353de6fbdc1"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/01_申报书/创新项目申报书_40页图文修订版.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "d6d61329-4fe7-41dc-adfa-083976b5f640",
+    "original_sha256": "c06104710ff05754e4a25f5b7fc5996feefc41597b832c7e8f2449d67abc4328",
+    "marked_sha256": "96673876c6da1a16b7b6e37ae3e891c44cea2eae909a1a8571a1842db81ab0e9"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/02_图册与图片/单图PNG/图01_01_application.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "504c596f-199e-4b5f-bc85-e7035bc9b340",
+    "original_sha256": "5106e23ff82bec3c0d474bb2653d18593091cf67df6341e6f6fc4cf690753d39",
+    "marked_sha256": "708969dcc1f02c560800be9e0ee6ff945a697a51ff12fdcdea484a6127394571"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/02_图册与图片/单图PNG/图02_04_numerical_results.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "8acc9038-be28-4a4a-ad6b-e4723760ca54",
+    "original_sha256": "a2594bfd535db972c2967c0a41878f2e61efed32a880fbfe4ad8dc213448a7a3",
+    "marked_sha256": "cac917a0666fd681d9eb1574e97d3237a94f33ea7eb835149839e6e0da50845c"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/02_图册与图片/单图PNG/图03_mechanical_principle.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "a13ca03a-28fc-4b18-a8e2-11b29ee9fed1",
+    "original_sha256": "e2c0cfe3ed67a61fa7b4813cf05b6d7b689f7b6a5377ba9e2069aeaf53316fee",
+    "marked_sha256": "c670ab03d6dafcee0d3c8c69400e0736fb27cd72ddb24c572700502d6577a257"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/02_图册与图片/单图PNG/图04_09_load_path.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "e4f47cf3-c56d-497f-ad3f-862d0842e167",
+    "original_sha256": "8f1659f30e411b13246e288c704e4b3470a4af037dcb690e788666ed62a7e253",
+    "marked_sha256": "9aaf236ea4fa6f35775914af559583ea1c83cb2962fc88a7525e1972e4f4d6bf"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/02_图册与图片/单图PNG/图05_10_force_budget.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "d449a53c-f966-49d0-b05c-fc7976a594a8",
+    "original_sha256": "6e6d5fae9968e51a65a8db109fc508be752bdcb7cdcb9c10882961f22964ab60",
+    "marked_sha256": "96964dc2afe44a87089e7e3207a7709b5ef6cce834af6177403ce86a66c4e3f9"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/02_图册与图片/单图PNG/图06_gravity.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "3887f954-898f-44ae-830d-1bb3d641b4ba",
+    "original_sha256": "19eea630ecdcea8d706b49dd099c772630a76de800d683ebd11f1666e5f62465",
+    "marked_sha256": "cc4b070613aa66469403d7976d52b39df32eb26f4bcf6e816806664386fefc1a"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/02_图册与图片/单图PNG/图07_11_probe_tolerance.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "2f75e6b6-b0d5-432b-b0f5-108af3194512",
+    "original_sha256": "cecb07bc36db7ddf6ef776a98b9e2615114dd1d0858aa5e1276acb5f31331c9e",
+    "marked_sha256": "bddcc665c9f6714fea17a14235e74e9d0c67a318c6943816a902f0620f9fc187"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/02_图册与图片/单图PNG/图08_12_four_contact.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "56365100-8bd1-4c0c-8bee-3db40cecb5a0",
+    "original_sha256": "cfd96b99e598636d6267c044d88bfea4117d9bb7639c04a74e702fe9e9edf3d2",
+    "marked_sha256": "ffb50146dbc6797ac2aa72fd05cb6c9ac2dce10c70f01d5938164531e9aa1165"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/02_图册与图片/单图PNG/图09_contact_plan.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "8974237e-478a-4e46-a9e4-e07df265649a",
+    "original_sha256": "e7d1e96bdb054723ce742a8b39cb852fa39d7d03706a8231a1f0190778c70dc5",
+    "marked_sha256": "1ee78bd45c937a4830b640a823af59770ed3b016d638c8fe8a75fe5fa8b81b20"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/02_图册与图片/单图PNG/图10_13_dof_model.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "59613335-7eb9-4ffa-89cc-40c783b676a2",
+    "original_sha256": "a3ce10e5703c804ed30224189fcecab058c14c14d5fdb5188e1d53dcf879402c",
+    "marked_sha256": "e7358fe6436fddd3cbda5df7172dd8c82eb32f5adeef2b8ff98784cbe596f2f2"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/02_图册与图片/单图PNG/图11_inertia_comparison.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "a40aedf0-4731-4045-902f-fbd1a8b70b1b",
+    "original_sha256": "16a8278f8607bd494679585330441bd6394d5052d2ebe33f024574864b004edd",
+    "marked_sha256": "e5a55bc348d0ce7c641ea28c3ea9e58c4a92d6acd0690e97919b6f8a04c11a57"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/02_图册与图片/单图PNG/图12_holdout.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "52babb21-a78b-44d3-97fd-1189e491b231",
+    "original_sha256": "68867915bf453ef0053ab615aff61cc7b0b48018675fa4e896029a18895d224d",
+    "marked_sha256": "e1d905659d6cbf8282fba7250bea4bd5e9a43639eb7e499106692b0b87ba21ad"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/02_图册与图片/单图PNG/图13_boundary.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "c667202e-6b91-4f26-99b0-2da09addf585",
+    "original_sha256": "513543ab0177af1330d784c6b62497cf2d6d19b83a3734b9e6bfc4ed1d9f1570",
+    "marked_sha256": "d0df2cdb33a252eb1750121ed22d57430fa1b2285926400d7ee43edd8ae130bd"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/02_图册与图片/单图PNG/图14_force_budget.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "8740b8f6-df88-4663-beb8-2a66c11f71c2",
+    "original_sha256": "6bf167b6c15c96367c0d20bc2d338c9a67c8396672a3435536dd8d10f0b3458f",
+    "marked_sha256": "addbae524c48cb5960c51ba7014272c17a9a92c9b6690524f78b06c49bc702fe"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/02_图册与图片/单图PNG/图15_cam_c.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "127d3999-0fad-45ab-8183-cf3b598d2ad6",
+    "original_sha256": "d7e47b8a099d388ae18294648a9b45b7ed5b264efc19b767d470810bb854b455",
+    "marked_sha256": "52c378777c3abbde3592a89e804b8fdbbd8a30dbb8f7b3907aa76d4f1b539756"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/02_图册与图片/单图PNG/图16_paired.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "16409978-afc7-425c-acb4-3a9de4cf6f2c",
+    "original_sha256": "371a76a3bad7040b42fbc1b35c09645b8ec654ad6da5a24b4a305c438c55b3e9",
+    "marked_sha256": "dc16a6976897ee1822ed7ff0e23816c0edd007a7afc976cc12a5b72f47609e5b"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/02_图册与图片/单图PNG/图17_energy.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "1e113105-121a-4a62-8345-87e38e3315a5",
+    "original_sha256": "dbea671b678119ac6d0f5fd4804937eef8085afb54fed98f861ca96f4a5fdeac",
+    "marked_sha256": "eeeb7d7006e34e2f9cc9e5d04c935ce29741107c46eae0736ffe2b0b2f5e0b3b"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/02_图册与图片/单图PNG/图18_assembly.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "26060be2-60c4-4323-9eb7-54628d17b641",
+    "original_sha256": "0e9af1007b124a6b3bc5f81ce18b6a39b98a71de59850979b34ee98da87d0230",
+    "marked_sha256": "70f58c532bba453d07e5ce23ee5082113bf7b42856864e7a6362191f6d9b1d05"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/02_图册与图片/单图PNG/图19_section.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "5e1f5f95-e841-4d8d-ab87-9c32b0e0bbfc",
+    "original_sha256": "ad645d72648400736ca8ce05bb97cfc4e9bd7ace3c7f662433665981ddd4cc09",
+    "marked_sha256": "330bb32dbbb42b59fac19e906b10272a49f4078b0d6b175bd6fd073325242912"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/02_图册与图片/单图PNG/图20_variants_c.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "67a7ede2-7b4a-4f43-ac98-6f160a20fca8",
+    "original_sha256": "a222ad734fed0eed9557c4f088245a988813b3b0ad16fdeedcb266df9c2cd173",
+    "marked_sha256": "47c2ef50aa81373d9a3a44b44378024d6c788dc288fbc864467decd516b81eca"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/02_图册与图片/单图PNG/图21_workflow.png",
+    "method": "PNG iTXt元数据",
+    "owner": "项目团队",
+    "mark_id": "4563d109-7740-46bf-ade0-dba755199c74",
+    "original_sha256": "f6767caabf29d1ddfb353770fe621ad0c028df8473cb63561f8c0307fffde77c",
+    "marked_sha256": "7f79348de7b6dcb9b1d815ed9a987b8ea0874b11d86485e124b2a74ccf67e201"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/02_图册与图片/申报书配图_21幅.pdf",
+    "method": "PDF元数据",
+    "owner": "项目团队",
+    "mark_id": "b8dd28b7-96d8-4e25-8cd6-ed29422faee8",
+    "original_sha256": "cd993f2649c1922bd673736bf8017ff2ec7c5dbee32f61dad0f259b99779bb01",
+    "marked_sha256": "e41a575f9cbb20be3817f88bfcc624ed3b447cc42e5451928146ef88ca332e58"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/03_可编辑图源/MATLAB重绘入口/boundary_traceable.csv",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "972c39cd-d112-460a-8053-7e768a1c7496",
+    "original_sha256": "70f250bbcbdbd90869ef8ce70acda3d51d668eacc7633f729b1fba4dcb8e2356",
+    "marked_sha256": "70f250bbcbdbd90869ef8ce70acda3d51d668eacc7633f729b1fba4dcb8e2356"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/03_可编辑图源/MATLAB重绘入口/cam_working_profile.csv",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "e13c6cd7-394b-40ac-aea4-f30b5db966f4",
+    "original_sha256": "a1f5c801c6bdf68754be9d11355e89c14cd738267937e0e87deeb39402f1793a",
+    "marked_sha256": "a1f5c801c6bdf68754be9d11355e89c14cd738267937e0e87deeb39402f1793a"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/03_可编辑图源/MATLAB重绘入口/revision_figures.m",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "8b0152df-cf7b-4968-8679-8641e72a5dc6",
+    "original_sha256": "86706a060d7390baad3527ea408c732a8e63435cff6840e1240be9005f9164d6",
+    "marked_sha256": "86706a060d7390baad3527ea408c732a8e63435cff6840e1240be9005f9164d6"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/03_可编辑图源/MATLAB重绘入口/说明.txt",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "0cb84dcf-ec0c-4f02-8032-538457753faa",
+    "original_sha256": "ccd011e74997176d7a9687b1c28e6358aa5ad80889196d26ac05b19c0a6bc3f8",
+    "marked_sha256": "ccd011e74997176d7a9687b1c28e6358aa5ad80889196d26ac05b19c0a6bc3f8"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/03_可编辑图源/图号与源文件对应.csv",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "16660534-74b7-404f-9306-f1de36215df0",
+    "original_sha256": "862eaf3e7731f7d42af4210754e1ba5edb98449506d4df3bd7954b58490daae6",
+    "marked_sha256": "862eaf3e7731f7d42af4210754e1ba5edb98449506d4df3bd7954b58490daae6"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/03_可编辑图源/工程图/图09_contact_plan.dxf",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "32739bff-8166-46e4-a302-ca29e2637730",
+    "original_sha256": "4e8975ed48f8e131563694062c20f8a8432836a9c93304b65f5aaf807bce2948",
+    "marked_sha256": "4e8975ed48f8e131563694062c20f8a8432836a9c93304b65f5aaf807bce2948"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/03_可编辑图源/工程图/图19_section.dxf",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "d7771536-8fba-4e46-96ce-627f68394387",
+    "original_sha256": "39d05555980f611ea3673ee5b58db505df5512881f4e28f56e8e5bbcc77de97b",
+    "marked_sha256": "39d05555980f611ea3673ee5b58db505df5512881f4e28f56e8e5bbcc77de97b"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/03_可编辑图源/数据图/图02_04_numerical_results.vsz",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "45f9aa00-d97b-43e7-814c-15a6994a27bd",
+    "original_sha256": "92c5770c829401c180e07397cebade44c78d5d27f778512651422e07cc3ed448",
+    "marked_sha256": "6fcf7b5eac211cc7d6ccfa0a9dfe5d85c8af6b7a232964c5ca28f4bea27a3c8b"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/03_可编辑图源/数据图/图05_10_force_budget.vsz",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "bc24d091-f601-4207-8bf6-02dc7a4a9afb",
+    "original_sha256": "4e90a7446fc695d5c2f4d1943eb9b401f884ea254d122485c5cea43f4624fd2f",
+    "marked_sha256": "b6df5dc2acaa6e6b8679e9c95b02729817a927a13e69de4b3f258d94f4c6b54d"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/03_可编辑图源/数据图/图06_gravity.vsz",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "813704ff-07e3-4c42-8eb6-e817688521a5",
+    "original_sha256": "4ac5fd0a9e2bff79f3e4f202795f15adc14895e3b145840a3694c801d2e8171e",
+    "marked_sha256": "f96e3f905494d1277ce7223c09b50f55d83359408d98981b0914be1f202be9ef"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/03_可编辑图源/数据图/图07_11_probe_tolerance.vsz",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "22e9c309-2a57-43bf-bedf-2bbdf1327347",
+    "original_sha256": "3d11877eff2b6736ac8b8cf43174b447cf732c256a5b5b7cdd797641bd7b6cf7",
+    "marked_sha256": "0ee4c8835d1767d52575583fa7e5f78761b104fe07a65bea236e78ed93fa0b9d"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/03_可编辑图源/数据图/图08_12_four_contact.vsz",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "98fd315f-6649-49d4-9b2a-9d180f26f0ec",
+    "original_sha256": "791a40b28e34273aabac59bd520a44f6fa2b27f542b731ce158372fe6ceaec4b",
+    "marked_sha256": "758fe3e99b6abbd1e2c67c475e0c54d49ad3443ed6cce2e95bb6f618bdd25577"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/03_可编辑图源/数据图/图11_inertia_comparison.vsz",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "ef9fd9fc-61b5-4822-8fb5-d150aecf779d",
+    "original_sha256": "95da79136c06024a6d569e86ce6b2d30a5780d2591356d913648d6a64cdb6e70",
+    "marked_sha256": "9385dec4da826577b4f80cc833715405433c3293d0631612a7163317aa97d7af"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/03_可编辑图源/数据图/图12_holdout.vsz",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "d587bf66-b76f-4419-9de8-7b7ce641664b",
+    "original_sha256": "08f2ac78addd003236f17cd6a5d69506efa359c59800a2e14535d3225544d3ba",
+    "marked_sha256": "60e61e5f3a315ed8c7cf373de004374b700debc2f308dfccf51fe91af17a9d25"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/03_可编辑图源/数据图/图13_boundary.vsz",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "dedee548-2545-4963-8fdf-7386e1bed76c",
+    "original_sha256": "bca4da0820f52607e75ea0021ce2f68826540a4bfbf61c10a3a0326369f95900",
+    "marked_sha256": "0fd98783c08bd9a3e006e6e5d294da6c07ab6aebcf4ba7459f483cf481d1f127"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/03_可编辑图源/数据图/图14_force_budget.vsz",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "98ce47dc-f65c-4dcf-a779-7d6c962da8b9",
+    "original_sha256": "eeecce6282c06c00f7ac2e54da845ae7a679a274688bd016e8865bcf899f4006",
+    "marked_sha256": "2d31be807f337d9e123a4fc841334e67da5b623b8efe4dfb1e86c92f68c48dd2"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/03_可编辑图源/数据图/图15_cam_c.vsz",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "995948c9-52d7-44b2-9f49-08988a64459f",
+    "original_sha256": "d9093e5a29d5bd88e4f492aa43e0e3cdb91eba8b305bf000d26fc7f1069a782b",
+    "marked_sha256": "17be0efc44e1fd81efd42d615b01d19283e83c328c5683c2693c5f2d46ea29be"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/03_可编辑图源/数据图/图16_paired.vsz",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "9a14e496-f59e-4bfc-bfc6-323ee67ad410",
+    "original_sha256": "3bc52f31e40e4bd681998e3110cba763bb224d6da03e84d2224d085c4f2e7b3b",
+    "marked_sha256": "dce0ac7510a9dd5af3ba90bd05edcb1a866ed6013ba974c47d35c30cc8fa06ec"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/03_可编辑图源/数据图/图17_energy.vsz",
+    "method": "非显示注释",
+    "owner": "项目团队",
+    "mark_id": "ae42406c-099c-4f35-b0a0-66466f4c033c",
+    "original_sha256": "e4112ef0fe23454b201c7e6a811984e9cc4e9a1ae6bad5f51bfb492b945ea39a",
+    "marked_sha256": "22e7a35099da83b912cdcc462f065f13365ee35bb2af743fa0f5dfc9d5874381"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/03_可编辑图源/流程与原理/图03_mechanical_principle.drawio",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "65a5bfe5-787f-498b-ae49-90e37f29ad22",
+    "original_sha256": "eca6e9bb9a723ca2c00dc77e057527d8cbc27d28978f1848f821cc25165effd1",
+    "marked_sha256": "eca6e9bb9a723ca2c00dc77e057527d8cbc27d28978f1848f821cc25165effd1"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/03_可编辑图源/流程与原理/图04_09_load_path.drawio",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "a1b65130-47a8-4619-ba6c-83a56111a5f9",
+    "original_sha256": "7286575833d45e5558c336b27b82deee4cea92cae776676e7e25631e39062c68",
+    "marked_sha256": "7286575833d45e5558c336b27b82deee4cea92cae776676e7e25631e39062c68"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/03_可编辑图源/流程与原理/图10_13_dof_model.drawio",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "4fb591ab-8f3c-4713-9430-a55752b2f37f",
+    "original_sha256": "14e5c45cfdf591fac89da97745d57047db63fdceb3b3f71ebe5ca44c34961c4f",
+    "marked_sha256": "14e5c45cfdf591fac89da97745d57047db63fdceb3b3f71ebe5ca44c34961c4f"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/03_可编辑图源/流程与原理/图21_workflow.drawio",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "775855fb-3646-48f7-8235-3397d110a89c",
+    "original_sha256": "71dbbd7b471e05f05e24784476e6b1377e371ec9cc73d94c56f7d0eeb2698dc7",
+    "marked_sha256": "71dbbd7b471e05f05e24784476e6b1377e371ec9cc73d94c56f7d0eeb2698dc7"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/04_三维模型/凸轮候选C_台架单元.step",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "b9eca0bb-9b2c-42b2-b0f7-4aca1ca9736f",
+    "original_sha256": "485347976c11deff860b4057e0f989911b1bf2e1399a2325828483dede504538",
+    "marked_sha256": "485347976c11deff860b4057e0f989911b1bf2e1399a2325828483dede504538"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/04_三维模型/凸轮候选C_同源渲染.blend",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "8dfc2936-cb7a-4212-ad18-8cd3f7247724",
+    "original_sha256": "6d3e3516d88c9bb0289c1050ca1078473a362242445c353d02e95e952e88fdf4",
+    "marked_sha256": "6d3e3516d88c9bb0289c1050ca1078473a362242445c353d02e95e952e88fdf4"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/04_三维模型/模型用途.txt",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "3b8479c7-f83c-4ca4-8790-d85692050d29",
+    "original_sha256": "4128cba093792daf38cab78ee9c7a4db0829cff97299f8c76192cf2ae3515273",
+    "marked_sha256": "4128cba093792daf38cab78ee9c7a4db0829cff97299f8c76192cf2ae3515273"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/04_三维模型/线性探头芯.step",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "f5c124f1-74a0-4b54-b94b-8ab3de4e9c73",
+    "original_sha256": "d5c16ccc03b68b795947b728e8d915a3cd81fe49f1d656263ad66fa635484e36",
+    "marked_sha256": "d5c16ccc03b68b795947b728e8d915a3cd81fe49f1d656263ad66fa635484e36"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/04_三维模型/线性末端_同源渲染.blend",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "2b6451ac-96ba-4615-ad41-b7a150458ded",
+    "original_sha256": "eed9f6ffba362b9bc8d8536019231f69f0279869183d50d89a90c0755e215e98",
+    "marked_sha256": "eed9f6ffba362b9bc8d8536019231f69f0279869183d50d89a90c0755e215e98"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/04_三维模型/线性末端_总装.step",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "0ecc292d-a8ef-4d06-b6af-29ff4af59fd8",
+    "original_sha256": "b91252c6137989977307c8056f76eff3c901e90b3761ddd296130be5180f53d2",
+    "marked_sha256": "b91252c6137989977307c8056f76eff3c901e90b3761ddd296130be5180f53d2"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/05_数据与研究记录/boundary_traceable.csv",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "7802ae4d-7f19-4a32-b38b-f413c492fb84",
+    "original_sha256": "70f250bbcbdbd90869ef8ce70acda3d51d668eacc7633f729b1fba4dcb8e2356",
+    "marked_sha256": "70f250bbcbdbd90869ef8ce70acda3d51d668eacc7633f729b1fba4dcb8e2356"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/05_数据与研究记录/cad_drawing_audit.json",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "eaba1c9b-16c2-437b-84d8-9bc8715d5a82",
+    "original_sha256": "930c97e14087cd7f9776cc254fd4f57469ad5248c32ac36838981e0e034f60ab",
+    "marked_sha256": "930c97e14087cd7f9776cc254fd4f57469ad5248c32ac36838981e0e034f60ab"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/05_数据与研究记录/cam_working_profile.csv",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "6e64c9c6-7b32-43cb-b46c-006064ace295",
+    "original_sha256": "a1f5c801c6bdf68754be9d11355e89c14cd738267937e0e87deeb39402f1793a",
+    "marked_sha256": "a1f5c801c6bdf68754be9d11355e89c14cd738267937e0e87deeb39402f1793a"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/05_数据与研究记录/chart_traceability.json",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "764bfc86-a63c-43f9-896c-1fe94e6704ab",
+    "original_sha256": "d990c9e653e23cf425eecbbd730dc76acf43d6a7ac2d692e58bac3dea526c5b5",
+    "marked_sha256": "d990c9e653e23cf425eecbbd730dc76acf43d6a7ac2d692e58bac3dea526c5b5"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/05_数据与研究记录/support_moment_corners.csv",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "4d830ae9-948d-4b66-a323-d281c68d161a",
+    "original_sha256": "1788c44df668b6ad8c579989b1420955ccf75e9d80a5378bd5861c79f89366db",
+    "marked_sha256": "1788c44df668b6ad8c579989b1420955ccf75e9d80a5378bd5861c79f89366db"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/05_数据与研究记录/support_moment_summary.json",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "66b0f8e2-7883-469c-9947-8125fc7d3538",
+    "original_sha256": "513bb672a6f6348f64a5e2026409b862a56893982ad08ba24d66fd90a4601948",
+    "marked_sha256": "513bb672a6f6348f64a5e2026409b862a56893982ad08ba24d66fd90a4601948"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/05_数据与研究记录/批注修改说明.txt",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "b123e9dd-8a71-426f-9159-1fe13fa29b5a",
+    "original_sha256": "3d69f4f387add4deb4d83467399fc6e32fe48ecb730bd51a858f6313d544dc91",
+    "marked_sha256": "3d69f4f387add4deb4d83467399fc6e32fe48ecb730bd51a858f6313d544dc91"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/05_数据与研究记录/重力_residual_gravity_band.csv",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "cbedc9aa-9df7-452b-b3d4-52b7a6d67d45",
+    "original_sha256": "4c44fa594fbec964fbb6f298b8b8c5698983e5f2ebc061b20b79aae51b3cf5a6",
+    "marked_sha256": "4c44fa594fbec964fbb6f298b8b8c5698983e5f2ebc061b20b79aae51b3cf5a6"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/05_数据与研究记录/重力_summary.json",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "8286fa96-b408-4aa8-862f-090c010a3a6f",
+    "original_sha256": "e6c98b1f6f2313a95b7689e0cbd5bf1752b37bb84fe35bf5e36407c8fe1c602b",
+    "marked_sha256": "e6c98b1f6f2313a95b7689e0cbd5bf1752b37bb84fe35bf5e36407c8fe1c602b"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/05_数据与研究记录/重力_wall_roll_boundary.csv",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "d3d1cc76-e50e-46f6-967e-5d997078b300",
+    "original_sha256": "5bafd34f79d1059e42d172bb25efb2c8dadc0681f25a2dc2bc94ebf6173ce9d1",
+    "marked_sha256": "5bafd34f79d1059e42d172bb25efb2c8dadc0681f25a2dc2bc94ebf6173ce9d1"
+  },
+  {
+    "path": "组会材料_桥梁检测末端_2026-12-07/组会汇报要点.txt",
+    "method": "扩展属性",
+    "owner": "项目团队",
+    "mark_id": "705676d5-80cb-4197-be54-6713f7361093",
+    "original_sha256": "e65eff2b86ccf198eea0c34e6871242f22e336c987c002678e7a76c79ed794eb",
+    "marked_sha256": "e65eff2b86ccf198eea0c34e6871242f22e336c987c002678e7a76c79ed794eb"
+  }
+]

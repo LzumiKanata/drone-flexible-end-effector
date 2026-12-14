@@ -1,0 +1,57 @@
+{
+  "mission_mechanism": [
+    "ball_joint",
+    "cable_gland",
+    "contact_tip",
+    "damper_cartridges",
+    "damper_collars",
+    "force_sensor",
+    "guide_rod",
+    "guide_sleeve",
+    "lateral_flexures",
+    "lower_platform",
+    "probe_shaft",
+    "sensor_collar",
+    "socket",
+    "spring_bases",
+    "spring_coils",
+    "spring_guides",
+    "spring_lower_seats",
+    "spring_upper_seats",
+    "stop_caps",
+    "stop_posts",
+    "uav_adapter",
+    "upper_plate",
+    "wear_face"
+  ],
+  "uav": [
+    "uav_arms",
+    "uav_battery",
+    "uav_body",
+    "uav_hubs",
+    "uav_landing_gear",
+    "uav_motors",
+    "uav_payload_mount",
+    "uav_propellers"
+  ],
+  "bridge": [
+    "bridge_bottom_flange",
+    "bridge_deck_slab",
+    "bridge_girder_web",
+    "bridge_surface_defect"
+  ],
+  "test_rig": [
+    "rig_base",
+    "rig_camera_marker",
+    "rig_carriage",
+    "rig_rails",
+    "rig_top_frame",
+    "rig_uprights",
+    "rig_wall_module"
+  ],
+  "candidates": [
+    "proposed",
+    "single_axis",
+    "three_leg"
+  ]
+}

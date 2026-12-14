@@ -1,0 +1,10 @@
+{
+  "owner": "项目团队",
+  "seed": 2026120901,
+  "random_poses": 24,
+  "pairs_per_pose": 7,
+  "checks": 168,
+  "max_distance_difference_mm": 1.4210854715202004e-14,
+  "method": "Direct homogeneous-transform CAD distances versus reduced common-motion frames",
+  "not_a_manufacturing_or_solver_error_bound": true
+}

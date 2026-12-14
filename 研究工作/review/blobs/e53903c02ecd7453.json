@@ -1,0 +1,174 @@
+{
+  "cases": [
+    {
+      "case": "rigid",
+      "parameters": {
+        "name": "rigid",
+        "mass": 0.8,
+        "normal_k": 120000,
+        "normal_c": 7,
+        "lateral_k": 120000,
+        "lateral_c": 7,
+        "tilt_k": 500,
+        "tilt_c": 4,
+        "speed": 0.12,
+        "gap": 0.02,
+        "hold_penetration": 2.5e-05,
+        "contact_k": 120000,
+        "contact_c": 18.0,
+        "friction_s": 0.5,
+        "friction_k": 0.4,
+        "lateral_target": 0.0,
+        "tilt_initial": 0.0
+      },
+      "metrics": {
+        "first_contact": 0.1667,
+        "peak_force": 27.44355732529018,
+        "steady_force": 1.7286574675992497,
+        "ripple": 0.605010549664578,
+        "settle_time": NaN,
+        "max_abs_lateral": 0.0,
+        "max_abs_tilt": 0.0,
+        "slip_fraction": 0.0
+      }
+    },
+    {
+      "case": "single_axis",
+      "parameters": {
+        "name": "single_axis",
+        "mass": 0.8,
+        "normal_k": 1500,
+        "normal_c": 18,
+        "lateral_k": 120000,
+        "lateral_c": 7,
+        "tilt_k": 500,
+        "tilt_c": 4,
+        "speed": 0.12,
+        "gap": 0.02,
+        "hold_penetration": 0.002,
+        "contact_k": 60000,
+        "contact_c": 12,
+        "friction_s": 0.5,
+        "friction_k": 0.4,
+        "lateral_target": 0.0,
+        "tilt_initial": 0.0
+      },
+      "metrics": {
+        "first_contact": 0.1667,
+        "peak_force": 26.815210544376562,
+        "steady_force": 2.926168980851826,
+        "ripple": 0.0043279524410376555,
+        "settle_time": 0.4044,
+        "max_abs_lateral": 0.0,
+        "max_abs_tilt": 0.0,
+        "slip_fraction": 0.0
+      }
+    },
+    {
+      "case": "proposed",
+      "parameters": {
+        "name": "proposed",
+        "mass": 0.8,
+        "normal_k": 1500,
+        "normal_c": 35,
+        "lateral_k": 1800,
+        "lateral_c": 28,
+        "tilt_k": 8,
+        "tilt_c": 1.2,
+        "speed": 0.12,
+        "gap": 0.02,
+        "hold_penetration": 0.002,
+        "contact_k": 30000,
+        "contact_c": 55,
+        "friction_s": 0.5,
+        "friction_k": 0.4,
+        "lateral_target": 0.0,
+        "tilt_initial": 0.0
+      },
+      "metrics": {
+        "first_contact": 0.1667,
+        "peak_force": 19.63452465671958,
+        "steady_force": 2.8571422462483014,
+        "ripple": 3.0270013169254734e-06,
+        "settle_time": 0.1888,
+        "max_abs_lateral": 0.0,
+        "max_abs_tilt": 0.0,
+        "slip_fraction": 0.0
+      }
+    }
+  ],
+  "sweep": [
+    {
+      "speed": 0.08,
+      "normal_k": 900.0,
+      "peak_force": 13.067144362840747,
+      "settle_time": 0.17729999999999996
+    },
+    {
+      "speed": 0.08,
+      "normal_k": 1200.0,
+      "peak_force": 13.078503062175102,
+      "settle_time": 0.14549999999999996
+    },
+    {
+      "speed": 0.08,
+      "normal_k": 1500.0,
+      "peak_force": 13.089846059836923,
+      "settle_time": 0.12839999999999996
+    },
+    {
+      "speed": 0.08,
+      "normal_k": 1800.0,
+      "peak_force": 13.101173374899002,
+      "settle_time": 0.12369999999999998
+    },
+    {
+      "speed": 0.12,
+      "normal_k": 900.0,
+      "peak_force": 19.599867771259476,
+      "settle_time": 0.17599999999999996
+    },
+    {
+      "speed": 0.12,
+      "normal_k": 1200.0,
+      "peak_force": 19.617208288924108,
+      "settle_time": 0.17149999999999996
+    },
+    {
+      "speed": 0.12,
+      "normal_k": 1500.0,
+      "peak_force": 19.63452465671958,
+      "settle_time": 0.1551
+    },
+    {
+      "speed": 0.12,
+      "normal_k": 1800.0,
+      "peak_force": 19.651816904183733,
+      "settle_time": 0.1529
+    },
+    {
+      "speed": 0.16,
+      "normal_k": 900.0,
+      "peak_force": 26.133005366497045,
+      "settle_time": 0.1638
+    },
+    {
+      "speed": 0.16,
+      "normal_k": 1200.0,
+      "peak_force": 26.15573384320458,
+      "settle_time": 0.1572
+    },
+    {
+      "speed": 0.16,
+      "normal_k": 1500.0,
+      "peak_force": 26.178430911581316,
+      "settle_time": 0.14029999999999998
+    },
+    {
+      "speed": 0.16,
+      "normal_k": 1800.0,
+      "peak_force": 26.2010966097224,
+      "settle_time": 0.13729999999999998
+    }
+  ]
+}

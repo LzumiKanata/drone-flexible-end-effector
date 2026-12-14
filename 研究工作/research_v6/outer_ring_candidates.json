@@ -1,0 +1,29 @@
+[
+  {
+    "height_mm": 4.5,
+    "valid": true,
+    "solid_count": 1,
+    "volume_mm3": 1641.9914718184411,
+    "added_mass_g": 0.5395769044912196,
+    "minimum_nominal_axial_ligament_mm": 0.1499999999999999,
+    "home_pose_overlaps": []
+  },
+  {
+    "height_mm": 5.0,
+    "valid": true,
+    "solid_count": 1,
+    "volume_mm3": 1843.0534024836597,
+    "added_mass_g": 1.0824441172873098,
+    "minimum_nominal_axial_ligament_mm": 0.3999999999999999,
+    "home_pose_overlaps": []
+  },
+  {
+    "height_mm": 6.0,
+    "valid": true,
+    "solid_count": 1,
+    "volume_mm3": 2245.177263132125,
+    "added_mass_g": 2.1681785410381664,
+    "minimum_nominal_axial_ligament_mm": 0.8999999999999999,
+    "home_pose_overlaps": []
+  }
+]

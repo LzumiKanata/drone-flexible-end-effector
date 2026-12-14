@@ -1,0 +1,1 @@
+﻿当前正式数值图使用Veusz导出。revision_figures.m提供MATLAB重绘入口，读取本目录两个CSV，不添加噪声。当前电脑未安装MATLAB，该脚本未在MATLAB运行，不将其称为正式交付图的已验证图源。

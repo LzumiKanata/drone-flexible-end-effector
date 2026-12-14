@@ -1,0 +1,34 @@
+{
+  "assumptions": {
+    "force_window_N": [
+      0.8,
+      1.2
+    ],
+    "force_law_multiplicative_tolerance": 0.1,
+    "stroke_m": 0.004,
+    "static_error_is_bidirectional": true
+  },
+  "preload_formula": "F0* = [Qmin + Qmax - (1+tau)*slope*L]/2",
+  "budget_formula": "B* = (1-tau)*F0* - Qmin",
+  "slope20_minimax": {
+    "slope_N_m": 20.0,
+    "minimax_preload_N": 0.956,
+    "quasistatic_additional_error_budget_N": 0.0603999999999999,
+    "grid_check_preload_N": 0.956,
+    "feasible": true
+  },
+  "previous_preload_N": 0.98,
+  "previous_budget_N": 0.03399999999999981,
+  "budget_change_N": 0.02640000000000009,
+  "shaft_torque_coefficient_max_per_mm": 0.5311111111111111,
+  "roller_torque_coefficient_max_per_mm": 4.821677477934074,
+  "loss_constraint": "guide_force_N + max(dphi/dr)*shaft_bearing_torque_Nmm + max(relative_contact_speed/roller_radius)*roller_bearing_torque_Nmm <= B*",
+  "guide_0p02_example_shaft_only_torque_limit_Nmm": 0.07606694560669436,
+  "guide_0p02_example_roller_only_torque_limit_Nmm": 0.008378826701886732,
+  "limitations": [
+    "Independent worst-case sufficient certificate; assumes symmetric additive quasi-static error and multiplicative force law error",
+    "No measured guide friction or bearing torque; examples use hypothetical 0.02 N guide friction",
+    "Dynamic contact peaks, stick-slip, end compliance, tilt and force-signal requirements need separate checks",
+    "Rolling loss mapped from relative contact velocity; not a sliding friction coefficient"
+  ]
+}

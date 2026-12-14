@@ -1,0 +1,14 @@
+[
+  {
+    "configuration": "CAD_QF",
+    "id": "24",
+    "peak_relative_difference": 3.775227301702195e-07,
+    "steady_absolute_difference": 1.1435326685571567e-07
+  },
+  {
+    "configuration": "CAD_preloaded",
+    "id": "24",
+    "peak_relative_difference": 2.985461810811517e-07,
+    "steady_absolute_difference": 8.139162332998495e-08
+  }
+]

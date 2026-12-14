@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-09",
+  "ownership": "项目团队",
+  "documents": [
+    {
+      "file": "01_系统学习讲义.pdf",
+      "pages": 25,
+      "visible_content_unchanged": true,
+      "ownership_metadata_verified": true
+    },
+    {
+      "file": "02_六个半小时学习与答辩训练.pdf",
+      "pages": 9,
+      "visible_content_unchanged": true,
+      "ownership_metadata_verified": true
+    },
+    {
+      "file": "03_会前速查.pdf",
+      "pages": 2,
+      "visible_content_unchanged": true,
+      "ownership_metadata_verified": true
+    }
+  ],
+  "merged_pages": 36,
+  "external_references": 22,
+  "figure_pages": {
+    "1": 1,
+    "2": 5,
+    "3": 8,
+    "4": 10,
+    "5": 10,
+    "6": 13,
+    "7": 17,
+    "8": 19
+  },
+  "paper_figure_groups": 7,
+  "teaching_diagrams": 1,
+  "calculation_exercises": 8,
+  "oral_questions": 32,
+  "frozen_files_readonly_verified": 65,
+  "new_archives": 0,
+  "review": "已逐页检查图解讲义、训练与速查。图注、出处、论文许可及合订链接已核对。",
+  "sha256": {
+    "02_六个半小时学习与答辩训练.md": "5751f815dada139fcd13c4fc636565477fd27ce8b94bb8ade7f849e3beb8d4d4",
+    "03_会前速查.pdf": "97a12427d2cbd1e11f68de761b43fa391684f8b5c10f9c6221e1093667450147",
+    "01_系统学习讲义.md": "9f2600b538d8f92f67e66f2f57fabd8548f8c4baaca8fa057d432b125fd2c88a",
+    "01_系统学习讲义.pdf": "7fed6bfd9ee4aa28784925ffeb488fbdf19320c0a124449ed1289b7d0649e13f",
+    "02_六个半小时学习与答辩训练.docx": "642de656643af1814cee1e851e40e5f19d12177b6273dfc12d8d5031ea134a6f",
+    "02_六个半小时学习与答辩训练.pdf": "3f94c245c2464b697e45f819dbc5143c43c8aae986c1b21522c6a01753769088",
+    "01_系统学习讲义.docx": "da264266e0d7e8f324afc45a577bf81e1707154bd78195310e5810caccb6016a",
+    "00_学习资料合订本.pdf": "eaf83a435835149d1bbe33b73bc227a66c0e5cc4d402da3a44645cb7ebfd64c3",
+    "00_先读说明.md": "9b10eed598f038ee21880a06d5f0ee65f185392e94d506b685230ca564a60c5c",
+    "03_会前速查.docx": "327f1b1c8d8b3529ed201a30221f77dce8088f8cc1c0ce673ea356264e649763",
+    "03_会前速查.md": "34118a3ba8121b347f8e9ab7f9f764fd4c3ce02ef222e5f3cb87ba0ebb589c67",
+    "示意图/贴墙静力示意.drawio": "7589b20a0fadd5ffaafa063eccc7e6673f8e9d9d108b9f35672607751fb1dd2f",
+    "示意图/贴墙静力示意.png": "5627118211c3e649c79c4636bb2bf5cfe0558a58db4ca17b7b2618a2026a9133",
+    "论文图源/来源与许可.md": "0f6a1e13f0edd7a20d501fa76feca2c37bdb728b8101bfd32f3ea47564a8bc20",
+    "论文图源/veenstra_2026_图08_错选回波.png": "c8acfe06357d2984f8a378d6b38fb5c06099bd30e319ad79baad85212a34ea3e",
+    "论文图源/hui_2023_图04图05_滑动扫查.png": "530b61447779fa00f36f785b71b3d72f0c6ef580994d75ba2ef8e4a2a923382a",
+    "论文图源/veenstra_2026_图01_现场贴壁.png": "7d9286c02e0d43a85f65950ef751b62a7042d6a5e05deaba58856a1743b46c83",
+    "论文图源/hui_2024_图02_被动对准.png": "baa43989f87b10548e743331c4792913abd3f5f13e899db9fd26b44f9ce05eb2",
+    "论文图源/veenstra_2026_图06_探头脱离.png": "2536bdbba13e67e61875a17f6add5c0a6671b01c30d047b5d90a11c75b2de54d",
+    "论文图源/veenstra_2026_图12_超声回波.png": "11b33c398ca4124038a4d93fdab64ff84df16da6311b29852b6c19e48bdb9a18",
+    "论文图源/veenstra_2026_图05_状态机.png": "f460df4353e88229483dae8e00044673ca97e086a6b433e09d7221e727a722c6"
+  }
+}

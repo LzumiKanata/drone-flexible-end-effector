@@ -1,0 +1,38 @@
+{
+  "19": [
+    {
+      "source": "work/research/results/holdout_results.csv",
+      "sha256": "01f16dda6c105127b1537d657e8cc4d05ca754e50e6859bdc8571d41151fb97e",
+      "check": "4种配置逐项与CSV匹配，各96个总力峰值。"
+    },
+    {
+      "source": "work/final40/figures/04_numerical_results.vsz",
+      "sha256": "92c5770c829401c180e07397cebade44c78d5d27f778512651422e07cc3ed448",
+      "check": "4种配置逐项与CSV匹配，各96个总力峰值。"
+    }
+  ],
+  "20": [
+    {
+      "source": "work/research_v3/results/holdout.csv",
+      "sha256": "fa7353b6a886efaa9ec08c41b790796ac6ec6363e93e525e17ca5451f5b7d026",
+      "check": "3种配置、同一批120个工况，两项指标与CSV逐项匹配。"
+    },
+    {
+      "source": "work/final40/figures/holdout.vsz",
+      "sha256": "08f2ac78addd003236f17cd6a5d69506efa359c59800a2e14535d3225544d3ba",
+      "check": "3种配置、同一批120个工况，两项指标与CSV逐项匹配。"
+    }
+  ],
+  "22": [
+    {
+      "source": "outputs/02_研究数据/四组配对工况.csv",
+      "sha256": "9790346c05651a2957f07d664fa69a7e036f031de384b26327c00561a686c507",
+      "check": "384条逐次结果均与CSV匹配，按工况编号重排，同误差用于四种组合。"
+    },
+    {
+      "source": "work/final40/figures/paired.vsz",
+      "sha256": "3bc52f31e40e4bd681998e3110cba763bb224d6da03e84d2224d085c4f2e7b3b",
+      "check": "384条逐次结果均与CSV匹配，按工况编号重排，同误差用于四种组合。"
+    }
+  ]
+}

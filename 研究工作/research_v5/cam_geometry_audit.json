@@ -1,0 +1,47 @@
+{
+  "source": "work/research_v3/results/cam_pitch_curve.csv",
+  "units": "mm, rad, deg",
+  "working_interval_mm": [
+    0.5,
+    3.99
+  ],
+  "work_min_abs_curvature_radius_mm": 10.076758634836986,
+  "work_min_radius_at_retraction_mm": 0.5,
+  "work_max_pressure_angle_deg": 25.025042229584272,
+  "entry_max_pressure_angle_deg": 85.49241510663889,
+  "roller_checks": [
+    {
+      "roller_radius_mm": 0.5,
+      "min_regular_offset_factor_work": 0.9503808696705884,
+      "work_offset_cusp_possible": false,
+      "min_regular_offset_factor_entry": -19.65443223128638,
+      "entry_offset_cusp_possible": true
+    },
+    {
+      "roller_radius_mm": 1.0,
+      "min_regular_offset_factor_work": 0.9007617393411769,
+      "work_offset_cusp_possible": false,
+      "min_regular_offset_factor_entry": -40.30886446257276,
+      "entry_offset_cusp_possible": true
+    },
+    {
+      "roller_radius_mm": 1.5,
+      "min_regular_offset_factor_work": 0.8511426090117653,
+      "work_offset_cusp_possible": false,
+      "min_regular_offset_factor_entry": -60.963296693859135,
+      "entry_offset_cusp_possible": true
+    },
+    {
+      "roller_radius_mm": 2.0,
+      "min_regular_offset_factor_work": 0.8015234786823536,
+      "work_offset_cusp_possible": false,
+      "min_regular_offset_factor_entry": -81.61772892514551,
+      "entry_offset_cusp_possible": true
+    }
+  ],
+  "limitations": [
+    "Only local 2D offset regularity; not global self-intersection, stress, wear or solid manufacture",
+    "Entry below 0.5 mm was excluded from the prior working law; separate entry or preload architecture is required",
+    "End derivatives are excluded; exact CAD curvature and independent geometric verification remain required"
+  ]
+}

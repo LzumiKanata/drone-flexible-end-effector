@@ -1,0 +1,17 @@
+[
+  {
+    "file": "线性末端_总装.step",
+    "valid": true,
+    "solids": 85
+  },
+  {
+    "file": "凸轮候选C_台架单元.step",
+    "valid": true,
+    "solids": 35
+  },
+  {
+    "file": "线性探头芯.step",
+    "valid": true,
+    "solids": 8
+  }
+]

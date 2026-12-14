@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1120 792"><metadata>项目团队</metadata><rect width="1120" height="792" fill="white"/><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#426779"/></marker><marker id="arrowW" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#A35B27"/></marker></defs><g font-family="PingFang SC,Noto Sans CJK SC,sans-serif"><rect x="32" y="32" width="1056" height="728" rx="0" fill="white" stroke="#C6D5DD" stroke-width="1.2"/>
+<rect x="57" y="64" width="1006" height="216" rx="0" fill="white" stroke="#C6D5DD" stroke-width="1.1"/>
+<rect x="57" y="64" width="1006" height="49" rx="0" fill="#EAF3F8" stroke="none" stroke-width="1.6"/>
+<text x="75" y="96" font-size="20" fill="#183345" text-anchor="start" font-weight="650">模型辨识与前馈</text>
+<rect x="57" y="136" width="242" height="82" rx="4" fill="#EAF3F8" stroke="#426779" stroke-width="1.5"/>
+<text x="72" y="162" font-size="19" fill="#183345" text-anchor="start" font-weight="650">自由空间基准</text>
+<text x="72" y="186" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">推力 Tᵢ₀ 与姿态</text>
+<rect x="311" y="136" width="242" height="82" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="326" y="162" font-size="19" fill="#183345" text-anchor="start" font-weight="650">设置近壁输入</text>
+<text x="326" y="186" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">h_g/R、h_w/R、h_c/R</text>
+<polyline points="299,177 311,177" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="565" y="136" width="242" height="82" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="580" y="162" font-size="19" fill="#183345" text-anchor="start" font-weight="650">辨识并复核</text>
+<text x="580" y="186" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">台架、CFD 或代理模型</text>
+<polyline points="553,177 565,177" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="819" y="136" width="242" height="82" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="834" y="162" font-size="19" fill="#183345" text-anchor="start" font-weight="650">状态相关前馈</text>
+<text x="834" y="186" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">推力修正＋残差观测</text>
+<polyline points="807,177 819,177" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="73" y="253" font-size="17" fill="#183345" text-anchor="start" font-weight="400">同条件比较补偿开关及固定／受约束分配。</text>
+<rect x="57" y="309" width="1006" height="345" rx="0" fill="white" stroke="#C6D5DD" stroke-width="1.1"/>
+<rect x="57" y="309" width="1006" height="49" rx="0" fill="#EAF3F8" stroke="none" stroke-width="1.6"/>
+<text x="75" y="341" font-size="20" fill="#183345" text-anchor="start" font-weight="650">裕度判定与处置</text>
+<rect x="74" y="389" width="245" height="95" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="89" y="415" font-size="19" fill="#183345" text-anchor="start" font-weight="650">综合稳定裕度</text>
+<text x="89" y="439" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">Mₛ 取五项裕度中的最小值</text>
+<text x="89" y="459" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">可按式 (4.14) 引入屏障条件</text>
+<polygon points="499.5,376 651,437.5 499.5,499 348,437.5" fill="#EAF3F8" stroke="#426779" stroke-width="1.6"/>
+<text x="499.5" y="432.5" font-size="16" fill="#183345" text-anchor="middle" font-weight="650">Mₛ 低于</text>
+<text x="499.5" y="452.5" font-size="16" fill="#183345" text-anchor="middle" font-weight="400">预警阈值？</text>
+<polyline points="319,437 348,437" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="771" y="388" width="263" height="77" rx="4" fill="#EAF3F8" stroke="#426779" stroke-width="1.5"/>
+<text x="786" y="414" font-size="19" fill="#183345" text-anchor="start" font-weight="650">稳定接触</text>
+<text x="786" y="438" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">稳持检测并持续评估</text>
+<polyline points="651,437 771,437" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="710" y="425" font-size="15" fill="#183345" text-anchor="middle" font-weight="650">否</text>
+<polygon points="499.5,517 651,578.5 499.5,640 348,578.5" fill="#EAF3F8" stroke="#426779" stroke-width="1.6"/>
+<text x="499.5" y="573.5" font-size="16" fill="#183345" text-anchor="middle" font-weight="650">Mₛ 低于</text>
+<text x="499.5" y="593.5" font-size="16" fill="#183345" text-anchor="middle" font-weight="400">安全阈值？</text>
+<polyline points="500,499 500,517" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="519" y="515" font-size="15" fill="#183345" text-anchor="middle" font-weight="650">是</text>
+<rect x="771" y="539" width="264" height="87" rx="4" fill="#FCF0E4" stroke="#A35B27" stroke-width="1.5"/>
+<text x="786" y="565" font-size="19" fill="#183345" text-anchor="start" font-weight="650">预警或卸载重对准</text>
+<text x="786" y="589" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">减小接触载荷，恢复姿态</text>
+<text x="786" y="609" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">条件受控后再加载</text>
+<polyline points="651,579 771,579" fill="none" stroke="#A35B27" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowW)"/>
+<text x="711" y="568" font-size="15" fill="#A35B27" text-anchor="middle" font-weight="650">否</text>
+<rect x="75" y="540" width="242" height="76" rx="4" fill="#FCF0E4" stroke="#A35B27" stroke-width="1.5"/>
+<text x="90" y="566" font-size="19" fill="#183345" text-anchor="start" font-weight="650">卸载并紧急回撤</text>
+<text x="90" y="590" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">记录触限、滑移或推力饱和</text>
+<polyline points="348,578 317,578" fill="none" stroke="#A35B27" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowW)"/>
+<text x="332" y="566" font-size="15" fill="#A35B27" text-anchor="middle" font-weight="650">是</text>
+<polyline points="53,694 1067,694" fill="none" stroke="#C6D5DD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="560" y="735" font-size="23" fill="#183345" text-anchor="middle" font-weight="650">图 4-5  近壁模型辨识、补偿与分级接触处置</text></g></svg>

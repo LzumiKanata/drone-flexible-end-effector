@@ -1,0 +1,30 @@
+{
+  "summary": {
+    "prior_QF": {
+      "n": 12,
+      "success": 12,
+      "probe_steady_min": 0.9028919022988738,
+      "probe_steady_max": 1.0861039523133227,
+      "probe_peak_max": 5.069873625431403,
+      "total_peak_max": 14.390581839201008
+    },
+    "CAD_QF": {
+      "n": 12,
+      "success": 12,
+      "probe_steady_min": 0.9119748709088186,
+      "probe_steady_max": 1.0855073913989655,
+      "probe_peak_max": 1.520626298676728,
+      "total_peak_max": 13.410919129496211
+    },
+    "CAD_preloaded": {
+      "n": 12,
+      "success": 12,
+      "probe_steady_min": 0.8369943815001286,
+      "probe_steady_max": 1.0004785259648363,
+      "probe_peak_max": 2.022195445040679,
+      "total_peak_max": 13.352113533414574
+    }
+  },
+  "elapsed_seconds": 20.501484155654907,
+  "scope": "Exploratory 12 fixed scenarios; CAD local constant inertia metric; no claim of validated performance"
+}

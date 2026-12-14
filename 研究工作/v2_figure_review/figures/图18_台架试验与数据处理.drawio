@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="Desktop">
+  <!-- 项目团队 -->
+  <diagram name="图18_台架试验与数据处理" id="figure">
+    <mxGraphModel background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" value="同条件试验与异常处置" vertex="1" style="text;fillColor=none;strokeColor=none;strokeWidth=1.6;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=28;fontStyle=1;spacing=0;">
+          <mxGeometry as="geometry" x="22" y="12" width="965" height="41" />
+        </mxCell>
+        <mxCell id="3" parent="1" edge="1" style="edgeStyle=none;rounded=0;endArrow=none;endFill=1;strokeWidth=1;strokeColor=#A0A0A0;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="22" y="58" />
+            <mxPoint as="targetPoint" x="990" y="58" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4" parent="1" value="01  单元标定&lt;br&gt;刚度、零点、回差与时延" vertex="1" style="rounded=0;fillColor=#F2F2F2;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=22;fontStyle=1;spacing=5;">
+          <mxGeometry as="geometry" x="24" y="82" width="274" height="86" />
+        </mxCell>
+        <mxCell id="5" parent="1" value="02  配对运行&lt;br&gt;同速度、姿态与壁板条件" vertex="1" style="rounded=0;fillColor=#F2F2F2;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=22;fontStyle=1;spacing=5;">
+          <mxGeometry as="geometry" x="336" y="82" width="274" height="86" />
+        </mxCell>
+        <mxCell id="6" parent="1" value="03  同步采集&lt;br&gt;双力、位姿、足端" vertex="1" style="rounded=0;fillColor=#F2F2F2;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=22;fontStyle=1;spacing=5;">
+          <mxGeometry as="geometry" x="648" y="82" width="274" height="86" />
+        </mxCell>
+        <mxCell id="7" parent="1" edge="1" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#202020;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="298" y="125" />
+            <mxPoint as="targetPoint" x="336" y="125" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8" parent="1" edge="1" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#202020;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="610" y="125" />
+            <mxPoint as="targetPoint" x="648" y="125" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9" parent="1" edge="1" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#202020;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="785" y="168" />
+            <mxPoint as="targetPoint" x="785" y="209" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="10" parent="1" value="过载、触限&lt;br&gt;或信号异常？" vertex="1" style="rhombus;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=20;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="664" y="209" width="242" height="104" />
+        </mxCell>
+        <mxCell id="11" parent="1" value="04  按统一判据评估&lt;br&gt;峰值、双力窗与接触状态" vertex="1" style="rounded=0;fillColor=#F2F2F2;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=22;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="336" y="226" width="274" height="72" />
+        </mxCell>
+        <mxCell id="12" parent="1" edge="1" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#202020;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="664" y="261" />
+            <mxPoint as="targetPoint" x="610" y="261" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="13" parent="1" value="否" vertex="1" style="text;fillColor=none;strokeColor=none;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=18;fontStyle=0;spacing=0;">
+          <mxGeometry as="geometry" x="614" y="228" width="44" height="28" />
+        </mxCell>
+        <mxCell id="14" parent="1" value="05  同编号配对统计&lt;br&gt;保存差值与失败工况" vertex="1" style="rounded=0;fillColor=#F2F2F2;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=22;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="24" y="226" width="274" height="72" />
+        </mxCell>
+        <mxCell id="15" parent="1" edge="1" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#202020;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="336" y="261" />
+            <mxPoint as="targetPoint" x="298" y="261" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="16" parent="1" value="停机／待复核&lt;br&gt;保存原因与原始记录" vertex="1" style="rounded=0;fillColor=#E5E5E5;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=22;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="648" y="353" width="274" height="68" />
+        </mxCell>
+        <mxCell id="17" parent="1" edge="1" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#202020;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="785" y="313" />
+            <mxPoint as="targetPoint" x="785" y="353" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="18" parent="1" value="是" vertex="1" style="text;fillColor=none;strokeColor=none;strokeWidth=1.6;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=18;fontStyle=0;spacing=0;">
+          <mxGeometry as="geometry" x="792" y="317" width="39" height="28" />
+        </mxCell>
+        <mxCell id="19" parent="1" value="回填标定参数后复算差异工况&lt;br&gt;分别保存原配置、修正配置与复测记录" vertex="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=#202020;strokeWidth=1.6;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=22;fontStyle=0;spacing=5;">
+          <mxGeometry as="geometry" x="24" y="353" width="544" height="68" />
+        </mxCell>
+        <mxCell id="20" parent="1" edge="1" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#202020;dashed=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="160" y="298" />
+            <mxPoint as="targetPoint" x="160" y="353" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="21" parent="1" value="因故重试时保留原记录。试验阈值与停机条件由预试确定。" vertex="1" style="text;fillColor=none;strokeColor=none;strokeWidth=1.6;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontColor=#202020;fontFamily=PingFang SC;fontSize=21;fontStyle=0;spacing=0;">
+          <mxGeometry as="geometry" x="24" y="438" width="899" height="31" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

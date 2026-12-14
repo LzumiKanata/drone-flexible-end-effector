@@ -1,0 +1,40 @@
+{
+  "reference_url": "https://suhm.net/wp-content/uploads/2015/09/Music_Wire-EN-SI_v2a.html",
+  "supplier_reference_only": true,
+  "wire_d_mm": 0.38076124718033366,
+  "interpolated_min_tensile_MPa": 2516.4671269737664,
+  "nominal_max_bending_MPa": 1016.9193839856822,
+  "nominal_bending_to_min_tensile_ratio": 0.40410596788069364,
+  "nominal_cycle_min_bending_MPa": 351.33555910167814,
+  "nominal_cycle_mean_MPa": 684.1274715436801,
+  "nominal_cycle_amplitude_MPa": 332.79191244200206,
+  "required_corrected_endurance_MPa_Goodman_factor1": 457.04403400387133,
+  "required_corrected_endurance_MPa_Goodman_factor1p5": 842.924350520686,
+  "hypothetical_raw_dimensions": {
+    "wire_d_tolerance_mm": 0.005,
+    "coil_D_tolerance_mm": 0.05,
+    "effective_turn_tolerance": 0.1,
+    "modulus_range_MPa": [
+      190000,
+      206800
+    ]
+  },
+  "raw_rate_range_Nm_rad": [
+    0.0027496563624014457,
+    0.0035626496239453322
+  ],
+  "raw_rate_relative_range": [
+    -0.08344787919951813,
+    0.18754987464844408
+  ],
+  "max_force_relative_upper_with_setting_error_0p01rad": 0.20734237255925136,
+  "postcalibration_rate_relative_upper_needed_for_force10pct_and_setting0p01rad": 0.08196721311475419,
+  "limitations": [
+    "Supplier expressly provides reference data rather than design acceptance; procurement certificate and exact grade are required",
+    "Tensile strength is not yield stress or a fatigue limit; stress/tensile ratio is not a safety factor",
+    "A supplier torsional design percentage cannot be applied directly to torsion-spring wire bending stress",
+    "Goodman endurance requirement is a conditional screening calculation, not a validated spring fatigue life",
+    "End bends, residual stress, corrosion, coating, surface quality, setting and end compliance remain unvalidated",
+    "Dimension and effective-turn tolerances above are hypothetical study inputs; no supplier tolerance is asserted"
+  ]
+}

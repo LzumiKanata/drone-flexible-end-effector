@@ -1,0 +1,758 @@
+[
+  {
+    "name": "01_upper_mounting_plate",
+    "module": "fixed",
+    "material": "Al",
+    "volume_mm3": 20795.08159540605,
+    "geometric_mass_g": 56.14672030759633,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "02_payload_adapter",
+    "module": "fixed",
+    "material": "Al",
+    "volume_mm3": 7726.80996335717,
+    "geometric_mass_g": 20.86238690106436,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "03_axial_carriage",
+    "module": "normal",
+    "material": "Al",
+    "volume_mm3": 14084.322511664248,
+    "geometric_mass_g": 38.02767078149347,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "04_guide_shaft",
+    "module": "normal",
+    "material": "Steel",
+    "volume_mm3": 2362.477675499524,
+    "geometric_mass_g": 18.545449752671264,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "05_guide_bushing",
+    "module": "fixed",
+    "material": "Polymer",
+    "volume_mm3": 1035.7968423564141,
+    "geometric_mass_g": 1.2947460529455177,
+    "valid": true,
+    "note": "ID8.15 / shaft8; diametral clearance0.15"
+  },
+  {
+    "name": "06_shaft_mount",
+    "module": "normal",
+    "material": "Al",
+    "volume_mm3": 751.4626795533713,
+    "geometric_mass_g": 2.0289492347941027,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "10_0_spring_guide",
+    "module": "fixed",
+    "material": "Steel",
+    "volume_mm3": 106.0287520586555,
+    "geometric_mass_g": 0.8323257036604456,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "11_0_lower_spring_seat",
+    "module": "normal",
+    "material": "Al",
+    "volume_mm3": 90.47786842338606,
+    "geometric_mass_g": 0.24429024474314237,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "12_0_upper_spring_seat",
+    "module": "fixed",
+    "material": "Al",
+    "volume_mm3": 94.75043443226816,
+    "geometric_mass_g": 0.25582617296712407,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "13_0_normal_coil",
+    "module": "normal",
+    "material": "Spring",
+    "volume_mm3": 25.282313512078932,
+    "geometric_mass_g": 0.1984661610698196,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "10_1_spring_guide",
+    "module": "fixed",
+    "material": "Steel",
+    "volume_mm3": 106.02875205865551,
+    "geometric_mass_g": 0.8323257036604457,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "11_1_lower_spring_seat",
+    "module": "normal",
+    "material": "Al",
+    "volume_mm3": 90.47786842338606,
+    "geometric_mass_g": 0.24429024474314237,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "12_1_upper_spring_seat",
+    "module": "fixed",
+    "material": "Al",
+    "volume_mm3": 94.75043443226816,
+    "geometric_mass_g": 0.25582617296712407,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "13_1_normal_coil",
+    "module": "normal",
+    "material": "Spring",
+    "volume_mm3": 25.282313512077284,
+    "geometric_mass_g": 0.19846616106980666,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "10_2_spring_guide",
+    "module": "fixed",
+    "material": "Steel",
+    "volume_mm3": 106.02875205865551,
+    "geometric_mass_g": 0.8323257036604457,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "11_2_lower_spring_seat",
+    "module": "normal",
+    "material": "Al",
+    "volume_mm3": 90.47786842338604,
+    "geometric_mass_g": 0.24429024474314232,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "12_2_upper_spring_seat",
+    "module": "fixed",
+    "material": "Al",
+    "volume_mm3": 94.75043443226818,
+    "geometric_mass_g": 0.2558261729671241,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "13_2_normal_coil",
+    "module": "normal",
+    "material": "Spring",
+    "volume_mm3": 25.282313512079565,
+    "geometric_mass_g": 0.19846616106982456,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "20_0_shoulder_stop",
+    "module": "fixed",
+    "material": "Steel",
+    "volume_mm3": 261.5375884113502,
+    "geometric_mass_g": 2.053070069029099,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "21_0_extension_retainer",
+    "module": "fixed",
+    "material": "Steel",
+    "volume_mm3": 92.81050096867646,
+    "geometric_mass_g": 0.7285624326041101,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "22_0_compression_collar",
+    "module": "fixed",
+    "material": "Polymer",
+    "volume_mm3": 92.81050096867646,
+    "geometric_mass_g": 0.11601312621084559,
+    "valid": true,
+    "note": "12 mm nominal incremental axial stroke"
+  },
+  {
+    "name": "20_1_shoulder_stop",
+    "module": "fixed",
+    "material": "Steel",
+    "volume_mm3": 261.53758841135016,
+    "geometric_mass_g": 2.0530700690290984,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "21_1_extension_retainer",
+    "module": "fixed",
+    "material": "Steel",
+    "volume_mm3": 92.81050096867646,
+    "geometric_mass_g": 0.7285624326041101,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "22_1_compression_collar",
+    "module": "fixed",
+    "material": "Polymer",
+    "volume_mm3": 92.81050096867646,
+    "geometric_mass_g": 0.11601312621084559,
+    "valid": true,
+    "note": "12 mm nominal incremental axial stroke"
+  },
+  {
+    "name": "20_2_shoulder_stop",
+    "module": "fixed",
+    "material": "Steel",
+    "volume_mm3": 261.5375884113503,
+    "geometric_mass_g": 2.0530700690290997,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "21_2_extension_retainer",
+    "module": "fixed",
+    "material": "Steel",
+    "volume_mm3": 92.81050096867642,
+    "geometric_mass_g": 0.7285624326041098,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "22_2_compression_collar",
+    "module": "fixed",
+    "material": "Polymer",
+    "volume_mm3": 92.81050096867642,
+    "geometric_mass_g": 0.11601312621084553,
+    "valid": true,
+    "note": "12 mm nominal incremental axial stroke"
+  },
+  {
+    "name": "25_damper_body",
+    "module": "fixed",
+    "material": "Steel",
+    "volume_mm3": 1292.1370584214822,
+    "geometric_mass_g": 10.143275908608635,
+    "valid": true,
+    "note": "Viscous rating is a target, supplier selection pending"
+  },
+  {
+    "name": "26_damper_rod",
+    "module": "normal",
+    "material": "Steel",
+    "volume_mm3": 169.64600329384882,
+    "geometric_mass_g": 1.3317211258567132,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "27_damper_lower_eye",
+    "module": "normal",
+    "material": "Al",
+    "volume_mm3": 63.61725123519333,
+    "geometric_mass_g": 0.17176657833502199,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "X_fixed_frame",
+    "module": "normal",
+    "material": "Al",
+    "volume_mm3": 8748.665062193013,
+    "geometric_mass_g": 23.621395667921135,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "X_rail_-14",
+    "module": "normal",
+    "material": "Steel",
+    "volume_mm3": 395.84067435231384,
+    "geometric_mass_g": 3.1073492936656635,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "X_rail_14",
+    "module": "normal",
+    "material": "Steel",
+    "volume_mm3": 395.84067435231384,
+    "geometric_mass_g": 3.1073492936656635,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "X_moving_bridge",
+    "module": "x_carriage",
+    "material": "Al",
+    "volume_mm3": 2837.0015209457483,
+    "geometric_mass_g": 7.659904106553521,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "X_centering_coil_-1",
+    "module": "x_carriage",
+    "material": "Spring",
+    "volume_mm3": 5.020589446348307,
+    "geometric_mass_g": 0.03941162715383421,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "X_spring_end_-1",
+    "module": "normal",
+    "material": "Al",
+    "volume_mm3": 84.0,
+    "geometric_mass_g": 0.2268,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "X_centering_coil_1",
+    "module": "x_carriage",
+    "material": "Spring",
+    "volume_mm3": 5.020589446348527,
+    "geometric_mass_g": 0.039411627153835935,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "X_spring_end_1",
+    "module": "normal",
+    "material": "Al",
+    "volume_mm3": 84.0,
+    "geometric_mass_g": 0.2268,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "X_fastener_-6_-9",
+    "module": "x_carriage",
+    "material": "Steel",
+    "volume_mm3": 39.269908169872416,
+    "geometric_mass_g": 0.3082687791334984,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "X_fastener_-6_9",
+    "module": "x_carriage",
+    "material": "Steel",
+    "volume_mm3": 39.269908169872416,
+    "geometric_mass_g": 0.3082687791334984,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "X_fastener_6_-9",
+    "module": "x_carriage",
+    "material": "Steel",
+    "volume_mm3": 39.269908169872416,
+    "geometric_mass_g": 0.3082687791334984,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "X_fastener_6_9",
+    "module": "x_carriage",
+    "material": "Steel",
+    "volume_mm3": 39.269908169872416,
+    "geometric_mass_g": 0.3082687791334984,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "Y_fixed_frame",
+    "module": "x_carriage",
+    "material": "Al",
+    "volume_mm3": 8684.953563178216,
+    "geometric_mass_g": 23.449374620581185,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "Y_rail_-14",
+    "module": "x_carriage",
+    "material": "Steel",
+    "volume_mm3": 395.8406743523139,
+    "geometric_mass_g": 3.107349293665664,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "Y_rail_14",
+    "module": "x_carriage",
+    "material": "Steel",
+    "volume_mm3": 395.8406743523139,
+    "geometric_mass_g": 3.107349293665664,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "Y_moving_bridge",
+    "module": "y_carriage",
+    "material": "Al",
+    "volume_mm3": 2837.001520945748,
+    "geometric_mass_g": 7.65990410655352,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "Y_centering_coil_-1",
+    "module": "y_carriage",
+    "material": "Spring",
+    "volume_mm3": 5.020589446348448,
+    "geometric_mass_g": 0.03941162715383532,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "Y_spring_end_-1",
+    "module": "x_carriage",
+    "material": "Al",
+    "volume_mm3": 84.0,
+    "geometric_mass_g": 0.2268,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "Y_centering_coil_1",
+    "module": "y_carriage",
+    "material": "Spring",
+    "volume_mm3": 5.0205894463486205,
+    "geometric_mass_g": 0.03941162715383667,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "Y_spring_end_1",
+    "module": "x_carriage",
+    "material": "Al",
+    "volume_mm3": 84.0,
+    "geometric_mass_g": 0.2268,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "Y_fastener_-6_-9",
+    "module": "y_carriage",
+    "material": "Steel",
+    "volume_mm3": 39.269908169872416,
+    "geometric_mass_g": 0.3082687791334984,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "Y_fastener_-6_9",
+    "module": "y_carriage",
+    "material": "Steel",
+    "volume_mm3": 39.269908169872416,
+    "geometric_mass_g": 0.3082687791334984,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "Y_fastener_6_-9",
+    "module": "y_carriage",
+    "material": "Steel",
+    "volume_mm3": 39.269908169872416,
+    "geometric_mass_g": 0.3082687791334984,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "Y_fastener_6_9",
+    "module": "y_carriage",
+    "material": "Steel",
+    "volume_mm3": 39.269908169872416,
+    "geometric_mass_g": 0.3082687791334984,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "30_X_frame_spacer_-30_-16",
+    "module": "normal",
+    "material": "Al",
+    "volume_mm3": 57.302650001477815,
+    "geometric_mass_g": 0.1547171550039901,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "30_X_frame_spacer_-30_16",
+    "module": "normal",
+    "material": "Al",
+    "volume_mm3": 57.302650001477815,
+    "geometric_mass_g": 0.1547171550039901,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "30_X_frame_spacer_30_-16",
+    "module": "normal",
+    "material": "Al",
+    "volume_mm3": 57.30265000147784,
+    "geometric_mass_g": 0.1547171550039902,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "30_X_frame_spacer_30_16",
+    "module": "normal",
+    "material": "Al",
+    "volume_mm3": 57.30265000147783,
+    "geometric_mass_g": 0.15471715500399014,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "40_gimbal_yoke",
+    "module": "y_carriage",
+    "material": "Al",
+    "volume_mm3": 4284.799051193816,
+    "geometric_mass_g": 11.568957438223304,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "41_outer_gimbal",
+    "module": "tilt_x",
+    "material": "Al",
+    "volume_mm3": 2245.0691574396783,
+    "geometric_mass_g": 6.061686725087132,
+    "valid": true,
+    "note": "V6: height6mm centred atz25; same Ø3/Ø4.2 bores; nominal remaining axial ligament0.9mm; strength not verified"
+  },
+  {
+    "name": "42_inner_gimbal",
+    "module": "tilt_xy",
+    "material": "Al",
+    "volume_mm3": 823.9837312939427,
+    "geometric_mass_g": 2.224756074493645,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "43_X_trunnion_-1",
+    "module": "tilt_x",
+    "material": "Steel",
+    "volume_mm3": 109.56304379394402,
+    "geometric_mass_g": 0.8600698937824605,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "44_Y_trunnion_-1",
+    "module": "tilt_xy",
+    "material": "Steel",
+    "volume_mm3": 24.54369260617026,
+    "geometric_mass_g": 0.19266798695843654,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "45_X_torsion_cartridge_-1",
+    "module": "tilt_x",
+    "material": "Spring",
+    "volume_mm3": 49.7628276328623,
+    "geometric_mass_g": 0.390638196917969,
+    "valid": true,
+    "note": "Restoring element envelope only: pair target0.06 N m/rad about X; calibration pending"
+  },
+  {
+    "name": "43_X_trunnion_1",
+    "module": "tilt_x",
+    "material": "Steel",
+    "volume_mm3": 109.56304379394402,
+    "geometric_mass_g": 0.8600698937824605,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "44_Y_trunnion_1",
+    "module": "tilt_xy",
+    "material": "Steel",
+    "volume_mm3": 24.54369260617026,
+    "geometric_mass_g": 0.19266798695843654,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "45_X_torsion_cartridge_1",
+    "module": "tilt_x",
+    "material": "Spring",
+    "volume_mm3": 49.7628276328623,
+    "geometric_mass_g": 0.390638196917969,
+    "valid": true,
+    "note": "Restoring element envelope only: pair target0.06 N m/rad about X; calibration pending"
+  },
+  {
+    "name": "46_Y_torsion_cartridge_-1",
+    "module": "tilt_xy",
+    "material": "Spring",
+    "volume_mm3": 13.273228961416864,
+    "geometric_mass_g": 0.10419484734712238,
+    "valid": true,
+    "note": "Restoring element envelope only: pair target 0.06 N m/rad about Y, calibration pending"
+  },
+  {
+    "name": "46_Y_torsion_cartridge_1",
+    "module": "tilt_xy",
+    "material": "Spring",
+    "volume_mm3": 13.273228961416864,
+    "geometric_mass_g": 0.10419484734712238,
+    "valid": true,
+    "note": "Restoring element envelope only: pair target 0.06 N m/rad about Y, calibration pending"
+  },
+  {
+    "name": "50_three_point_footplate",
+    "module": "tilt_xy",
+    "material": "Polymer",
+    "volume_mm3": 3298.6722862692836,
+    "geometric_mass_g": 4.123340357836605,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "51_pad_0",
+    "module": "tilt_xy",
+    "material": "Rubber",
+    "volume_mm3": 153.93804002589985,
+    "geometric_mass_g": 0.17702874602978483,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "51_pad_1",
+    "module": "tilt_xy",
+    "material": "Rubber",
+    "volume_mm3": 153.93804002589985,
+    "geometric_mass_g": 0.17702874602978483,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "51_pad_2",
+    "module": "tilt_xy",
+    "material": "Rubber",
+    "volume_mm3": 153.9380400258999,
+    "geometric_mass_g": 0.17702874602978488,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "52_joint_standoff_30",
+    "module": "tilt_xy",
+    "material": "Steel",
+    "volume_mm3": 7.696902001294985,
+    "geometric_mass_g": 0.060420680710165625,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "52_joint_standoff_150",
+    "module": "tilt_xy",
+    "material": "Steel",
+    "volume_mm3": 7.696902001294985,
+    "geometric_mass_g": 0.060420680710165625,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "52_joint_standoff_270",
+    "module": "tilt_xy",
+    "material": "Steel",
+    "volume_mm3": 7.696902001294994,
+    "geometric_mass_g": 0.060420680710165695,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "53_probe_cartridge_body",
+    "module": "tilt_xy",
+    "material": "Al",
+    "volume_mm3": 2421.351121827797,
+    "geometric_mass_g": 6.5376480289350525,
+    "valid": true,
+    "note": "Precision guide envelope; fit and friction to be measured"
+  },
+  {
+    "name": "55_probe_cartridge_cap",
+    "module": "tilt_xy",
+    "material": "Al",
+    "volume_mm3": 481.2291626768843,
+    "geometric_mass_g": 1.2993187392275878,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "56_probe_plunger",
+    "module": "probe_carriage",
+    "material": "Polymer",
+    "volume_mm3": 406.0746791427759,
+    "geometric_mass_g": 0.5075933489284699,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "57_probe_rod",
+    "module": "probe_carriage",
+    "material": "Steel",
+    "volume_mm3": 157.07963267948963,
+    "geometric_mass_g": 1.2330751165339935,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "58_probe_retract_stop",
+    "module": "probe_carriage",
+    "material": "Steel",
+    "volume_mm3": 3.2119643290302093,
+    "geometric_mass_g": 0.02521391998288714,
+    "valid": true,
+    "note": "Nominal 5mm retraction hard stop against cap"
+  },
+  {
+    "name": "59_probe_sensor_envelope",
+    "module": "probe_carriage",
+    "material": "Sensor",
+    "volume_mm3": 399.6949303463566,
+    "geometric_mass_g": 1.079176311935163,
+    "valid": true,
+    "note": "Undefined sensor model: envelope only, no detection performance claim"
+  },
+  {
+    "name": "60_probe_compression_coil",
+    "module": "probe_carriage",
+    "material": "Spring",
+    "volume_mm3": 28.153525193297252,
+    "geometric_mass_g": 0.2210051727673834,
+    "valid": true,
+    "note": ""
+  },
+  {
+    "name": "54_probe_retain_ring",
+    "module": "tilt_xy",
+    "material": "Polymer",
+    "volume_mm3": 172.41060482900792,
+    "geometric_mass_g": 0.2155132560362599,
+    "valid": true,
+    "note": ""
+  }
+]

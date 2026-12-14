@@ -1,0 +1,775 @@
+\documentclass{article}
+\usepackage[paperwidth=190mm,paperheight=122mm,margin=5mm]{geometry}
+\usepackage{mechfig}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\begin{document}
+
+% ------------------------------------------------------------
+% 1. Contact geometry and error sources
+% ------------------------------------------------------------
+\begin{tikzpicture}[figbase]
+
+  % wall
+  \filldraw[wallfill] (4,6) rectangle (12,91);
+  \foreach \y in {9,14,...,89} {
+    \draw[draw=white,line width=.35pt] (4,\y) -- (12,{\y+2});
+  }
+  \node[rotate=90] at (8,49) {桥梁壁面};
+
+  % coordinate frame at nominal contact point
+  \coordinate (C) at (12,51);
+  \draw[strongarrow] (C) -- ++(20,0) node[right,mathlabel] {$t$};
+  \draw[strongarrow] (C) -- ++(0,18) node[above,mathlabel] {$n$};
+  \draw[strongarrow] (C) -- ++(-8,-5) node[below left,mathlabel] {$b$};
+
+  % ideal probe and floating head
+  \draw[line width=1.2pt] (12,51) -- (42,51);
+  \filldraw[draw=blue,fill=paleblue,line width=.8pt] (42,44) rectangle (49,58);
+  \node[mathlabel,text=blue] at (45.5,51) {$m_p$};
+
+  % offset/tilted probe
+  \begin{scope}[rotate around={8:(48,51)}]
+    \draw[line width=.8pt,draw=vermillion] (12,61) -- (42,61);
+    \filldraw[draw=vermillion,fill=palered,line width=.7pt] (42,56) rectangle (49,66);
+  \end{scope}
+
+  % error labels
+  \draw[dim] (12.8,46) -- (12.8,56);
+  \node[annotation,anchor=east] at (11.9,43) {法向偏差 $e_n$};
+  \draw[dim] (14,66) -- (27,66);
+  \node[annotation] at (20.5,68.7) {切向偏差 $e_t$};
+  \draw[dashed,line width=.5pt] (49,61) -- (62,61);
+  \draw[draw=ink,line width=.5pt] (49,61) -- (60,58.5);
+  \draw (54.5,61) arc[start angle=180,end angle=197,radius=5.5];
+  \node[annotation] at (55.8,57.7) {姿态误差 $\theta_e$};
+
+  % UAV schematic, upper right
+  \filldraw[draw=ink,fill=ink!85,line width=.7pt,rounded corners=2mm] (92,79) rectangle (142,87);
+  \foreach \x in {89,96,138,145} {
+    \draw[draw=ink,line width=.6pt] (\x,83) ellipse[x radius=5mm,y radius=1.2mm];
+  }
+  \draw[draw=ink,line width=.8pt] (117,79) -- (117,69);
+  \filldraw[draw=ink,fill=white,line width=.7pt] (107,65) rectangle (127,69);
+  \node[font=\sffamily\bfseries\fontsize{7}{8}\selectfont] at (117,83) {UAV};
+  \node[annotation] at (117,75.5) {载荷接口};
+
+  % detailed force/actuation symbols
+  \begin{scope}[shift={(72,45)},scale=.72]
+    \draw[strongarrow] (0,0) -- (30,0) node[right,mathlabel] {$F_t$};
+    \draw[strongarrow] (0,0) -- (0,-20) node[below,mathlabel] {$F_n$};
+    \draw[draw=blue,line width=1pt] (0,-4) -- (0,-28);
+    \node[annotation,anchor=west] at (2,-18) {弹簧+阻尼};
+    \draw[draw=purple,line width=1pt] (-4,-4) -- (-4,-28);
+    \draw[draw=purple,line width=1pt] (4,-4) -- (4,-28);
+    \node[annotation,anchor=west] at (5,-27) {横向导向};
+  \end{scope}
+
+  % right-hand requirements panel
+  \node[annotation,anchor=west,align=left] at (91,57)
+    {\textbf{阶段 1} 接近：限制相对速度，准备吸收冲击\\
+     \textbf{阶段 2} 首次接触：峰值受控、避免硬限位\\
+     \textbf{阶段 3} 自适应贴合：倾转与偏心受控\\
+     \textbf{阶段 4} 稳定检测：保持法向支撑、抑制横移\\
+     \textbf{阶段 5} 脱离：回程可靠、无卡滞与残余振荡};
+  \draw[draw=rules,line width=.4pt] (91,36) -- (164,36);
+  \node[annotation,anchor=west,align=left,text width=73mm] at (91,31)
+    {\textbf{核心设计问题}\\
+     \textbullet\ 法向柔顺与横向约束同时成立；\\
+     \textbullet\ 预紧、阻尼和限位协同；\\
+     \textbullet\ 接触头位姿、力与滑移均可测量。};
+\end{tikzpicture}
+\newpage
+
+% ------------------------------------------------------------
+% 2. Literature positioning
+% ------------------------------------------------------------
+\begin{tikzpicture}[figbase]
+  \begin{axis}[pubaxis,
+      at={(2mm,6mm)},anchor=south west,width=92mm,height=84mm,
+      xmin=0,xmax=1,ymin=0,ymax=1,
+      xlabel={被动机械柔顺占比},ylabel={接触力/运动约束研究占比},
+      xtick={0,.25,.5,.75,1},ytick={0,.25,.5,.75,1},
+      xticklabels={低,,中,,高},yticklabels={低,,中,,高}]
+    \addplot[only marks,mark=*,mark size=2.2pt,color=vermillion] coordinates {(0.12,0.22)};
+    \addplot[only marks,mark=square*,mark size=2.2pt,color=blue] coordinates {(0.24,0.54)};
+    \addplot[only marks,mark=triangle*,mark size=2.6pt,color=green] coordinates {(0.66,0.38)};
+    \addplot[only marks,mark=diamond*,mark size=2.6pt,color=orange] coordinates {(0.43,0.72)};
+    \addplot[only marks,mark=star,mark size=4.0pt,color=ink] coordinates {(0.78,0.80)};
+    \node[annotation,anchor=west] at (axis cs:.13,.26) {缓冲载荷};
+    \node[annotation,anchor=west] at (axis cs:.25,.58) {空中机械臂};
+    \node[annotation,anchor=west] at (axis cs:.67,.42) {被动柔顺};
+    \node[annotation,anchor=west] at (axis cs:.44,.76) {接触控制};
+    \node[annotation,anchor=west,text=ink,font=\sffamily\bfseries\fontsize{6.8}{8}\selectfont]
+      at (axis cs:.79,.83) {本项目};
+    \filldraw[draw=ink,dashed,line width=.5pt,fill=ink!4]
+      (axis cs:.58,.55) rectangle (axis cs:.95,.94);
+  \end{axis}
+
+  \node[annotation,anchor=north west,align=left,text width=60mm] at (102,87)
+    {\textbf{GitHub检索后的判断}\\[1.2mm]
+     未检索到能直接复现本课题全部内容的同名开源项目。\\
+     能力分散在四类仓库：\\
+     (1) 空中机器人平台与接口；\\
+     (2) 柔顺/柔性机构参数设计；\\
+     (3) 接触动力学与力—运动控制；\\
+     (4) 科研绘图和矢量化流程。\\[1.2mm]
+     \textbf{项目空白}\\
+     将检测头自对准、方向性刚度与机械限位纳入同一被动机构，并用统一实验评价冲击、贴合和滑移。};
+  \node[annotation,anchor=south west,text width=66mm,align=left] at (102,11)
+    {代表工作：González-de-Santos et al. (2020); Sanchez-Cuevas et al. (2020); Bodie et al. (2019); Mohammadi et al. (2021); Hogan (2022)。};
+  \draw[draw=rules,line width=.4pt] (102,23) -- (168,23);
+\end{tikzpicture}
+\newpage
+
+% ------------------------------------------------------------
+% 3. V-model research framework
+% ------------------------------------------------------------
+\begin{tikzpicture}[figbase]
+  \coordinate (L1) at (16,87); \coordinate (L2) at (16,70); \coordinate (L3) at (16,53);
+  \coordinate (B) at (85,31);
+  \coordinate (R1) at (154,87); \coordinate (R2) at (154,70); \coordinate (R3) at (154,53);
+  \node[box,text width=35mm] (req) at (L1) {\textbf{需求与边界}\\[.7mm]检测头载荷\\定位/姿态误差\\质量与安装约束};
+  \node[box,text width=35mm] (mech) at (L2) {\textbf{机构综合}\\[.7mm]法向弹簧\\横向导向/叶片\\中心自对准};
+  \node[box,text width=35mm] (model) at (L3) {\textbf{模型与仿真}\\[.7mm]六维刚度\\单边接触与摩擦\\参数敏感性};
+  \node[dbox,text width=43mm,fill=blue!5] (proto) at (B) {\textbf{样机与台架}\\[.8mm]刚性 / 单轴弹性 / 多向柔顺\\三组对照};
+  \node[box,text width=35mm] (exp) at (R3) {\textbf{实验验证}\\[.7mm]冲击峰值\\稳定时间\\倾转与切向位移};
+  \node[box,text width=35mm] (int) at (R2) {\textbf{集成与校核}\\[.7mm]平台载荷接口\\飞控扰动边界\\台架—集成分层};
+  \node[dbox,text width=35mm,fill=green!5] (out) at (R1) {\textbf{设计准则}\\[.7mm]参数映射\\安全边界\\可复现证据链};
+  \draw[strongarrow] (req.south) -- (mech.north);
+  \draw[strongarrow] (mech.south) -- (model.north);
+  \draw[strongarrow] (model.south) -- (proto.north west);
+  \draw[strongarrow] (proto.north east) -- (exp.south);
+  \draw[strongarrow] (exp.north) -- (int.south);
+  \draw[strongarrow] (int.north) -- (out.south);
+  \draw[dashedarrow] (exp.west) to[out=180,in=-45] (model.east);
+  \draw[dashedarrow] (int.west) to[out=180,in=35] (mech.east);
+  \draw[dashedarrow] (out.west) to[bend left=20] (req.east);
+  \node[annotation] at (61,64) {仿真预测是否与实验同向};
+  \node[annotation] at (112,86.5) {阶段门未通过则回退};
+  \node[annotation,align=center] at (85,12)
+    {核心判据：\textbf{冲击降低} 且 \textbf{稳定时间缩短} 且 \textbf{横向支撑不退化}，同时满足质量、行程、安全与FTO约束。};
+\end{tikzpicture}
+\newpage
+
+% ------------------------------------------------------------
+% 4. Technical route as stage-gate chart
+% ------------------------------------------------------------
+\begin{tikzpicture}[figbase]
+  \foreach \x/\n/\name in {10/1/{任务与查新},43/2/{构型与参数},76/3/{模型与仿真},109/4/{样机与实验},142/5/{集成与结题}} {
+    \filldraw[fill=white,draw=ink,line width=.55pt] (\x,85) circle[radius=4.2mm];
+    \node[font=\sffamily\bfseries\fontsize{8}{9.5}\selectfont] at (\x,85) {\n};
+    \node[annotation,anchor=north,text=ink,font=\sffamily\bfseries\fontsize{7.1}{8.2}\selectfont] at (\x,79) {\name};
+  }
+  \draw[draw=ink,line width=.7pt] (14.5,85) -- (38.3,85);
+  \draw[draw=ink,line width=.7pt] (47.5,85) -- (71.3,85);
+  \draw[draw=ink,line width=.7pt] (80.5,85) -- (104.3,85);
+  \draw[draw=ink,line width=.7pt] (113.5,85) -- (137.3,85);
+  \node[box,text width=28mm,minimum height=36mm] at (10,49) {任务边界\\检测头接口\\论文/专利\\FTO种子库};
+  \node[box,text width=28mm,minimum height=36mm] at (43,49) {5类候选\\自由度分析\\方向刚度配置\\方案冻结记录};
+  \node[box,text width=28mm,minimum height=36mm] at (76,49) {J/K模型\\接触力与摩擦\\仿真矩阵\\参数筛选};
+  \node[box,text width=28mm,minimum height=36mm] at (109,49) {A/B/C三组\\台架实验\\原始数据\\误差分析};
+  \node[box,text width=28mm,minimum height=36mm] at (142,49) {平台接口\\集成边界\\设计准则\\结题材料};
+  \foreach \x in {10,43,76,109,142} {\draw[draw=rules,line width=.45pt] (\x,68.5)--(\x,76.8);}
+  \foreach \x in {26.5,59.5,92.5,125.5} {
+    \node[diamond,draw=vermillion,fill=palered,aspect=2,inner sep=1mm] at (\x,37) {Gate};
+  }
+  \draw[arrow] (26.5,49) -- (26.5,42);
+  \draw[arrow] (59.5,49) -- (59.5,42);
+  \draw[arrow] (92.5,49) -- (92.5,42);
+  \draw[arrow] (125.5,49) -- (125.5,42);
+  \draw[dashedarrow] (26.5,32) to[out=270,in=215] (35,51);
+  \draw[dashedarrow] (59.5,32) to[out=270,in=215] (68,51);
+  \draw[dashedarrow] (92.5,32) to[out=270,in=215] (101,51);
+  \node[annotation,anchor=west] at (35,29) {未通过：回退参数/构型};
+  \node[annotation,anchor=west,text width=152mm] at (8,13)
+    {进入下一阶段的判据：参数单位闭合；实验量程与安全边界明确；仿真与实验趋势一致；专利差异点可说明。};
+\end{tikzpicture}
+\newpage
+
+% ------------------------------------------------------------
+% 5. System schematic
+% ------------------------------------------------------------
+\begin{tikzpicture}[figbase]
+  % wall
+  \filldraw[wallfill] (3,7) rectangle (12,91);
+  \foreach \y in {10,16,...,88} \draw[draw=white,line width=.35pt] (3,\y)--(12,{\y+2});
+  \node[rotate=90] at (7,49) {桥梁壁面};
+  % probe and mechanism
+  \filldraw[draw=vermillion,fill=palered,line width=.7pt] (12,44) rectangle (18,56);
+  \node[annotation,text=vermillion] at (15,59) {可替换检测头};
+  \draw[draw=ink,line width=.8pt] (18,50) -- (48,50);
+  \filldraw[draw=ink,fill=white,line width=.65pt] (48,41) rectangle (74,59);
+  \node[font=\sffamily\bfseries\fontsize{7.1}{8.3}\selectfont] at (61,54) {被动柔顺末端};
+  % springs and lateral guide
+  \foreach \x in {51,56,61,66,71} \draw[spring] (\x,48.8)--(\x,43.3);
+  \draw[draw=purple,line width=1pt] (55,43)--(55,49);
+  \draw[draw=purple,line width=1pt] (67,43)--(67,49);
+  \node[annotation,text=purple] at (61,43.4) {横向导向/柔性叶片};
+  % UAV
+  \draw[draw=ink,line width=.8pt] (61,59) -- (61,69);
+  \filldraw[draw=ink,fill=ink!85,rounded corners=2mm,line width=.7pt] (34,75) rectangle (88,84);
+  \foreach \x in {30,41,81,92} \draw[draw=ink,line width=.55pt] (\x,80) ellipse[x radius=6mm,y radius=1.3mm];
+  \node[font=\sffamily\bfseries\fontsize{7.1}{8.3}\selectfont,text=white] at (61,79.6) {UAV平台};
+  \node[annotation] at (61,70.2) {载荷接口 / 力传感器};
+  % force arrows
+  \draw[strongarrow,draw=blue] (12,51) -- (22,51) node[midway,above,mathlabel] {$F_n$};
+  \draw[strongarrow,draw=orange] (17,48) -- (17,35) node[midway,right,mathlabel] {$F_t$};
+  % measurement chain
+  \filldraw[draw=green,fill=palegreen,line width=.55pt] (105,73) rectangle (164,87);
+  \node[annotation,anchor=west,text=ink,font=\sffamily\bfseries\fontsize{7}{8.2}\selectfont] at (107,84) {测量与验证边界};
+  \node[annotation,anchor=west,align=left] at (107,79)
+    {六维力/力矩：$F_n,F_t$\\
+     位移/视觉：$x(t),s_t$　IMU：$\theta_e$\\
+     DAQ：同步时间戳与采样率};
+  \draw[draw=ink,line width=.6pt] (88,79) -- (105,79);
+  \draw[draw=ink,line width=.6pt] (18,50) -- (26,50);
+  \node[annotation,anchor=west,align=left,text width=68mm] at (105,58)
+    {系统假设：末端质量为上部平台载荷的一部分；局部壁面近似刚性；检测头接触区域小于浮台尺度。\\
+     集成实验前，先完成台架级刚度、行程、冲击、倾转和复位验证。};
+  \draw[draw=rules,line width=.45pt] (105,62)--(164,62);
+  \node[annotation,anchor=west,align=left,text width=68mm] at (105,42)
+    {控制边界：本课题只研究被动机械接口。飞控保持基本悬停，检测算法输出可替换；机构不可被表述为主动机械臂。};
+  \draw[draw=rules,line width=.45pt] (105,46)--(164,46);
+  \node[annotation,anchor=west,align=left,text width=68mm] at (105,25)
+    {设计目标：法向有限柔顺、切向较高约束、倾转有限自适应、超行程机械保护。};
+\end{tikzpicture}
+\newpage
+
+% ------------------------------------------------------------
+% 6. Candidate heatmap
+% ------------------------------------------------------------
+\begin{tikzpicture}[figbase]
+  \def\cellw{23}
+  \def\cellh{10}
+  \foreach \i/\crit in {0/误差适应,1/稳定支撑,2/轻量化,3/可制造性,4/FTO空间} {
+    \node[annotation,anchor=south,text=ink] at ({38+\i*\cellw+11.5},78.2) {\crit};
+  }
+  \foreach \row/\name/\sA/\sB/\sC/\sD/\sE in {
+    0/{单轴弹簧}/45/30/92/96/88,
+    1/{三弹簧锥形}/88/82/78/72/62,
+    2/{万向铰接}/82/61/74/78/70,
+    3/{柔性铰链}/80/77/88/55/64,
+    4/{多点支撑}/92/91/62/44/48,
+    5/{复合被动柔顺}/94/92/78/64/56
+  } {
+    \node[annotation,anchor=east,text=ink,font=\sffamily\bfseries\fontsize{7}{8.2}\selectfont]
+      at (34,{74-\row*\cellh}) {\name};
+    \foreach \j/\s in {0/\sA,1/\sB,2/\sC,3/\sD,4/\sE} {
+      \pgfmathsetmacro{\tone}{20+0.55*\s}
+      \filldraw[draw=white,line width=.35pt,fill=blue!\tone!white]
+        ({38+\j*\cellw},{69-\row*\cellh}) rectangle ({38+(\j+1)*\cellw},{79-\row*\cellh});
+      \node[font=\sffamily\bfseries\fontsize{7.2}{8.5}\selectfont,
+        text={\ifnum\s>70 white\else ink\fi}] at ({38+\j*\cellw+11.5},{74-\row*\cellh}) {\s};
+    }
+  }
+  \draw[draw=vermillion,line width=.8pt] (36,67.4) rectangle (155,70.8);
+  \node[annotation,text=vermillion,anchor=west] at (156,69.1) {推荐基线};
+  \draw[draw=rules,line width=.45pt] (38,16)--(153,16);
+  \node[annotation,anchor=west,text width=132mm] at (38,10)
+    {复合方案：法向弹簧提供缓冲，横向导向/柔性叶片提供侧向支撑，中心球铰负责自对准，机械限位承担超行程保护。};
+\end{tikzpicture}
+\newpage
+
+% ------------------------------------------------------------
+% 7. Mechanism cross-section
+% ------------------------------------------------------------
+\begin{tikzpicture}[figbase]
+  % symmetry line
+  \draw[dash pattern=on 2pt off 2pt,draw=rules,line width=.35pt] (50,9)--(50,92);
+  % upper plate
+  \filldraw[draw=ink,fill=lightgray!80,line width=.7pt] (25,83) rectangle (75,88);
+  \node[annotation] at (50,90.5) {上部承载板 / UAV载荷接口};
+  % base posts
+  \filldraw[draw=ink,fill=lightgray!60,line width=.6pt] (20,29) rectangle (26,46);
+  \filldraw[draw=ink,fill=lightgray!60,line width=.6pt] (74,29) rectangle (80,46);
+  \node[annotation,rotate=90] at (17,37) {机械限位}; \node[annotation,rotate=90] at (83,37) {机械限位};
+  % central guide and spring struts
+  \filldraw[draw=ink,fill=white,line width=.6pt] (47,48) rectangle (53,83);
+  \draw[draw=purple,line width=1.1pt] (43,47)--(43,82);
+  \draw[draw=purple,line width=1.1pt] (57,47)--(57,82);
+  \node[annotation,text=purple,anchor=west] at (59,68) {交叉柔性叶片\\横向约束};
+  % second springs
+  \draw[spring] (30,82) -- (38,51);
+  \draw[spring] (70,82) -- (62,51);
+  \draw[spring] (50,82) -- (50,54);
+  \filldraw[draw=blue,fill=paleblue,line width=.45pt] (30,82) circle[radius=1.3mm];
+  \filldraw[draw=blue,fill=paleblue,line width=.45pt] (70,82) circle[radius=1.3mm];
+  \filldraw[draw=blue,fill=paleblue,line width=.45pt] (38,51) circle[radius=1.3mm];
+  \filldraw[draw=blue,fill=paleblue,line width=.45pt] (62,51) circle[radius=1.3mm];
+  % floating platform
+  \filldraw[draw=ink,fill=white,line width=.8pt] (29,44) rectangle (71,50);
+  % spherical joint
+  \filldraw[draw=ink,fill=ink,line width=.5pt] (50,46) circle[radius=2.8mm];
+  \draw[draw=ink,line width=.8pt] (50,43)--(50,29);
+  \node[annotation,anchor=west] at (52,35) {中心球铰 / 自对准};
+  % probe
+  \filldraw[draw=vermillion,fill=palered,line width=.7pt] (43,18) rectangle (57,28);
+  \filldraw[draw=vermillion,fill=vermillion,line width=.45pt] (40,13) rectangle (60,18);
+  \node[annotation,text=vermillion,anchor=east] at (39,22) {可更换检测头};
+  % force and motion arrows
+  \draw[strongarrow,draw=blue] (50,8)--(50,2) node[below,mathlabel] {$F_n$};
+  \draw[strongarrow,draw=orange] (61,9)--(72,9) node[right,mathlabel] {$F_t$};
+  \draw[dim] (86,18)--(86,44);
+  \node[annotation,rotate=90] at (89,31) {有效行程 $\delta_m$};
+  \draw[dim] (92,83)--(92,88);
+  \node[annotation,anchor=west] at (94,85.5) {接口质量 $m_0$};
+  % callouts
+  \node[annotation,anchor=west,align=left,text width=66mm] at (101,77)
+    {\textbf{1. 法向缓冲路径}\\
+     上部载荷板 \(\rightarrow\) 弹簧与阻尼 \(\rightarrow\) 浮台 \(\rightarrow\) 检测头。\\
+     主要控制：弹簧刚度、预紧、阻尼和限位。};
+  \node[annotation,anchor=west,align=left,text width=66mm] at (101,58)
+    {\textbf{2. 横向支撑路径}\\
+     上部载荷板 \(\rightarrow\) 导向/柔性叶片 \(\rightarrow\) 浮台。\\
+     主要控制：横向刚度、允许侧移和偏心转角。};
+  \node[annotation,anchor=west,align=left,text width=66mm] at (101,39)
+    {\textbf{3. 自对准路径}\\
+     球铰/远程柔顺中心 \(\rightarrow\) 检测头姿态修正。\\
+     机械限位防止倾转和压缩超过安全边界。};
+  \node[annotation,anchor=west,align=left,text width=66mm] at (101,20)
+    {\textbf{4. 安全边界}\\
+     最大压缩、最大倾转和最大切向位移必须在CAD与测试中定义。};
+\end{tikzpicture}
+\newpage
+
+% ------------------------------------------------------------
+% 8. Contact states and response
+% ------------------------------------------------------------
+\begin{tikzpicture}[figbase]
+  \foreach \i/\name/\gap/\rot in {0/{接近}/11/0,1/{首次接触}/1/0,2/{自适应贴合}/0/8,3/{稳定检测}/0/0} {
+    \begin{scope}[shift={({8+\i*42},69)}]
+      \filldraw[wallfill] (0,0) rectangle (4,20);
+      \draw[draw=ink,line width=.6pt] (4,10)--({10+\gap},10);
+      \filldraw[draw=vermillion,fill=palered,line width=.55pt] ({10+\gap},{8-\rot/10}) rectangle ({13+\gap},{12-\rot/10});
+      \begin{scope}[rotate around={\rot:(11.5+\gap,10)}]
+        \draw[draw=blue,line width=.6pt] ({13+\gap},10)--({17+\gap},10);
+      \end{scope}
+      \draw[draw=rules,line width=.4pt] (0,-2)--(24,-2);
+      \node[annotation,anchor=north] at (12,-3) {\name};
+    \end{scope}
+  }
+  \begin{axis}[pubaxis,
+      at={(6mm,20mm)},anchor=south west,width=90mm,height=48mm,
+      xmin=0,xmax=0.65,ymin=0,ymax=35,
+      xlabel={时间 $t$ / s},ylabel={法向力 $F_n$ / N},
+      title={阶段响应（参数化模型示意）},
+      legend style={at={(0.98,0.98)},anchor=north east}]
+    \addplot[color=vermillion,dashed] table[x=t,y=f1,col sep=comma] {data/contact_response.csv};
+    \addplot[color=orange] table[x=t,y=f2,col sep=comma] {data/contact_response.csv};
+    \addplot[color=green] table[x=t,y=f3,col sep=comma] {data/contact_response.csv};
+    \legend{刚性,单轴弹性,拟设计柔顺}
+  \end{axis}
+  \node[annotation,anchor=west,align=left,text width=64mm] at (107,54)
+    {\textbf{阶段判据}\\
+     接近：速度受控\\
+     首次接触：峰值受控、限位未触发\\
+     自适应：倾转与偏心收敛\\
+     稳定检测：稳态力与波动在窗口内\\
+     脱离：回程可靠、无残余振荡};
+  \node[annotation,anchor=west,align=left,text width=58mm] at (107,27)
+    {\textbf{统一评价量}\\
+     \(F_{n,\max}\), \(\bar F_n\), \(\sigma_F\)；\\
+     \(t_s\), \(\theta_e\), \(s_t\)；\\
+     slip / contact success.};
+\end{tikzpicture}
+\newpage
+
+% ------------------------------------------------------------
+% 9. Contact model
+% ------------------------------------------------------------
+\begin{tikzpicture}[figbase]
+  % model
+  \filldraw[draw=ink,fill=ink!80,line width=.65pt] (14,78) rectangle (42,86);
+  \node[font=\sffamily\bfseries\fontsize{8}{10}\selectfont,text=white] at (28,82) {$m$};
+  \draw[spring] (28,77)--(28,59);
+  \draw[draw=orange,line width=2pt] (33,77)--(33,59);
+  \node[annotation,anchor=west] at (35,69) {$c$};
+  \node[annotation,anchor=west] at (30,70) {$k$};
+  \filldraw[draw=blue,fill=paleblue,line width=.55pt] (19,53) rectangle (37,59);
+  \node[annotation] at (28,56) {检测头};
+  \filldraw[draw=lightgray,line width=.8pt] (6,44) rectangle (50,48);
+  \draw[dim] (28,49)--(28,53);
+  \node[annotation,anchor=west] at (30,50) {$x$};
+  \node[annotation,anchor=west] at (6,39) {壁面：$F_n\ge0$};
+  \node[mathlabel,anchor=west] at (7,32) {$m\ddot{x}+c\dot{x}+kx+F_c=F_{\mathrm{ext}}$};
+  \node[mathlabel,anchor=west] at (7,26) {$F_n=\max(0,kx+c\dot{x})$};
+  \node[mathlabel,anchor=west] at (7,20) {$\|F_t\|\leq\mu_s F_n$};
+  % friction cone
+  \begin{scope}[shift={(54,39)}]
+    \draw[draw=rules,line width=.45pt] (-14,0)--(14,0);
+    \draw[draw=rules,line width=.45pt] (0,-14)--(0,14);
+    \fill[orange!18] (0,0)--(-9,7.5)--(9,7.5)--cycle;
+    \draw[draw=orange,line width=.65pt] (0,0)--(-9,7.5);
+    \draw[draw=orange,line width=.65pt] (0,0)--(9,7.5);
+    \draw[strongarrow,draw=blue] (0,0)--(0,11);
+    \draw[strongarrow,draw=vermillion] (0,0)--(6,6.2);
+    \node[annotation,anchor=north] at (0,-1.2) {静摩擦锥};
+    \node[mathlabel,anchor=south] at (0,11.2) {$F_n$};
+    \node[mathlabel,anchor=west] at (6,6.4) {$F_t$};
+  \end{scope}
+  % note
+  \node[annotation,anchor=west,align=left,text width=50mm] at (72,48)
+    {模型适用条件：\\
+     壁面局部近似刚性；\\
+     接触头变形小于机构行程；\\
+     无人机姿态保持基本稳定；\\
+     摩擦与接触参数均有来源。};
+  \begin{axis}[pubaxis,
+      at={(87mm,15mm)},anchor=south west,width=76mm,height=72mm,
+      xmin=0,xmax=0.65,ymin=0,ymax=35,
+      xlabel={时间 $t$ / s},ylabel={法向力 $F_n$ / N},
+      title={降阶模型数值仿真},
+      legend pos=north east]
+    \addplot[color=vermillion,dashed,line width=1pt] table[x=t,y=f1,col sep=comma] {data/contact_response.csv};
+    \addplot[color=orange,line width=1pt] table[x=t,y=f2,col sep=comma] {data/contact_response.csv};
+    \addplot[color=green,line width=1.2pt] table[x=t,y=f3,col sep=comma] {data/contact_response.csv};
+    \legend{刚性,单轴弹性,拟设计柔顺}
+  \end{axis}
+\end{tikzpicture}
+\newpage
+
+% ------------------------------------------------------------
+% 10. Stiffness design space
+% ------------------------------------------------------------
+\begin{tikzpicture}[figbase]
+  \begin{axis}[pubaxis,
+      at={(4mm,10mm)},anchor=south west,width=77mm,height=79mm,
+      xmin=10,xmax=80,ymin=0,ymax=5000,
+      xlabel={支撑角 $\alpha$ / $^\circ$},
+      ylabel={等效刚度 / (N\,m$^{-1}$)},
+      title={三倾斜支撑的线性刚度量级},
+      legend pos=north east]
+    \addplot[color=blue,domain=10:80,samples=160] {3*1500*(cos(x)^2)};
+    \addplot[color=vermillion,dashed,domain=10:80,samples=160] {1.5*1500*(sin(x)^2)};
+    \legend{$k_n$, $k_t$}
+  \end{axis}
+  % diagram right: feasible design quadrant
+  \begin{scope}[shift={(90,15)}]
+    \draw[draw=ink,line width=.55pt] (0,0)--(70,0) node[below,mathlabel] {$k_n$};
+    \draw[draw=ink,line width=.55pt] (0,0)--(0,68) node[above,mathlabel] {$k_t$};
+    \fill[paleblue] (18,32) rectangle (62,62);
+    \draw[draw=blue,dashed,line width=.65pt] (18,32) rectangle (62,62);
+    \node[annotation,text=blue,align=center] at (40,47) {候选设计域\\$k_t/k_n$ 可调\\避免过软滑移};
+    \draw[draw=vermillion,line width=.65pt] (0,0) -- (60,60);
+    \node[annotation,text=vermillion,anchor=west] at (38,25) {$k_t=k_n$};
+    \draw[draw=green,line width=.65pt] (0,0) -- (70,35);
+    \node[annotation,text=green,anchor=west] at (38,11) {复合机构可调区};
+    \filldraw[draw=ink,fill=ink] (40,48) circle[radius=1.2mm];
+  \end{scope}
+  \node[annotation,anchor=west,align=left,text width=70mm] at (91,91)
+    {\textbf{参数含义}\\
+     法向：弹簧刚度、预紧、阻尼\\
+     横向：导向/柔性叶片刚度与间隙\\
+     倾转：球铰中心、角域与限位\\
+     \textbf{不能}用单一支撑角同时定义全部方向。};
+\end{tikzpicture}
+\newpage
+
+% ------------------------------------------------------------
+% 11. Measurement chain
+% ------------------------------------------------------------
+\begin{tikzpicture}[figbase]
+  % hardware
+  \filldraw[wallfill] (4,45) rectangle (12,86); \node[rotate=90] at (8,66) {壁面};
+  \filldraw[draw=vermillion,fill=palered,line width=.65pt] (12,60) rectangle (18,73);
+  \filldraw[draw=orange,fill=paleorange,line width=.55pt] (18,62) rectangle (23,72);
+  \node[annotation,text=orange] at (20.5,75) {F/T};
+  \filldraw[draw=blue,fill=paleblue,line width=.65pt] (23,58) rectangle (40,75);
+  \node[annotation] at (31.5,66.5) {浮台 / 检测头};
+  \draw[draw=ink,line width=.7pt] (40,66.5)--(48,66.5);
+  \filldraw[draw=green,fill=palegreen,line width=.55pt] (48,59) rectangle (61,74);
+  \node[annotation,align=center] at (54.5,66.5) {可调\\平移台};
+  \draw[draw=purple,line width=.8pt] (34,77)--(44,91);
+  \node[annotation,text=purple,anchor=west] at (46,89) {IMU / 视觉标记};
+  % chain
+  \node[dbox,text width=25mm] (daq) at (76,78) {DAQ\\同步采集};
+  \node[dbox,text width=25mm] (pre) at (111,78) {预处理\\滤波/对齐};
+  \node[dbox,text width=25mm] (met) at (146,78) {指标计算\\窗口统计};
+  \node[dbox,text width=25mm,fill=green!5] (store) at (146,55) {数据归档\\原始+脚本};
+  \node[annotation,anchor=north,align=center,text width=44mm] at (76,72)
+    {力：$\geq$1 kHz\\位移：200--500 Hz\\IMU：$\geq$100 Hz\\共用触发/时间戳};
+  \node[annotation,anchor=south,align=center,text width=52mm] at (111,84)
+    {有线优先；无线回传只传结果\\带宽与时延单独测试};
+  \draw[arrow] (61,70)--(73,78);
+  \draw[arrow] (88,78)--(98.5,78);
+  \draw[arrow] (123.5,78)--(133.5,78);
+  \draw[arrow] (146,68)--(146,63);
+  % metrics list
+  \node[annotation,anchor=west,align=left,text width=160mm] at (8,41)
+    {\(\displaystyle F_{n,\max}\)：接触力时程的最大值；\quad
+     \(\bar F_n\)：稳定窗口平均值；\quad
+     \(\sigma_F/\bar F_n\)：波动系数；\quad
+     \(t_s\)：进入容差带并保持的时间。};
+  \node[annotation,anchor=west,align=left,text width=160mm] at (8,32)
+    {\(\theta_e\)：检测头相对局部壁面法线的倾角；\quad
+     \(s_t\)：切向位移；\quad
+     slip：是否超过摩擦锥并发生持续滑移；\quad
+     \(P_s\)：重复试验接触成功率。};
+  \draw[draw=rules,line width=.45pt] (8,26)--(168,26);
+  \node[annotation,anchor=west,align=left,text width=160mm] at (8,20)
+    {采样率、量程和通信方式在检测头确定后冻结；力、位移与姿态必须共享触发或硬件时间戳。};
+\end{tikzpicture}
+\newpage
+
+% ------------------------------------------------------------
+% 12. Experimental platform
+% ------------------------------------------------------------
+\begin{tikzpicture}[figbase]
+  % bench
+  \filldraw[draw=rules,fill=lightgray!75,line width=.65pt] (5,15) rectangle (165,22);
+  \filldraw[draw=ink,fill=white,line width=.6pt] (18,24) rectangle (76,31);
+  \node[annotation] at (47,27.5) {可调速平移台};
+  \filldraw[draw=blue,fill=paleblue,line width=.65pt] (38,34) rectangle (56,48);
+  \node[annotation,align=center] at (47,41) {被测\\末端};
+  \foreach \x in {50,53} \draw[draw=purple,line width=.9pt] (\x,35)--(\x,47);
+  \filldraw[draw=vermillion,fill=palered,line width=.55pt] (56,39) rectangle (62,44);
+  \node[annotation,text=vermillion,anchor=south] at (59,44.5) {检测头};
+  \filldraw[draw=orange,fill=paleorange,line width=.55pt] (62,38) rectangle (67,45);
+  \node[annotation,text=orange,anchor=north] at (64.5,37.7) {力传感器};
+  % wall modules
+  \filldraw[draw=ink,fill=lightgray,line width=.65pt] (67,28) rectangle (73,72);
+  \filldraw[draw=ink,fill=white,line width=.55pt] (73,28) rectangle (112,72);
+  \node[annotation,align=center] at (92.5,56) {可更换壁面模块\\[.8mm]平面 / 粗糙 / 倾斜\\局部曲率 / 修补面};
+  \draw[draw=blue,line width=.55pt] (73,32) arc[start angle=35,end angle=90,radius=16];
+  \node[annotation,text=blue] at (85,37) {$\theta$};
+  % sensors
+  \filldraw[draw=purple,fill=white,line width=.55pt] (46,55) rectangle (58,62);
+  \node[annotation] at (52,58.5) {IMU/视觉};
+  \filldraw[draw=green,fill=palegreen,line width=.55pt] (125,62) rectangle (158,77);
+  \node[annotation,align=center] at (141.5,69.5) {DAQ / 工控机\\同步记录};
+  \draw[dashedarrow] (67,45) to[out=20,in=180] (125,68);
+  \draw[dashedarrow] (58,58.5) to[out=0,in=180] (125,72);
+  % comparison table
+  \draw[draw=rules,line width=.45pt] (8,10)--(164,10);
+  \node[annotation,anchor=west,align=left,text width=154mm] at (8,5)
+    {\textbf{A组} 刚性末端 \hfill \textbf{B组} 单轴弹性末端 \hfill \textbf{C组} 多向被动柔顺末端\\
+     控制变量：接近速度、接触角、横向偏差、预紧/阻尼、壁面状态；每工况重复测量并保留原始数据。};
+\end{tikzpicture}
+\newpage
+
+% ------------------------------------------------------------
+% 13. Gantt chart
+% ------------------------------------------------------------
+\begin{tikzpicture}[figbase]
+  \foreach \m in {1,...,12} {
+    \draw[gridline] ({25+(\m-1)*11.5},72)--({25+(\m-1)*11.5},18);
+    \node[annotation,anchor=south] at ({25+(\m-.5)*11.5},72.3) {M\m};
+  }
+  \node[annotation,anchor=east,text=ink] at (23,65) {任务与专利调研};
+  \filldraw[draw=none,fill=blue] (25,62.5) rectangle (59.5,67.5);
+  \node[annotation,anchor=east,text=ink] at (23,58) {构型设计与冻结};
+  \filldraw[draw=none,fill=green] (36.5,55.5) rectangle (71,60.5);
+  \node[annotation,anchor=east,text=ink] at (23,51) {建模与仿真};
+  \filldraw[draw=none,fill=orange] (48,48.5) rectangle (94,53.5);
+  \node[annotation,anchor=east,text=ink] at (23,44) {样机加工装配};
+  \filldraw[draw=none,fill=red] (71,41.5) rectangle (105.5,46.5);
+  \node[annotation,anchor=east,text=ink] at (23,37) {台架实验与优化};
+  \filldraw[draw=none,fill=magenta] (82.5,34.5) rectangle (128.5,39.5);
+  \node[annotation,anchor=east,text=ink] at (23,{65-5*7}) {无人机集成验证};
+  \filldraw[draw=vermillion,fill=cyan!28,line width=.7pt,dash pattern=on 2pt off 1.5pt] ({25+7*11.5},{62.5-5*7}) rectangle ({25+10*11.5},{67.5-5*7});
+  \node[annotation,anchor=east,text=ink] at (23,{65-6*7}) {成果整理与结题};
+  \filldraw[draw=none,fill=graytext] ({25+8*11.5},{62.5-6*7}) rectangle ({25+12*11.5},{67.5-6*7});
+  \foreach \m/\lab in {4.5/{方案冻结},7.5/{样机完成},10.5/{实验闭环},12.5/{结题}} {
+    \node[diamond,draw=vermillion,fill=vermillion,aspect=2,inner sep=.8mm] at ({25+\m*11.5},13.5) {};
+    \node[annotation,rotate=25,anchor=south west] at ({25+\m*11.5+1},14.2) {\lab};
+  }
+  \draw[draw=ink,line width=.45pt] (25,18)--(163,18);
+  \node[annotation,anchor=west] at (25,11) {横轴：项目月份；菱形：阶段里程碑。};
+\end{tikzpicture}
+\newpage
+
+% ------------------------------------------------------------
+% 14. Budget
+% ------------------------------------------------------------
+\begin{tikzpicture}[figbase]
+  \node[annotation,anchor=east,text=ink] at (42,86) {样机加工与装配};
+  \filldraw[draw=none,fill=green,fill opacity=.85] (45,82) rectangle (154.09,88);
+  \node[annotation,anchor=west] at (156.09,85) {6000 元 (30\%)};
+  \node[annotation,anchor=east,text=ink] at (42,75) {弹簧/铰链/耗材};
+  \filldraw[draw=none,fill=orange,fill opacity=.85] (45,71) rectangle (126.82,77);
+  \node[annotation,anchor=west] at (128.82,74) {4500 元 (22.5\%)};
+  \node[annotation,anchor=east,text=ink] at (42,64) {传感与测试};
+  \filldraw[draw=none,fill=vermillion,fill opacity=.85] (45,60) rectangle (99.55,66);
+  \node[annotation,anchor=west] at (101.55,63) {3000 元 (15\%)};
+  \node[annotation,anchor=east,text=ink] at (42,53) {仿真资源};
+  \filldraw[draw=none,fill=blue,fill opacity=.85] (45,49) rectangle (81.36,55);
+  \node[annotation,anchor=west] at (83.36,52) {2000 元 (10\%)};
+  \node[annotation,anchor=east,text=ink] at (42,42) {查新与资料};
+  \filldraw[draw=none,fill=magenta,fill opacity=.85] (45,38) rectangle (72.27,44);
+  \node[annotation,anchor=west] at (74.27,41) {1500 元 (7.5\%)};
+  \node[annotation,anchor=east,text=ink] at (42,{86-5*11}) {打印与交流};
+  \filldraw[draw=none,fill=graytext,fill opacity=.85] (45,{82-5*11}) rectangle ({45+3000/55},{88-5*11});
+  \node[annotation,anchor=west] at ({47+3000/55},{85-5*11}) {3000 元 \quad (15\%)};
+  \draw[draw=ink,line width=.45pt] (45,17)--(158,17);
+  \node[annotation,anchor=west] at (45,11) {优先保障样机、标准件、测量与实验耗材；通用样件先行，专用传感器后置。};
+\end{tikzpicture}
+\newpage
+
+% ------------------------------------------------------------
+% 15. Risk matrix
+% ------------------------------------------------------------
+\begin{tikzpicture}[figbase]
+  \begin{scope}[shift={(12,15)}]
+    \fill[palegreen] (0,0) rectangle (135,90);
+    \fill[paleorange] (45,0) rectangle (90,90);
+    \fill[palered] (90,0) rectangle (135,90);
+    \draw[draw=ink,line width=.55pt] (0,0) rectangle (135,90);
+    \draw[draw=lightgray,line width=.35pt] (45,0)--(45,90);
+    \draw[draw=lightgray,line width=.35pt] (90,0)--(90,90);
+    \draw[draw=lightgray,line width=.35pt] (0,30)--(135,30);
+    \draw[draw=lightgray,line width=.35pt] (0,60)--(135,60);
+    \node[annotation,anchor=north] at (67.5,-2) {发生概率 $\rightarrow$};
+    \node[annotation,rotate=90,anchor=south] at (-5,45) {影响程度 $\rightarrow$};
+    \foreach \code/\p/\q in {R1/.68/.82,R2/.58/.76,R3/.52/.90,R4/.72/.56,R5/.46/.65,R6/.64/.48} {
+      \filldraw[draw=white,line width=.5pt,fill=ink] (135*\p,90*\q) circle[radius=2.0mm];
+      \node[font=\sffamily\bfseries\fontsize{5.7}{6.7}\selectfont,text=white] at (135*\p,90*\q) {\code};
+    }
+  \end{scope}
+  \node[annotation,anchor=west,align=left,text width=77mm] at (90,91)
+    {\textbf{R1} 力传感器/台架不足：租赁或先做位移与低速接触\\
+     \textbf{R2} 横向柔度过大：增大导向/叶片约束与机械限位\\
+     \textbf{R3} 专利结构重合：逐项比较权利要求并重构差异\\
+     \textbf{R4} 仿真参数不确定：参数区间与灵敏度分析\\
+     \textbf{R5} 加工累积误差：公差链与模块化预装\\
+     \textbf{R6} 检测头未定：标准化可替换接口与预留量程};
+\end{tikzpicture}
+\newpage
+
+% ------------------------------------------------------------
+% 16. Evidence chain
+% ------------------------------------------------------------
+\begin{tikzpicture}[figbase]
+  \node[dbox,text width=34mm,minimum height=25mm] (design) at (30,59) {\textbf{设计模型}\\三维构型\\关键尺寸\\零件/装配图};
+  \node[dbox,text width=34mm,minimum height=25mm] (theory) at (78,77) {\textbf{理论模型}\\J/K矩阵\\接触力与摩擦\\参数敏感性};
+  \node[dbox,text width=34mm,minimum height=25mm] (exp) at (126,59) {\textbf{实验证据}\\A/B/C三组\\原始数据\\误差分析};
+  \node[dbox,text width=34mm,minimum height=25mm,fill=green!5] (rule) at (78,28) {\textbf{设计准则}\\方向刚度配置\\限位与接口\\适用范围};
+  \draw[strongarrow] (design.east)--(61,68);
+  \draw[strongarrow] (61,68)--(theory.west);
+  \draw[strongarrow] (theory.east)--(95,68);
+  \draw[strongarrow] (95,68)--(exp.west);
+  \draw[strongarrow] (exp.south)--(126,45)--(95,40);
+  \draw[strongarrow] (95,40)--(rule.east);
+  \draw[strongarrow] (rule.west)--(61,40)--(61,52);
+  \draw[strongarrow] (61,52)--(design.south);
+  \filldraw[draw=ink,fill=white,line width=.6pt] (78,52) ellipse[x radius=15mm,y radius=8mm];
+  \node[annotation,align=center] at (78,52) {参数版本\\可追踪};
+  \node[annotation,anchor=west,align=left,text width=156mm] at (7,9)
+    {验收原则：结构参数、边界条件、仿真设置、原始数据和处理脚本成套归档；未完成验证的内容只能作为研究计划或后续工作。};
+\end{tikzpicture}
+
+\newpage
+% ------------------------------------------------------------
+% 17. Global working principle
+% ------------------------------------------------------------
+\begin{tikzpicture}[figbase]
+  % Physical system layer
+  \node[annotation,anchor=west,font=\sffamily\bfseries\fontsize{8}{9.5}\selectfont] at (2,108) {物理层};
+  \filldraw[wallfill] (4,18) rectangle (12,77);
+  \foreach \y in {22,29,...,74} \draw[draw=white,line width=.3pt] (4,\y)--(12,{\y+2});
+  \node[rotate=90] at (8,48) {桥梁壁面};
+  \filldraw[draw=vermillion,fill=palered,line width=.65pt] (12,40) rectangle (17,53);
+  \filldraw[draw=orange,fill=paleorange,line width=.55pt] (17,42) rectangle (22,51);
+  \filldraw[draw=blue,fill=paleblue,line width=.65pt] (22,37) rectangle (38,56);
+  \node[annotation,align=center] at (30,47) {浮动检测头\\与力传感器};
+  \draw[draw=ink,line width=.75pt] (38,47)--(53,47);
+  \filldraw[draw=ink,fill=white,line width=.7pt] (53,35) rectangle (74,60);
+  \node[annotation,align=center] at (63.5,51) {法向弹簧\\横向导向\\机械限位};
+  \filldraw[draw=ink,fill=ink!85,rounded corners=1.5mm] (52,72) rectangle (92,81);
+  \foreach \x in {48,58,86,96} \draw[draw=ink,line width=.5pt] (\x,77) ellipse[x radius=5mm,y radius=1.2mm];
+  \node[font=\sffamily\bfseries\fontsize{7}{8.2}\selectfont,text=white] at (72,76.7) {UAV};
+  \draw[draw=ink,line width=.75pt] (63.5,60)--(63.5,72);
+
+  % control/measurement layers
+  \node[annotation,anchor=west,font=\sffamily\bfseries\fontsize{8}{9.5}\selectfont] at (101,108) {信息层};
+  \node[box,text width=27mm] (ctrl) at (117,91) {接近与悬停控制\\\(x_b(t),\ \dot x_b(t)\)};
+  \node[box,text width=27mm] (obs) at (117,72) {IMU / 视觉 / 位移\\\(q_b,\ \theta_b\)};
+  \node[box,text width=27mm] (load) at (117,53) {接触测量\\\(F_n,F_t,x_p,\theta_p\)};
+  \node[box,text width=27mm] (eval) at (117,34) {指标计算\\峰値、波动、\(t_s\)、滑移};
+  \draw[arrow] (ctrl.south)--(obs.north);
+  \draw[arrow] (obs.south)--(load.north);
+  \draw[arrow] (load.south)--(eval.north);
+  \draw[dashedarrow] (104,77)--(96,77) node[midway,above,annotation] {机体状态};
+  \draw[dashedarrow] (104,47)--(74,47) node[midway,above,annotation] {\(F_n,F_t,x_p,\theta_p\)};
+  \draw[dashedarrow] (104,91)--(92,80) node[midway,above,annotation] {位姿指令};
+
+  % parameter layer
+  \node[annotation,anchor=west,font=\sffamily\bfseries\fontsize{8}{9.5}\selectfont] at (2,10) {设计参数};
+  \node[annotation,anchor=west,text width=153mm] at (24,9)
+    {\(\mathbf k_s,\ \alpha,\ c,\ x_0,\ \delta_m,\ \mathbf k_t,\ \theta_m,\ m_p\)：由材料、弹簧规格、导向约束、限位位置和检测头质量共同决定。};
+
+  % interaction equations at physics-measurement boundary
+  \node[mathlabel,anchor=west] at (80,24) {$g(\mathbf q)\geq 0,\quad F_n=\max(0,F_c(g,\dot g))$};
+  \node[mathlabel,anchor=west] at (80,17) {$\|F_t\|\leq \mu_sF_n,\quad \mathbf M\ddot{\mathbf q}+\mathbf C\dot{\mathbf q}+\mathbf G=\boldsymbol\tau+\mathbf J_c^T\mathbf F_c$};
+  \draw[draw=rules,line width=.4pt] (101,25)--(163,25);
+\end{tikzpicture}
+
+\newpage
+% ------------------------------------------------------------
+% 18. Detailed mechanical principle and free-body diagram
+% ------------------------------------------------------------
+\begin{tikzpicture}[figbase]
+  % datum and frame
+  \draw[draw=rules,line width=.4pt,dash pattern=on 2pt off 2pt] (52,7)--(52,101);
+  \filldraw[draw=ink,fill=lightgray!70,line width=.7pt] (22,90) rectangle (82,96);
+  \node[annotation] at (52,98.5) {上部承载板 / UAV接口};
+  \filldraw[draw=ink,fill=white,line width=.75pt] (28,55) rectangle (76,62);
+  \node[annotation] at (52,58.5) {下部浮动平台};
+  % spring supports (front projection, 3 angled supports)
+  \draw[spring] (31,89)--(38,62);
+  \draw[spring] (73,89)--(66,62);
+  \draw[spring] (52,89)--(52,65);
+  \foreach \p/\c in {(31,89)/blue,(73,89)/blue,(38,62)/blue,(66,62)/blue} {
+    \filldraw[draw=\c,fill=paleblue,line width=.4pt] \p circle[radius=1.25mm];
+  }
+  % lateral constraint / guide
+  \draw[draw=purple,line width=1.1pt] (45,62)--(45,89);
+  \draw[draw=purple,line width=1.1pt] (59,62)--(59,89);
+  \node[annotation,text=purple,anchor=west] at (61,76) {横向约束单元};
+  % central ball joint and probe
+  \filldraw[draw=ink,fill=ink,line width=.4pt] (52,52) circle[radius=3mm];
+  \draw[draw=ink,line width=.8pt] (52,49)--(52,34);
+  \filldraw[draw=vermillion,fill=palered,line width=.65pt] (42,24) rectangle (62,34);
+  \filldraw[draw=vermillion,fill=vermillion,line width=.4pt] (39,19) rectangle (65,24);
+  % force arrows and coordinate axes
+  \draw[strongarrow,draw=blue] (52,17)--(52,8) node[below,mathlabel] {$F_n$};
+  \draw[strongarrow,draw=orange] (64,17)--(76,17) node[right,mathlabel] {$F_t$};
+  \draw[strongarrow] (52,58)--(68,58) node[right,mathlabel] {$u_t$};
+  \draw[strongarrow] (52,58)--(52,42) node[below,mathlabel] {$u_n$};
+  \draw (59,58) arc[start angle=0,end angle=30,radius=7];
+  \node[annotation] at (62,62) {$\theta_p$};
+  % dimension / stroke limits
+  \draw[dim] (86,19)--(86,58);
+  \node[annotation,rotate=90] at (89,38.5) {有效行程 $\delta_m$};
+  % right derivation
+  \node[annotation,anchor=west,text width=79mm] at (96,91)
+    {\textbf{支撑点变形}\\
+     设第 \(i\) 个支撑上端位置为 \(\mathbf r_i\)，下端位移为 $\mathbf u$、小转角为 $\boldsymbol\theta$，则
+     \[
+       \delta_i = \mathbf s_i^{\mathsf T}
+       \left(\mathbf u+\boldsymbol\theta\times\mathbf r_i\right),
+       \qquad f_i=k_{s,i}\delta_i+c_{s,i}\dot\delta_i .
+     \]} ;
+  \node[annotation,anchor=west,text width=79mm] at (96,66)
+    {\textbf{等效刚度映射}\\
+     \[
+       \mathbf K_i=k_{s,i}\mathbf s_i\mathbf s_i^{\mathsf T},\qquad
+       \mathbf K=\sum_i\mathbf T_i^{\mathsf T}\mathbf K_i\mathbf T_i+\mathbf K_g,
+     \]
+     其中 $\mathbf T_i=[\mathbf I,\ -\mathbf S(\mathbf r_i)]$，$\mathbf K_g$ 为横向导向/柔性叶片贡献。} ;
+  \node[annotation,anchor=west,text width=79mm] at (96,40)
+    {\textbf{接触边界与稳定性}\\
+     \[
+       F_n=\max\!\left(0,k_c\delta^{q}+d_c\delta^{q}\dot\delta\right),
+       \quad
+       \|F_t\|\leq\mu_sF_n,
+     \]
+     \[
+       \omega_n=\sqrt{k_{\rm eq}/m_{\rm eq}},\qquad
+       \zeta=c_{\rm eq}/(2\sqrt{k_{\rm eq}m_{\rm eq}}).
+     \]} ;
+  \node[annotation,anchor=west,text width=79mm] at (96,16)
+    {\textbf{设计判据}\\
+     先满足 \(\max\delta<\delta_m\)、\(F_{n,\max}<F_{\rm allow}\)、\(\theta_p<\theta_m\)，再在接触力窗口内比较稳定时间和横向位移。};
+\end{tikzpicture}
+\end{document}

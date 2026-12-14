@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1120 792"><metadata>项目团队</metadata><rect width="1120" height="792" fill="white"/><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#426779"/></marker><marker id="arrowW" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#A35B27"/></marker></defs><g font-family="PingFang SC,Noto Sans CJK SC,sans-serif"><rect x="32" y="32" width="1056" height="728" rx="0" fill="white" stroke="#C6D5DD" stroke-width="1.2"/>
+<rect x="57" y="64" width="569" height="554" rx="0" fill="white" stroke="#C6D5DD" stroke-width="1.1"/>
+<rect x="57" y="64" width="569" height="49" rx="0" fill="#EAF3F8" stroke="none" stroke-width="1.6"/>
+<text x="75" y="96" font-size="20" fill="#183345" text-anchor="start" font-weight="650">壁面高度不同，各支足独立变形</text>
+<text x="75" y="138" font-size="15" fill="#53656E" text-anchor="start" font-weight="400">三支足在同一剖投影上展开示意</text>
+<polyline points="99,190 586,190" fill="none" stroke="#183345" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 82 538 Q 228 423 319 451 T 593 565" fill="none" stroke="#183345" stroke-width="4"/>
+<text x="563" y="580" font-size="16" fill="#183345" text-anchor="start" font-weight="400">曲面壁板</text>
+<polyline points="180,200 180,241" fill="none" stroke="#183345" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="161" y="242" width="38" height="112" rx="0" fill="#EAF3F8" stroke="#426779" stroke-width="1.6"/>
+<polyline points="180,251 189,262 171,272 189,282 171,292 189,302 171,312 189,322 180,341" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="180,354 180,468" fill="none" stroke="#183345" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="160" y="466" width="40" height="8" rx="0" fill="#EAF3F8" stroke="#183345" stroke-width="1.6"/>
+<text x="180" y="221" font-size="18" fill="#183345" text-anchor="middle" font-weight="650">P1</text>
+<text x="214" y="453" font-size="16" fill="#183345" text-anchor="start" font-weight="400">压缩</text>
+<polyline points="324,200 324,241" fill="none" stroke="#183345" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="305" y="242" width="38" height="112" rx="0" fill="#EAF3F8" stroke="#426779" stroke-width="1.6"/>
+<polyline points="324,251 333,262 315,272 333,282 315,292 333,302 315,312 333,322 324,341" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="324,354 324,448" fill="none" stroke="#183345" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="304" y="446" width="40" height="8" rx="0" fill="#EAF3F8" stroke="#183345" stroke-width="1.6"/>
+<text x="324" y="221" font-size="18" fill="#183345" text-anchor="middle" font-weight="650">P2</text>
+<text x="358" y="433" font-size="16" fill="#183345" text-anchor="start" font-weight="400">压缩</text>
+<polyline points="467,200 467,241" fill="none" stroke="#183345" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="448" y="242" width="38" height="112" rx="0" fill="#EAF3F8" stroke="#426779" stroke-width="1.6"/>
+<polyline points="467,251 476,262 458,272 476,282 458,292 476,302 458,312 476,322 467,341" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="467,354 467,478" fill="none" stroke="#183345" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="447" y="476" width="40" height="8" rx="0" fill="#EAF3F8" stroke="#183345" stroke-width="1.6"/>
+<text x="467" y="221" font-size="18" fill="#183345" text-anchor="middle" font-weight="650">P3</text>
+<text x="501" y="463" font-size="16" fill="#A35B27" text-anchor="start" font-weight="400">间隙</text>
+<polyline points="466,484 466,512" fill="none" stroke="#A35B27" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5" marker-end="url(#arrowW)"/>
+<rect x="649" y="64" width="414" height="554" rx="0" fill="white" stroke="#C6D5DD" stroke-width="1.1"/>
+<rect x="649" y="64" width="414" height="49" rx="0" fill="#EAF3F8" stroke="none" stroke-width="1.6"/>
+<text x="667" y="96" font-size="20" fill="#183345" text-anchor="start" font-weight="650">活动接触与空间柔度</text>
+<rect x="673" y="139" width="363" height="90" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="688" y="165" font-size="19" fill="#183345" text-anchor="start" font-weight="650">几何输入</text>
+<text x="688" y="189" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">局部高度偏差 gᵢ、足点位置 rᵢ</text>
+<rect x="673" y="244" width="363" height="90" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="688" y="270" font-size="19" fill="#183345" text-anchor="start" font-weight="650">相对压缩量</text>
+<text x="688" y="294" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">δᵢ = z + rᵢᵀψ − gᵢ</text>
+<polyline points="854.5,229 854.5,244" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="673" y="349" width="363" height="90" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="688" y="375" font-size="19" fill="#183345" text-anchor="start" font-weight="650">单边载荷</text>
+<text x="688" y="399" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">fᵢ = kᵢ max(δᵢ, 0)，离壁时为零</text>
+<polyline points="854.5,334 854.5,349" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="673" y="454" width="363" height="90" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="688" y="480" font-size="19" fill="#183345" text-anchor="start" font-weight="650">等效柔度</text>
+<text x="688" y="504" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">ΔX = CF，非对角项表示耦合</text>
+<polyline points="854.5,439 854.5,454" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="57" y="629" width="1006" height="53" rx="0" fill="#EAF3F8" stroke="none" stroke-width="1.6"/>
+<text x="73" y="651" font-size="17" fill="#183345" text-anchor="start" font-weight="650">可验证输出</text>
+<text x="73" y="672" font-size="15.2" fill="#183345" text-anchor="start" font-weight="400">分别核对活跃足数、合力与残余倾角，记录离壁和偏载工况。</text>
+<polyline points="53,694 1067,694" fill="none" stroke="#C6D5DD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="560" y="735" font-size="23" fill="#183345" text-anchor="middle" font-weight="650">图 2-3  变曲率壁面的单边接触与柔度耦合</text></g></svg>

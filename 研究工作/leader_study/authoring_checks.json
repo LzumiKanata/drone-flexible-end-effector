@@ -1,0 +1,37 @@
+{
+  "documents": [
+    {
+      "file": "01_系统学习讲义.docx",
+      "paragraphs": 209,
+      "tables": 8,
+      "links": 29
+    },
+    {
+      "file": "02_六个半小时学习与答辩训练.docx",
+      "paragraphs": 103,
+      "tables": 1,
+      "links": 0
+    },
+    {
+      "file": "03_会前速查.docx",
+      "paragraphs": 33,
+      "tables": 0,
+      "links": 0
+    }
+  ],
+  "teaching_calculations": {
+    "3kg_tilt_deg": 9.642179499854102,
+    "3kg_thrust_N": 29.851715193603198,
+    "1.5kg_tilt_deg": 18.7672128194983,
+    "1.5kg_thrust_N": 15.54127488335497,
+    "hover_vi_m_s": 5.166611805721464,
+    "hover_ideal_P_W": 152.0533854423827,
+    "fn_Hz": 8.388202017414507,
+    "zeta": 0.10540925533894598,
+    "ideal_compression_mm": 3.794733192202055,
+    "UT_tof_us": 3.389830508474576,
+    "UT_timing_error_mm": 0.059000000000000004,
+    "image_motion_px": 1.3089969389957472,
+    "ring_gap_mm": 0.32314676307891466
+  }
+}

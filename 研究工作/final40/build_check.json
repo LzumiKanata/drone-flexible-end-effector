@@ -1,0 +1,13 @@
+{
+  "source_sha256": "01ec643f070fb659e0fdae226fd29b756739c5a60b7e404bdc0058dab5985763",
+  "topics": 33,
+  "rows": 20,
+  "figures": 18,
+  "personnel_preserved": true,
+  "geometry_preserved": true,
+  "changed_parts": [
+    "[Content_Types].xml",
+    "word/_rels/document.xml.rels",
+    "word/document.xml"
+  ]
+}

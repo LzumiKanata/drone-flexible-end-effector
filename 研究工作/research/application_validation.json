@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "sha256": "0be6b4b2cc1196e935e21c2325a470e9b063785ef12ec35aa0340d3ba0bdf777",
+  "xml_parsed": true,
+  "relationships_resolve": true,
+  "all_media_nonempty": true,
+  "new_images": 7,
+  "original_main_rows": 27,
+  "python_docx_opens": true,
+  "native_equations": 31,
+  "note": "Validation is package consistency, not full schema validation. Original directory entries are retained; they are not images."
+}

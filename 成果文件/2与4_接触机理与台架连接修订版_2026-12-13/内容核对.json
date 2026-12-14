@@ -1,0 +1,25 @@
+{
+  "2": {
+    "source_sha256": "d42646fc4b82d11daf26f339aef88213241d5f800e794f84d8867dd02148cb92",
+    "original_blocks_preserved": 46,
+    "figures": [
+      "2-1",
+      "2-2",
+      "2-3",
+      "2-4",
+      "2-5"
+    ]
+  },
+  "4": {
+    "source_sha256": "62cb715de4643e369adf42e33146fa278bd17a8827502a88da6e6237e6665140",
+    "original_blocks_preserved": 50,
+    "figures": [
+      "4-2",
+      "4-3",
+      "4-4",
+      "4-5",
+      "4-6",
+      "4-7"
+    ]
+  }
+}

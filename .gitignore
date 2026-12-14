@@ -1,0 +1,59 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+!/无人机柔性末端_工程图与流程图_可编辑源稿.key
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Node / frontend
+node_modules/
+dist/
+build/
+.next/
+
+# Generated caches and temporary files
+.cache/
+tmp/
+temp/
+logs/
+*.log
+
+# Large generated artifacts: keep curated deliverables in artifacts/ or releases/
+artifacts/raw/
+artifacts/cache/
+*.bag
+*.db3
+*.sqlite
+*.sqlite3
+
+# Keep placeholders so the intended directories are visible
+!artifacts/README.md
+!data/README.md
+
+# 本机迁移工具、依赖和字体
+/work/
+**/python_deps/
+**/deps/
+**/mplconfig/
+*.dmg
+*.ttc
+*.ttf
+*.otf

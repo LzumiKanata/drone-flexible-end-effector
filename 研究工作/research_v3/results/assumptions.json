@@ -1,0 +1,35 @@
+{
+  "base_k": 2500.0,
+  "base_c": 80.0,
+  "stop_k": 150000.0,
+  "stroke": 0.012,
+  "pad_radius": 0.02,
+  "pivot_height": 0.013,
+  "pad_k": 6000.0,
+  "pad_c": 2.0,
+  "probe_contact_k": 30000.0,
+  "probe_contact_c": 4.0,
+  "probe_c": 0.35,
+  "probe_stroke": 0.005,
+  "tilt_k": 0.06,
+  "tilt_c": 0.003,
+  "lateral_c": 2.0,
+  "guide_friction": 0.1,
+  "mu_foot": 0.35,
+  "mu_probe": 0.1,
+  "veps": 0.0002,
+  "disturbance": 0.6,
+  "drift_allow": 0.002,
+  "error_allow": 0.003,
+  "kt_tol": 0.1,
+  "probe_window": [
+    0.8,
+    1.2
+  ],
+  "total_window": [
+    3.0,
+    8.0
+  ],
+  "peak_limit": 20.0,
+  "seed": 20261206
+}

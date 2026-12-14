@@ -1,0 +1,16 @@
+{
+  "official_file_sha256": "e7ccd422cf7825b61ad8270a98d8fbbbc12aced102cc6a20ed17ee66b816c360",
+  "source_solids": 244,
+  "probe_solids": 84,
+  "rail_center_offsets_mm": [
+    -30.0,
+    30.0
+  ],
+  "rail_elevation_mm": -13.0,
+  "mount_on_rail_x_mm": -77.0,
+  "rotor_diameter_for_illustration_mm": 254,
+  "level_axis_nominal_rotor_to_probe_plane_mm": 78.65,
+  "probe_protrusion_mm": 2.5219986018569784,
+  "vehicle_parts_retained_in_STEP": 244,
+  "drawing_note": "Official fuselage, propulsion mounts and motors; rotor illustration approximates the 1045 blade planform."
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "retraction_mm": 0.0,
+    "cam_angle_deg": 0.0,
+    "cam_roller_gap_mm": 2.4951397996159034e-14,
+    "overlaps": []
+  },
+  {
+    "retraction_mm": 0.5,
+    "cam_angle_deg": 12.881421263341233,
+    "cam_roller_gap_mm": 9.947598300641403e-14,
+    "overlaps": []
+  },
+  {
+    "retraction_mm": 1.0,
+    "cam_angle_deg": 23.032789001311823,
+    "cam_roller_gap_mm": 9.99710215474932e-14,
+    "overlaps": []
+  },
+  {
+    "retraction_mm": 1.5,
+    "cam_angle_deg": 31.724084859890127,
+    "cam_roller_gap_mm": 1.6653345369377348e-16,
+    "overlaps": []
+  },
+  {
+    "retraction_mm": 2.0,
+    "cam_angle_deg": 39.47262109475696,
+    "cam_roller_gap_mm": 5.551115123125783e-17,
+    "overlaps": []
+  },
+  {
+    "retraction_mm": 2.5,
+    "cam_angle_deg": 46.54965177797827,
+    "cam_roller_gap_mm": 1.1971169925493534e-13,
+    "overlaps": []
+  },
+  {
+    "retraction_mm": 3.0,
+    "cam_angle_deg": 53.118271664004524,
+    "cam_roller_gap_mm": 2.7755575615628914e-15,
+    "overlaps": []
+  },
+  {
+    "retraction_mm": 3.5,
+    "cam_angle_deg": 59.28550702611215,
+    "cam_roller_gap_mm": 3.552713678800501e-15,
+    "overlaps": []
+  },
+  {
+    "retraction_mm": 4.0,
+    "cam_angle_deg": 65.12601942519242,
+    "cam_roller_gap_mm": 2.1103724819581652e-13,
+    "overlaps": []
+  }
+]

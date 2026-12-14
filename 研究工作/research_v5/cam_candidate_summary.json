@@ -1,0 +1,39 @@
+{
+  "previous": {
+    "law": "previous",
+    "base_radius_mm": 8,
+    "torsion_k_Nm_rad": 0.004,
+    "initial_angle_rad": 0.5,
+    "preload_N": 0.0,
+    "slope_N_m": 20.0,
+    "max_pressure_0_4_deg": 90.0,
+    "min_curvature_radius_0_4_mm": 0.06345177664974619,
+    "min_offset_factor_R1p5_0_4": -22.64,
+    "force_min_0_4_N": 0.0,
+    "force_max_0_4_N": 1.0599999999999752,
+    "rotation_0_4_deg": 56.43372820945736,
+    "geometric_candidate_pass": false
+  },
+  "screened": 162,
+  "geometric_pass": 162,
+  "candidate": {
+    "law": "preloaded_low_slope",
+    "base_radius_mm": 8.0,
+    "torsion_k_Nm_rad": 0.002,
+    "initial_angle_rad": 0.6,
+    "preload_N": 0.85,
+    "slope_N_m": 20.0,
+    "max_pressure_0_4_deg": 19.53573371905402,
+    "min_curvature_radius_0_4_mm": 10.797067746406535,
+    "min_offset_factor_R1p5_0_4": 0.8610733918475941,
+    "force_min_0_4_N": 0.85,
+    "force_max_0_4_N": 0.9299999999999999,
+    "rotation_0_4_deg": 79.06238812794598,
+    "geometric_candidate_pass": true
+  },
+  "limitations": [
+    "Preload requires a retained extension stop and a redefined free equilibrium",
+    "Local curvature and pressure only: global self intersections, bearing, spring geometry and assembly remain unchecked",
+    "No dynamic advantage is claimed from this geometric screening"
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "pose": "home",
+    "overlaps": []
+  },
+  {
+    "pose": "normal_limit",
+    "overlaps": []
+  },
+  {
+    "pose": "x_limit",
+    "overlaps": []
+  },
+  {
+    "pose": "y_limit",
+    "overlaps": []
+  },
+  {
+    "pose": "tilt_x+",
+    "overlaps": []
+  },
+  {
+    "pose": "tilt_x-",
+    "overlaps": []
+  },
+  {
+    "pose": "tilt_y+",
+    "overlaps": []
+  },
+  {
+    "pose": "tilt_y-",
+    "overlaps": []
+  },
+  {
+    "pose": "combined",
+    "overlaps": []
+  }
+]

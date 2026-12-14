@@ -1,0 +1,224 @@
+{
+  "move": [
+    {
+      "source": "outputs/国家级大创申报书_原创性强化优化稿.docx",
+      "target": "work/file_cleanup/历史文本/申报书_历史研究稿.docx",
+      "sha256": "2a7694cdcf881222b5037e88e3c30cf00360f75994cf089f8d7ff523c3027870"
+    },
+    {
+      "source": "outputs/创新项目申报表_原创研究与模型优化版.docx",
+      "target": "outputs/01_申报书/申报表_待修订.docx",
+      "sha256": "0be6b4b2cc1196e935e21c2325a470e9b063785ef12ec35aa0340d3ba0bdf777"
+    },
+    {
+      "source": "outputs/申报书原创性审查与优化说明.md",
+      "target": "outputs/04_研究记录/申报书原创性审查与优化说明.md",
+      "sha256": "debe205628f98c94bf0a4c101d21590432faa17292c11f993fa02925c4c0cb5a"
+    },
+    {
+      "source": "outputs/原创研究与模型验证说明.md",
+      "target": "outputs/04_研究记录/原创研究与模型验证说明.md",
+      "sha256": "f533ee98d4978aff65fcc6ad91e8e31dfa82ba946ec62894c8e2d06846e7a475"
+    },
+    {
+      "source": "outputs/项目全量理解与版本梳理.md",
+      "target": "outputs/04_研究记录/项目全量理解与版本梳理.md",
+      "sha256": "a2c6875dd66dd25a167d62a1402f5c4e5e4603ac19794df84966049e3a637b73"
+    },
+    {
+      "source": "outputs/全量文件索引.csv",
+      "target": "outputs/04_研究记录/原始资料索引_历史.csv",
+      "sha256": "3464212a173f3e999ba44285d66880e25ba6630647309ceb7c4eae19e72ea161"
+    },
+    {
+      "source": "outputs/原创研究_图表与三维模型源文件.zip",
+      "target": "outputs/03_研究源文件/前期研究源文件.zip",
+      "sha256": "d54f8f986fea735bdeac03af3922e8d5b60cabdd6a381703d8e419f9b10e737e"
+    },
+    {
+      "source": "outputs/机械与研究图版/峰值力分位数.csv",
+      "target": "outputs/02_研究数据/峰值力分位数.csv",
+      "sha256": "25d70d6dd620cf175278aa87c310ea064a9f08b6a40014356ea2022d91537e34"
+    },
+    {
+      "source": "outputs/机械与研究图版/图注与来源.md",
+      "target": "outputs/04_研究记录/图注与来源.md",
+      "sha256": "43cd6b87343d7f4c5cd4cc2575fcd622e3bf3f297c9b207fc29b51e35f264684"
+    },
+    {
+      "source": "outputs/机械与研究图版/探头力统计复核.numbers",
+      "target": "outputs/02_研究数据/探头力统计复核.numbers",
+      "sha256": "89c53b738c3b18bffd428e79d674344b99da4f2c700ad54649a1777c7b45b2a0"
+    },
+    {
+      "source": "outputs/机械与研究图版/01_稳定接触力.vsz",
+      "target": "outputs/03_研究源文件/历史图表工程/01_稳定接触力.vsz",
+      "sha256": "6bc3850680a9969627246ce3bc9d4956f83fead80e014bbacec6e14de2fb1523"
+    },
+    {
+      "source": "outputs/机械与研究图版/稳定力分位数.csv",
+      "target": "outputs/02_研究数据/稳定力分位数.csv",
+      "sha256": "db049fe13be20b1db8e5ec2dd24e796c9e300f9c248c6d8889bc2f9a03e2b945"
+    },
+    {
+      "source": "outputs/机械与研究图版/03_突出量敏感性.vsz",
+      "target": "outputs/03_研究源文件/历史图表工程/03_突出量敏感性.vsz",
+      "sha256": "42ee75faacb65c496012b74ed263f3cb9a9abe895da81f892964450f713f07a8"
+    },
+    {
+      "source": "outputs/机械与研究图版/02_瞬态峰值.vsz",
+      "target": "outputs/03_研究源文件/历史图表工程/02_瞬态峰值.vsz",
+      "sha256": "6b5d27c31a6fc874f591945e9c02504cc5e144b82a59729ece60cb3af718cdc7"
+    },
+    {
+      "source": "outputs/机械与研究图版/配对仿真输入.csv",
+      "target": "outputs/02_研究数据/配对仿真输入.csv",
+      "sha256": "01a3dd6cd4ed64dccaacaaea67cff33071d1522c664b40268930e5bc47a7beb2"
+    },
+    {
+      "source": "outputs/模型图表规划/四组配对工况.csv",
+      "target": "outputs/02_研究数据/四组配对工况.csv",
+      "sha256": "9790346c05651a2957f07d664fa69a7e036f031de384b26327c00561a686c507"
+    }
+  ],
+  "delete": [
+    {
+      "path": "outputs/机械与研究图版/探头力研究_三张审阅图.pdf",
+      "reason": "已退回的旧数据图及重复导出",
+      "bytes": 107254,
+      "sha256": "0077581c4fbf2e2a5a35166aeaa6b30c8856ca23520362110d63aaf443a89898"
+    },
+    {
+      "path": "outputs/机械与研究图版/Veusz原生工程与统计数据.zip",
+      "reason": "压缩包内文件已逐项核对，保留的工程和数据另行归类",
+      "bytes": 547373,
+      "sha256": "8dc229719e09ee38f393fcf9ab919f9971ea3e02a0dc323126f221836bf4b53e"
+    },
+    {
+      "path": "outputs/机械与研究图版/01_稳定接触力.svg",
+      "reason": "已退回的旧数据图及重复导出",
+      "bytes": 59358,
+      "sha256": "4549e5625b97ea7fc37a8618206a47f08f3fcb0959714ae7364d23b49807254c"
+    },
+    {
+      "path": "outputs/机械与研究图版/03_突出量敏感性.svg",
+      "reason": "已退回的旧数据图及重复导出",
+      "bytes": 54352,
+      "sha256": "c1b4a47b82a634139f0c945e446e70a4c1889295b70d7326f55228d447d66bd7"
+    },
+    {
+      "path": "outputs/机械与研究图版/02_瞬态峰值.svg",
+      "reason": "已退回的旧数据图及重复导出",
+      "bytes": 55239,
+      "sha256": "3a5f9093f7e3925549733a727a0fbdffcb0086305fcadf23c6c1c322a8092354"
+    },
+    {
+      "path": "outputs/机械与研究图版/01_稳定接触力.pdf",
+      "reason": "已退回的旧数据图及重复导出",
+      "bytes": 39170,
+      "sha256": "8584ce4abf6a63aff2e495b3c1af67c91eeceb3a17d332528b6c082ec7b8651a"
+    },
+    {
+      "path": "outputs/机械与研究图版/02_瞬态峰值.png",
+      "reason": "已退回的旧数据图及重复导出",
+      "bytes": 47343,
+      "sha256": "ba83d5cdd7a5b75f9562a19ab90f789e9b8c65c55551459e3ac4d3011a52d90e"
+    },
+    {
+      "path": "outputs/机械与研究图版/03_突出量敏感性.png",
+      "reason": "已退回的旧数据图及重复导出",
+      "bytes": 31784,
+      "sha256": "3609a4c20bec7a83135f4719516c17b10b4c635a3e45ab1abe0a1cd01971d2bb"
+    },
+    {
+      "path": "outputs/机械与研究图版/02_瞬态峰值.pdf",
+      "reason": "已退回的旧数据图及重复导出",
+      "bytes": 37329,
+      "sha256": "026df4a4ad081ff36ccc39bb421f5046b23c6086bf413bf3c69618c89db71a44"
+    },
+    {
+      "path": "outputs/机械与研究图版/03_突出量敏感性.pdf",
+      "reason": "已退回的旧数据图及重复导出",
+      "bytes": 32565,
+      "sha256": "47882cbfecf351eca95f91b7f066a48d4c4c765ace55d5594fe6ed46e9c91eb8"
+    },
+    {
+      "path": "outputs/机械与研究图版/01_稳定接触力.png",
+      "reason": "已退回的旧数据图及重复导出",
+      "bytes": 44348,
+      "sha256": "a8336241a9a9d6540ad82dff8773776170f7f2251a79a4429a0af7a28a77e780"
+    },
+    {
+      "path": "outputs/模型图表规划/力律与突出量配对研究.svg",
+      "reason": "已退回的旧规划图及重复导出",
+      "bytes": 114504,
+      "sha256": "6a575ec861766e9e452d2d709594c7436d96cd3c415f84324b0bc7caeb1013dc"
+    },
+    {
+      "path": "outputs/模型图表规划/探头芯轴向工程剖面.png",
+      "reason": "已退回的旧规划图及重复导出",
+      "bytes": 193901,
+      "sha256": "9d9980ece4e74454b33db607faf1c2ec1c3623757aef6068422d72d60b5fd8cf"
+    },
+    {
+      "path": "outputs/模型图表规划/研究与验证流程.png",
+      "reason": "已退回的旧规划图及重复导出",
+      "bytes": 204569,
+      "sha256": "920e344acd523bd3a4ec92465a96b76277aa1f0f40b643f9202aee6ede4be97b"
+    },
+    {
+      "path": "outputs/模型图表规划/桥梁接触检测末端_模型与图表规划.pdf",
+      "reason": "已退回的旧规划图及重复导出",
+      "bytes": 383147,
+      "sha256": "b14f25e0ebaf93637ff41c0169f2ecaf787254379c34a856cde2c99b61010bc6"
+    },
+    {
+      "path": "outputs/模型图表规划/研究与验证流程.svg",
+      "reason": "已退回的旧规划图及重复导出",
+      "bytes": 9661,
+      "sha256": "c08843a100b2070ab2a2db5cb3e50d22c9a417448fbc621da4d19f96598397b6"
+    },
+    {
+      "path": "outputs/模型图表规划/规划样张与研究源文件.zip",
+      "reason": "压缩包的研究程序、数据与模型已逐项核对相同源文件，删除附带旧说明",
+      "bytes": 5898757,
+      "sha256": "b66055f587fe4baa312345338e96cb271c766c7c5826dfe144150f46eb3b2a87"
+    },
+    {
+      "path": "outputs/模型图表规划/探头芯轴向工程剖面.svg",
+      "reason": "已退回的旧规划图及重复导出",
+      "bytes": 34865,
+      "sha256": "fb6597e170fce38b43d8700c4320d9f80628ae33217156e914c65e5234cc8228"
+    },
+    {
+      "path": "outputs/模型图表规划/力律与突出量配对研究.png",
+      "reason": "已退回的旧规划图及重复导出",
+      "bytes": 363254,
+      "sha256": "a50d4e17be1860c548acc9b71bfe36705361eebf7d681facd6046e3e6ae8c522"
+    },
+    {
+      "path": "outputs/模型图表规划/总装与爆炸视图规划.png",
+      "reason": "已退回的旧规划图及重复导出",
+      "bytes": 441155,
+      "sha256": "f423c03aa6deeaaebfb1e6ab8c2885f7f94d00fb12c9f67035dd63fc359c3fc4"
+    },
+    {
+      "path": "outputs/模型图表规划/总装与爆炸视图规划.svg",
+      "reason": "已退回的旧规划图及重复导出",
+      "bytes": 198525,
+      "sha256": "aef3376d7b7e86ae5f673de7272c9b6d4d57d01ddcdde0f54a7bfe42f81ba19c"
+    },
+    {
+      "path": "outputs/三维模型_总装与爆炸图.png",
+      "reason": "已退回的旧预览图",
+      "bytes": 1084696,
+      "sha256": "d35b6c088af2f5ea2a3a372eb6fe615831b435aa09957953b3a01e278fa0f644"
+    },
+    {
+      "path": "outputs/.DS_Store",
+      "reason": "目录缓存",
+      "bytes": 6148,
+      "sha256": "210c6a165a1e4a9df6968826be55ad7631e1a683b0a049ce849daf1d80722643"
+    }
+  ]
+}

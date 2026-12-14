@@ -1,0 +1,31 @@
+
+### 第1页
+上部承载板 / UAV 接口
+下部浮动平台
+横向约束单元
+Fn
+Ft
+ut
+un
+θp
+有效行程 δm
+支撑点变形
+设第 i 个支撑上端位置为 ri，下端位移为 u、小转角为 θ，则
+δi = sTi (u + θ × ri) , f i = ks,iδi + cs,i ˙δi.
+等效刚度映射
+Ki = ks,isisTi, K = ∑
+i
+TTi KiTi + Kg,
+其中 Ti = [ I, −S(ri)]，Kg 为横向导向/柔性叶片贡献。
+接触边界与稳定性
+Fn = max
+(
+0, kcδq + dcδq ˙δ) , ∥Ft∥ ≤ µsFn,
+ωn =
+√
+keq/meq, ζ = ceq/(2
+√
+keqmeq).
+设计判据
+先满足 max δ < δ m、Fn,max < F allow、θp < θ m，再在接触力窗口内比较
+稳定时间和横向位移。

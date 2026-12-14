@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>总体实现路线图｜桥梁壁面接触检测</title>
+<style>
+:root{background:#ededed;color:#202020;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Noto Serif CJK SC",SimSun,"Songti SC",serif}
+main{max-width:1056px;padding:18px 24px 28px;margin:auto}
+.toolbar{display:flex;justify-content:flex-end;gap:8px;margin-bottom:12px}
+button{border:1px solid #777;border-radius:5px;background:#fff;color:#202020;padding:7px 13px;font:14px system-ui,sans-serif;cursor:pointer}
+button:hover{background:#f1f1f1}
+button:focus-visible{outline:2px solid #333;outline-offset:2px}
+figure{margin:0;background:#fff;padding:24px;border:1px solid #d4d4d4}
+svg{display:block;width:100%;height:auto}
+@page{size:A4 portrait;margin:14mm}
+@media(max-width:680px){main{padding:8px}figure{padding:8px}.toolbar{margin-bottom:8px}}
+@media print{:root{background:white}main{max-width:none;padding:0}figure{padding:0;border:0;break-inside:avoid}.toolbar{display:none}svg{print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<main>
+<div class="toolbar">
+<button type="button" id="save">下载矢量图</button>
+<button type="button" id="print">打印或另存 PDF</button>
+</div>
+<figure>
+<svg xmlns="http://www.w3.org/2000/svg" id="roadmap" lang="zh-CN" width="1152" height="1186" viewBox="0 0 1152 1186" role="img" aria-labelledby="diagram-title diagram-desc">
+<title id="diagram-title">无人机桥梁壁面检测被动柔顺末端总体实现路线图</title>
+<desc id="diagram-desc">纵向六个阶段展示研究总目标、研究问题和分目标、核心任务、台架对照、模型复核和预期成果。载荷分流、探头力律、样机与标定三条任务线共同支撑台架验证。若模型和实测有偏差，检查测量并重算，随后复测。</desc>
+<defs>
+ <marker id="direct" markerWidth="7" markerHeight="7" viewBox="0 0 10 10" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#333"/></marker>
+ <marker id="loop" markerWidth="7" markerHeight="7" viewBox="0 0 10 10" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#666"/></marker>
+</defs>
+<rect width="1152" height="1186" fill="#fff"/>
+<g font-family="Noto Serif CJK SC, SimSun, Songti SC, serif" fill="#202020">
+<text x="18" y="45" text-anchor="start" fill="#202020" font-size="37" font-weight="700">总体实现路线图</text>
+<text x="18" y="78" text-anchor="#515151" fill="#202020" font-size="23" font-weight="400">无人机桥梁壁面检测被动柔顺末端设计与稳定性研究</text>
+<path d="M18 94 h1068" stroke="#b3b3b3" stroke-width="1"/>
+<path d="M74.5 153 V1058" fill="none" stroke="#333" stroke-width="1.1" stroke-linejoin="round"/>
+<rect x="18" y="130" width="113" height="46" rx="4" fill="#ededed" stroke="#464646" stroke-width="1.45"/>
+<text x="74.5" y="161" text-anchor="middle" fill="#202020" font-size="22" font-weight="700">研究总目标</text>
+<path d="M131 153 H157" fill="none" stroke="#333" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#direct)"/>
+<rect x="18" y="242" width="113" height="46" rx="4" fill="#ededed" stroke="#464646" stroke-width="1.45"/>
+<text x="74.5" y="273" text-anchor="middle" fill="#202020" font-size="22" font-weight="700">意义与目标</text>
+<path d="M131 265 H157" fill="none" stroke="#333" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#direct)"/>
+<rect x="18" y="393" width="113" height="46" rx="4" fill="#ededed" stroke="#464646" stroke-width="1.45"/>
+<text x="74.5" y="424" text-anchor="middle" fill="#202020" font-size="22" font-weight="700">核心任务</text>
+<path d="M131 416 H146" fill="none" stroke="#333" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#direct)"/>
+<rect x="18" y="637" width="113" height="46" rx="4" fill="#ededed" stroke="#464646" stroke-width="1.45"/>
+<text x="74.5" y="668" text-anchor="middle" fill="#202020" font-size="22" font-weight="700">台架对照</text>
+<path d="M131 660 H157" fill="none" stroke="#333" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#direct)"/>
+<rect x="18" y="852" width="113" height="46" rx="4" fill="#ededed" stroke="#464646" stroke-width="1.45"/>
+<text x="74.5" y="883" text-anchor="middle" fill="#202020" font-size="22" font-weight="700">模型复核</text>
+<path d="M131 875 H157" fill="none" stroke="#333" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#direct)"/>
+<rect x="18" y="1004" width="113" height="46" rx="4" fill="#ededed" stroke="#464646" stroke-width="1.45"/>
+<text x="74.5" y="1035" text-anchor="middle" fill="#202020" font-size="22" font-weight="700">预期成果</text>
+<path d="M131 1027 H157" fill="none" stroke="#333" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#direct)"/>
+<rect x="162" y="115" width="924" height="77" rx="4" fill="#f4f4f4" stroke="#464646" stroke-width="1.5"/>
+<text x="624" y="146" text-anchor="middle" fill="#202020" font-size="29" font-weight="700">建立三足支撑与中心探头协同的被动柔顺末端</text>
+<text x="624" y="176" text-anchor="middle" fill="#515151" font-size="24" font-weight="400">用同工况台架对照划定稳定接触的适用范围</text>
+<path d="M624 192 V207" fill="none" stroke="#333" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M309.0 207 H939.0" fill="none" stroke="#333" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M309.0 207 V221" fill="none" stroke="#333" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#direct)"/>
+<path d="M624.0 207 V221" fill="none" stroke="#333" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#direct)"/>
+<path d="M939.0 207 V221" fill="none" stroke="#333" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#direct)"/>
+<circle cx="624" cy="207" r="3.1" fill="#333"/>
+<rect x="162" y="224" width="294" height="82" rx="4" fill="#fff" stroke="#464646" stroke-width="1.5"/>
+<text x="309.0" y="255" text-anchor="middle" fill="#515151" font-size="19" font-weight="400">意义｜明确支撑与探头加载关系</text>
+<path d="M176 268 h266" stroke="#b3b3b3" stroke-width="1"/>
+<text x="309.0" y="293" text-anchor="middle" fill="#202020" font-size="20" font-weight="700">目标一｜给出协同参数范围</text>
+<rect x="477" y="224" width="294" height="82" rx="4" fill="#fff" stroke="#464646" stroke-width="1.5"/>
+<text x="624.0" y="255" text-anchor="middle" fill="#515151" font-size="19" font-weight="400">意义｜明确装配与标定依据</text>
+<path d="M491 268 h266" stroke="#b3b3b3" stroke-width="1"/>
+<text x="624.0" y="293" text-anchor="middle" fill="#202020" font-size="20" font-weight="700">目标二｜形成可标定探头芯</text>
+<rect x="792" y="224" width="294" height="82" rx="4" fill="#fff" stroke="#464646" stroke-width="1.5"/>
+<text x="939.0" y="255" text-anchor="middle" fill="#515151" font-size="19" font-weight="400">意义｜划定受控接触范围</text>
+<path d="M806 268 h266" stroke="#b3b3b3" stroke-width="1"/>
+<text x="939.0" y="293" text-anchor="middle" fill="#202020" font-size="20" font-weight="700">目标三｜完成样机与台架对照</text>
+<rect x="148" y="327" width="954" height="280" rx="6" fill="#fafafa" stroke="#b1b1b1" stroke-width="1.3"/>
+<path d="M309.0 306 V348" fill="none" stroke="#333" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#direct)"/>
+<path d="M624.0 306 V348" fill="none" stroke="#333" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#direct)"/>
+<path d="M939.0 306 V348" fill="none" stroke="#333" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#direct)"/>
+<rect x="162" y="351" width="294" height="151" rx="4" fill="#fff" stroke="#464646" stroke-width="1.5"/>
+<rect x="163" y="352" width="292" height="43" fill="#e8e8e8"/>
+<text x="309.0" y="380" text-anchor="middle" fill="#202020" font-size="25" font-weight="700">任务一  载荷分流</text>
+<path d="M163 395 h292" stroke="#b3b3b3" stroke-width="1"/>
+<text x="309.0" y="425" text-anchor="middle" fill="#202020" font-size="22" font-weight="400">四接触建模与方向刚度选取</text>
+<text x="309.0" y="452" text-anchor="middle" fill="#202020" font-size="22" font-weight="400">核查足端卸载和抗滑余量</text>
+<path d="M175 466 h268" stroke="#b3b3b3" stroke-width="1"/>
+<text x="309.0" y="491" text-anchor="middle" fill="#515151" font-size="21" font-weight="700">输出载荷与抗滑判据</text>
+<rect x="477" y="351" width="294" height="151" rx="4" fill="#fff" stroke="#464646" stroke-width="1.5"/>
+<rect x="478" y="352" width="292" height="43" fill="#e8e8e8"/>
+<text x="624.0" y="380" text-anchor="middle" fill="#202020" font-size="25" font-weight="700">任务二  探头力律</text>
+<path d="M478 395 h292" stroke="#b3b3b3" stroke-width="1"/>
+<text x="624.0" y="425" text-anchor="middle" fill="#202020" font-size="22" font-weight="400">对比线性芯与近恒力芯</text>
+<text x="624.0" y="452" text-anchor="middle" fill="#202020" font-size="22" font-weight="400">校核容差、摩擦与初触峰值</text>
+<path d="M490 466 h268" stroke="#b3b3b3" stroke-width="1"/>
+<text x="624.0" y="491" text-anchor="middle" fill="#515151" font-size="21" font-weight="700">输出探头力窗与换芯工况</text>
+<rect x="792" y="351" width="294" height="151" rx="4" fill="#fff" stroke="#464646" stroke-width="1.5"/>
+<rect x="793" y="352" width="292" height="43" fill="#e8e8e8"/>
+<text x="939.0" y="380" text-anchor="middle" fill="#202020" font-size="25" font-weight="700">任务三  样机与标定</text>
+<path d="M793 395 h292" stroke="#b3b3b3" stroke-width="1"/>
+<text x="939.0" y="425" text-anchor="middle" fill="#202020" font-size="22" font-weight="400">装调柔顺末端与对照件</text>
+<text x="939.0" y="452" text-anchor="middle" fill="#202020" font-size="22" font-weight="400">标定总反力及探头力通道</text>
+<path d="M805 466 h268" stroke="#b3b3b3" stroke-width="1"/>
+<text x="939.0" y="491" text-anchor="middle" fill="#515151" font-size="21" font-weight="700">提供样机和标定值</text>
+<path d="M309.0 502 V522" fill="none" stroke="#333" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M624.0 502 V522" fill="none" stroke="#333" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M939.0 502 V522" fill="none" stroke="#333" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M309.0 522 H939.0" fill="none" stroke="#333" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="624" cy="522" r="3.1" fill="#333"/>
+<path d="M624 522 V545" fill="none" stroke="#333" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#direct)"/>
+<rect x="162" y="548" width="924" height="42" rx="4" fill="#f4f4f4" stroke="#464646" stroke-width="1.5"/>
+<text x="624" y="576" text-anchor="middle" fill="#202020" font-size="23" font-weight="700">汇总载荷判据、探头力窗与标定值，统一试验工况和判定口径</text>
+<path d="M624 590 V611 H309.0 V627" fill="none" stroke="#333" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#direct)"/>
+<rect x="162" y="630" width="294" height="72" rx="4" fill="#fff" stroke="#464646" stroke-width="1.5"/>
+<text x="309.0" y="660" text-anchor="middle" fill="#202020" font-size="25" font-weight="700">接近</text>
+<text x="309.0" y="688" text-anchor="middle" fill="#515151" font-size="21" font-weight="400">统一速度与初始倾角</text>
+<path d="M456 666 H474" fill="none" stroke="#333" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#direct)"/>
+<rect x="477" y="630" width="294" height="72" rx="4" fill="#fff" stroke="#464646" stroke-width="1.5"/>
+<text x="624.0" y="660" text-anchor="middle" fill="#202020" font-size="25" font-weight="700">初触</text>
+<text x="624.0" y="688" text-anchor="middle" fill="#515151" font-size="21" font-weight="400">记录峰值与接触建立</text>
+<path d="M771 666 H789" fill="none" stroke="#333" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#direct)"/>
+<rect x="792" y="630" width="294" height="72" rx="4" fill="#fff" stroke="#464646" stroke-width="1.5"/>
+<text x="939.0" y="660" text-anchor="middle" fill="#202020" font-size="25" font-weight="700">稳持</text>
+<text x="939.0" y="688" text-anchor="middle" fill="#515151" font-size="21" font-weight="400">核查稳定力、漂移与离壁</text>
+<path d="M939.0 702 V723" fill="none" stroke="#333" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#direct)"/>
+<rect x="162" y="726" width="924" height="74" rx="4" fill="#f4f4f4" stroke="#464646" stroke-width="1.5"/>
+<text x="624" y="756" text-anchor="middle" fill="#202020" font-size="27" font-weight="700">刚性、单轴弹性与复合柔顺末端同工况对照</text>
+<text x="624" y="784" text-anchor="middle" fill="#515151" font-size="22" font-weight="400">统一壁板、采集及判定口径，拟开展270次核心试验</text>
+<path d="M624 800 V820 H381 V834" fill="none" stroke="#333" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#direct)"/>
+<rect x="162" y="837" width="438" height="78" rx="4" fill="#f4f4f4" stroke="#464646" stroke-width="1.5"/>
+<text x="381" y="869" text-anchor="middle" fill="#202020" font-size="26" font-weight="700">比对试验与模型</text>
+<text x="381" y="897" text-anchor="middle" fill="#515151" font-size="22" font-weight="400">核对峰值、稳定力和足端状态</text>
+<text x="616" y="858" text-anchor="start" fill="#515151" font-size="19" font-weight="700">出现偏差</text>
+<path d="M600 879 H692" fill="none" stroke="#666" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#loop)"/>
+<rect x="696" y="837" width="390" height="78" rx="4" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="891" y="869" text-anchor="middle" fill="#202020" font-size="26" font-weight="700">修正参数并复测</text>
+<text x="891" y="897" text-anchor="middle" fill="#515151" font-size="22" font-weight="400">检查标定、同步及预紧</text>
+<path d="M1086 879 H1122 V570 H1091" fill="none" stroke="#666" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#loop)"/>
+<text transform="rotate(-90 1132 818)" x="1132" y="818" text-anchor="start" fill="#515151" font-size="19" font-weight="700">实测反馈：回填并更新判据</text>
+<path d="M381 915 V940 H624 V951" fill="none" stroke="#333" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#direct)"/>
+<rect x="162" y="954" width="924" height="38" rx="4" fill="#f4f4f4" stroke="#464646" stroke-width="1.5"/>
+<text x="624" y="980" text-anchor="middle" fill="#202020" font-size="24" font-weight="700">明确适用工况与失效边界</text>
+<path d="M624 992 V1003" fill="none" stroke="#333" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M309.0 1003 H939.0" fill="none" stroke="#333" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="624" cy="1003" r="3.1" fill="#333"/>
+<path d="M309.0 1003 V1014" fill="none" stroke="#333" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#direct)"/>
+<path d="M624.0 1003 V1014" fill="none" stroke="#333" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#direct)"/>
+<path d="M939.0 1003 V1014" fill="none" stroke="#333" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#direct)"/>
+<rect x="162" y="1017" width="294" height="77" rx="4" fill="#fff" stroke="#464646" stroke-width="1.5"/>
+<text x="309.0" y="1049" text-anchor="middle" fill="#202020" font-size="24" font-weight="700">设计方法</text>
+<text x="309.0" y="1078" text-anchor="middle" fill="#515151" font-size="21" font-weight="400">参数范围、力律与容差</text>
+<rect x="477" y="1017" width="294" height="77" rx="4" fill="#fff" stroke="#464646" stroke-width="1.5"/>
+<text x="624.0" y="1049" text-anchor="middle" fill="#202020" font-size="24" font-weight="700">样机与图纸</text>
+<text x="624.0" y="1078" text-anchor="middle" fill="#515151" font-size="21" font-weight="400">柔顺末端、对照件、接口</text>
+<rect x="792" y="1017" width="294" height="77" rx="4" fill="#fff" stroke="#464646" stroke-width="1.5"/>
+<text x="939.0" y="1049" text-anchor="middle" fill="#202020" font-size="24" font-weight="700">试验与报告</text>
+<text x="939.0" y="1078" text-anchor="middle" fill="#515151" font-size="21" font-weight="400">原始数据、失效记录及模型</text>
+<text x="162" y="1121" text-anchor="#515151" fill="#202020" font-size="21" font-weight="400">后续｜探头与平台接口明确后开展适配。</text>
+<path d="M18 1138 h1068" stroke="#b3b3b3" stroke-width="1"/>
+<text x="576" y="1168" text-anchor="middle" fill="#202020" font-size="22" font-weight="700">图2  总体实现路线图</text>
+</g></svg>
+</figure>
+</main>
+<script>
+const art = document.getElementById("roadmap");
+document.getElementById("print").addEventListener("click", () => window.print());
+document.getElementById("save").addEventListener("click", () => {
+  const markup = new XMLSerializer().serializeToString(art);
+  const location = URL.createObjectURL(new Blob([markup], {type:"image/svg+xml;charset=utf-8"}));
+  const link = document.createElement("a");
+  link.href = location;
+  link.download = "总体实现路线图.svg";
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(location), 1000);
+});
+</script>
+</body>
+</html>

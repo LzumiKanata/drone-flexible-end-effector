@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1120 792"><metadata>项目团队</metadata><rect width="1120" height="792" fill="white"/><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#426779"/></marker><marker id="arrowW" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#A35B27"/></marker></defs><g font-family="PingFang SC,Noto Sans CJK SC,sans-serif"><rect x="32" y="32" width="1056" height="728" rx="0" fill="white" stroke="#C6D5DD" stroke-width="1.2"/>
+<rect x="57" y="66" width="25" height="25" rx="3" fill="#183345" stroke="none" stroke-width="1.6"/>
+<text x="69.5" y="84" font-size="15" fill="white" text-anchor="middle" font-weight="650">a</text>
+<text x="93" y="85" font-size="20" fill="#183345" text-anchor="start" font-weight="650">传感器局部坐标转换</text>
+<rect x="593" y="66" width="25" height="25" rx="3" fill="#183345" stroke="none" stroke-width="1.6"/>
+<text x="605.5" y="84" font-size="15" fill="white" text-anchor="middle" font-weight="650">b</text>
+<text x="629" y="85" font-size="20" fill="#183345" text-anchor="start" font-weight="650">接触判定和动力分配</text>
+<polyline points="562,112 562,566" fill="none" stroke="#C6D5DD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="262" cy="313" r="122" fill="#F7FAFC" stroke="#183345" stroke-width="2.55"/>
+<circle cx="262" cy="313" r="90" fill="none" stroke="#53656E" stroke-width="1.15" stroke-dasharray="10 6"/>
+<circle cx="262" cy="313" r="22" fill="#E8F1F7" stroke="#183345" stroke-width="1.7"/>
+<text x="262" y="318" font-size="16" fill="#183345" text-anchor="middle" font-weight="650">Q</text>
+<circle cx="262" cy="223" r="14" fill="#EAF3F8" stroke="#426779" stroke-width="1.5"/>
+<polyline points="262,223 262,188" fill="none" stroke="#426779" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="262" y="181" font-size="16" fill="#183345" text-anchor="middle" font-weight="650">P1</text>
+<circle cx="340" cy="358" r="14" fill="#EAF3F8" stroke="#426779" stroke-width="1.5"/>
+<polyline points="340,358 407,410" fill="none" stroke="#426779" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="407" y="403" font-size="16" fill="#183345" text-anchor="middle" font-weight="650">P2</text>
+<circle cx="184" cy="358" r="14" fill="#EAF3F8" stroke="#426779" stroke-width="1.5"/>
+<polyline points="184,358 113,410" fill="none" stroke="#426779" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="113" y="403" font-size="16" fill="#183345" text-anchor="middle" font-weight="650">P3</text>
+<polyline points="437,263 486,263" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="494" y="267" font-size="15" fill="#183345" text-anchor="start" font-weight="400">x_E</text>
+<polyline points="437,263 437,214" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="445" y="218" font-size="15" fill="#183345" text-anchor="start" font-weight="400">y_E</text>
+<circle cx="437" cy="263" r="3.6" fill="#183345" stroke="#426779" stroke-width="2"/>
+<text x="451" y="295" font-size="15" fill="#183345" text-anchor="middle" font-weight="400">基座 E</text>
+<text x="58" y="129" font-size="16" fill="#53656E" text-anchor="start" font-weight="400">按安装位姿把各传感器的局部测量变换到 E。</text>
+<rect x="58" y="480" width="470" height="76" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="73" y="506" font-size="19" fill="#183345" text-anchor="start" font-weight="650">校准与汇聚</text>
+<text x="73" y="530" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">统一时标与符号，校零点、重力和惯性项</text>
+<text x="73" y="550" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">经雅可比转置汇聚中心与各足的力和力矩</text>
+<rect x="600" y="129" width="433" height="83" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="615" y="155" font-size="19" fill="#183345" text-anchor="start" font-weight="650">特征解算</text>
+<text x="615" y="179" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">三足载荷占比 rᵢ 与切向滑移指标 Sμ</text>
+<text x="615" y="199" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">结合倾角、行程和壁距形成接触特征</text>
+<polyline points="528,516 575,516 575,172 600,172" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="600" y="244" width="433" height="82" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="615" y="270" font-size="19" fill="#183345" text-anchor="start" font-weight="650">识别接触状态</text>
+<text x="615" y="294" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">阈值、持续时间和滞回共同判定</text>
+<text x="615" y="314" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">区分初触、对准、稳持和异常</text>
+<polyline points="816,212 816,244" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="600" y="359" width="433" height="83" rx="4" fill="#EAF3F8" stroke="#426779" stroke-width="1.5"/>
+<text x="615" y="385" font-size="19" fill="#183345" text-anchor="start" font-weight="650">合成目标并求解</text>
+<text x="615" y="409" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">姿态、接触和气动修正合成 w_d</text>
+<text x="615" y="429" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">A(qₘ) 随形态更新，限制推力及变化率</text>
+<polyline points="816,326 816,359" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="600" y="476" width="433" height="78" rx="4" fill="#FFFFFF" stroke="#426779" stroke-width="1.5"/>
+<text x="615" y="502" font-size="19" fill="#183345" text-anchor="start" font-weight="650">执行并校验</text>
+<text x="615" y="526" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">仿真或半实物记录指令、姿态及足端信号</text>
+<text x="615" y="546" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">核对饱和、离壁与配对工况</text>
+<polyline points="816,442 816,476" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="1033,517 1067,517 1067,170 1033,170" fill="none" stroke="#426779" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" marker-end="url(#arrow)"/>
+<text x="1055" y="348" font-size="14" fill="#183345" text-anchor="end" font-weight="400">反馈</text>
+<polyline points="55,585 1055,585" fill="none" stroke="#C6D5DD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62" y="617" font-size="15.5" fill="#183345" text-anchor="start" font-weight="400">式（4.5）–（4.8）对应校准、坐标汇聚与状态判定。式（4.9）–（4.11）对应目标合成与分配。</text>
+<text x="62" y="653" font-size="15.5" fill="#53656E" text-anchor="start" font-weight="400">单足离壁、测量失效和推力饱和按工况编号单独记录。</text>
+<polyline points="53,694 1067,694" fill="none" stroke="#C6D5DD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="560" y="735" font-size="23" fill="#183345" text-anchor="middle" font-weight="650">图 4-4  多点测量坐标关系与受约束旋翼动力分配</text></g></svg>

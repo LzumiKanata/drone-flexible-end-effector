@@ -1,0 +1,19 @@
+{
+  "interval_mm": [
+    -0.05,
+    4.05
+  ],
+  "subinterval_count": 410,
+  "interval_arithmetic_decimal_precision": 30,
+  "pitch_curvature_lower_per_mm": 0.07780044977287041,
+  "pitch_curvature_upper_per_mm": 0.11297628970821247,
+  "roller_offset_regular_factor_lower": 0.7175592757294688,
+  "hub_inside_support_halfplanes_margin_lower_mm": 3.323832062491096,
+  "tangent_turn_deg": 85.20245592688315,
+  "meaning": "Analytical flank has positive curvature, regular inward roller offset and a supporting tangent separating the roller from the cam hub/closure over the bounded interval",
+  "limitations": [
+    "Certificate concerns the analytical synthesized profile; it does not bound interpolation error of the exported B-spline",
+    "Other assembly pairs, deformation, clearance/tolerance and manufacture are separate checks",
+    "Tangent turn is evaluated numerically at endpoints; positive curvature has interval bounds"
+  ]
+}

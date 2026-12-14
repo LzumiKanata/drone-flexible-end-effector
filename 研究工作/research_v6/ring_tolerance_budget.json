@@ -1,0 +1,108 @@
+{
+  "owner": "项目团队",
+  "scope": "Two geometric criteria for one ring/footplate pair; no strength or full assembly retest.",
+  "assumed_study_inputs": {
+    "radius": 18.0,
+    "bore_diameter": 4.2,
+    "axis_to_foot": 7.0,
+    "tilt": 12.0,
+    "height_tol": 0.05,
+    "radius_tol": 0.03,
+    "shaft_to_foot_tol": 0.05,
+    "bore_diameter_tol": 0.03,
+    "midplane_eccentricity": 0.025,
+    "tilt_overrun": 0.25,
+    "ligament_target": 0.8,
+    "clearance_target": 0.3
+  },
+  "nominal_ring_height_mm": 6.0,
+  "worst_at_current_foot_spacing": {
+    "minimum_ligament_mm": 0.8349999999999999,
+    "minimum_clearance_bound_mm": 0.14388169630810355
+  },
+  "current_nominal_height_bounds_mm": [
+    5.930000000000001,
+    5.680488468573205
+  ],
+  "equivalent_single_change_at_6mm": {
+    "minimum_axis_to_foot_increase_for_gap_target_mm": 0.15611830369189644,
+    "maximum_actual_tilt_at_current_foot_distance_deg": 11.723931655794514,
+    "maximum_nominal_stop_with_same_overrun_deg": 11.473931655794514
+  },
+  "minimum_foot_spacing_increase_for_nonempty_height_interval_mm": 0.12191521496570362,
+  "illustrative_spacing_increment_mm": 0.2,
+  "worst_after_illustrative_spacing_increment": {
+    "minimum_ligament_mm": 0.8349999999999999,
+    "minimum_clearance_bound_mm": 0.3438816963081033
+  },
+  "adjusted_nominal_height_bounds_mm": [
+    5.930000000000001,
+    6.089808226565657
+  ],
+  "independent_box_comparison": {
+    "box_corners": 64,
+    "interior_samples": 10000
+  },
+  "cad_checks": [
+    {
+      "case": "nominal_V6",
+      "angle_deg": -12.0,
+      "cad_distance_mm": 0.32314676307891704,
+      "support_plane_lower_mm": 0.32314676307891466,
+      "overlap_volume_mm3": 0.0
+    },
+    {
+      "case": "nominal_V6",
+      "angle_deg": 12.0,
+      "cad_distance_mm": 0.32314676307891704,
+      "support_plane_lower_mm": 0.32314676307891466,
+      "overlap_volume_mm3": 0.0
+    },
+    {
+      "case": "worst_gap_at_current_d",
+      "angle_deg": -12.25,
+      "cad_distance_mm": 0.1438816963081035,
+      "support_plane_lower_mm": 0.14388169630810355,
+      "overlap_volume_mm3": 0.0
+    },
+    {
+      "case": "worst_gap_at_current_d",
+      "angle_deg": 12.25,
+      "cad_distance_mm": 0.14388169630810696,
+      "support_plane_lower_mm": 0.14388169630810355,
+      "overlap_volume_mm3": 0.0
+    },
+    {
+      "case": "worst_gap_with_extra_d",
+      "angle_deg": -12.25,
+      "cad_distance_mm": 0.3438816963081024,
+      "support_plane_lower_mm": 0.3438816963081033,
+      "overlap_volume_mm3": 0.0
+    },
+    {
+      "case": "worst_gap_with_extra_d",
+      "angle_deg": 12.25,
+      "cad_distance_mm": 0.3438816963081059,
+      "support_plane_lower_mm": 0.3438816963081033,
+      "overlap_volume_mm3": 0.0
+    },
+    {
+      "case": "thinnest_ligament",
+      "angle_deg": -12.25,
+      "cad_distance_mm": 0.20547391196062126,
+      "support_plane_lower_mm": 0.20547391196062526,
+      "overlap_volume_mm3": 0.0
+    },
+    {
+      "case": "thinnest_ligament",
+      "angle_deg": 12.25,
+      "cad_distance_mm": 0.205473911960622,
+      "support_plane_lower_mm": 0.20547391196062526,
+      "overlap_volume_mm3": 0.0
+    }
+  ],
+  "source_step_sha256": {
+    "50_three_point_footplate.step": "1ad559de1497c81e45af9a8ef3af9a5a79c3f016c21a4b33167412b823f4ae04",
+    "outer_gimbal_h6p0.step": "6c9bb384a6541c38e9ef98e7282f18fc118f9f2390fa5a79426bb16e10b8327f"
+  }
+}

@@ -1,0 +1,6 @@
+slope_N_m,minimax_preload_N,quasistatic_additional_error_budget_N,grid_check_preload_N,feasible
+0.0,1.0,0.09999999999999998,1.0,True
+10.0,0.978,0.08019999999999994,0.978,True
+20.0,0.956,0.0603999999999999,0.956,True
+40.0,0.912,0.02080000000000004,0.912,True
+60.0,0.868,-0.01880000000000004,0.868,False
